@@ -1,0 +1,15 @@
+{
+  "_note": "beats: one entry per beat. a = action: clap | f1 f2 f3 f4 f5 f6 (finger counts: little, ring, middle, index, thumb...) | wave | rest. bars = beat indexes where a new anga starts (for the | divider).",
+  "talas": [
+    {"id":"adi","name":"Adi","nameTa":"ஆதி","angas":"I4 O O","beats":["clap","f1","f2","f3","clap","wave","clap","wave"],"bars":[4,6]},
+    {"id":"rupaka","name":"Rupaka","nameTa":"ரூபகம்","angas":"O I4","beats":["clap","wave","clap","f1","f2","f3"],"bars":[2]},
+    {"id":"misrachapu","name":"Misra Chapu","nameTa":"மிஸ்ர சாபு","angas":"3+2+2","beats":["wave","rest","rest","clap","rest","clap","rest"],"bars":[3,5]},
+    {"id":"khandachapu","name":"Khanda Chapu","nameTa":"கண்ட சாபு","angas":"2+3","beats":["clap","rest","clap","rest","rest"],"bars":[2]},
+    {"id":"dhruva","name":"Dhruva (chatusra)","nameTa":"த்ருவம்","angas":"I4 O I4 I4","beats":["clap","f1","f2","f3","clap","wave","clap","f1","f2","f3","clap","f1","f2","f3"],"bars":[4,6,10]},
+    {"id":"matya","name":"Matya (chatusra)","nameTa":"மட்யம்","angas":"I4 O I4","beats":["clap","f1","f2","f3","clap","wave","clap","f1","f2","f3"],"bars":[4,6]},
+    {"id":"jhampa","name":"Jhampa (misra)","nameTa":"ஜம்பை","angas":"I7 U O","beats":["clap","f1","f2","f3","f4","f5","f6","clap","clap","wave"],"bars":[7,8]},
+    {"id":"triputa","name":"Triputa (tisra)","nameTa":"த்ரிபுடை","angas":"I3 O O","beats":["clap","f1","f2","clap","wave","clap","wave"],"bars":[3,5]},
+    {"id":"ata","name":"Ata (khanda)","nameTa":"அட","angas":"I5 I5 O O","beats":["clap","f1","f2","f3","f4","clap","f1","f2","f3","f4","clap","wave","clap","wave"],"bars":[5,10,12]},
+    {"id":"eka","name":"Eka (chatusra)","nameTa":"ஏகம்","angas":"I4","beats":["clap","f1","f2","f3"],"bars":[]}
+  ]
+}

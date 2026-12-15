@@ -1,0 +1,76 @@
+{
+  "lessons": [
+    {
+      "id": "t1", "title": "What is Carnatic music?", "titleTa": "கர்நாடக சங்கீதம்",
+      "body": "<p>Carnatic music is the classical music of South India. It is built on two things: <b>raga</b> (ராகம், the melody: which notes are used and how they move) and <b>tala</b> (தாளம், the rhythm cycle you keep with your hand).</p><p>Almost everything is sung: even instrumentalists try to sound like a voice. Songs are learnt from a teacher line by line, by listening and repeating. This app follows the same method: <b>listen → sing → correct → repeat</b>.</p><p>The traditional order is: varisai exercises → geethams → swarajathis → varnams → kritis. Do not hurry: the varisais build your voice and ear for everything that comes after.</p>",
+      "quiz": [{"q": "Which two pillars is Carnatic music built on?", "options": ["Raga and tala", "Guitar and drums", "Speed and volume"], "answer": 0}]
+    },
+    {
+      "id": "t2", "title": "Shruti: your Sa", "titleTa": "ஸ்ருதி",
+      "body": "<p><b>Shruti</b> is the pitch reference. Every singer chooses one comfortable base note, called <b>Sa</b> (ஸ, adhara shadjam). All other notes are measured from your Sa — so a man and a woman sing the same song at different heights, and both are correct.</p><p>The <b>tanpura</b> (தம்புரா) drone plays Pa and Sa continuously so you never lose your Sa. Always practise with it on.</p><p>Shruti is named by kattai numbers: 1 = C, 1½ = C#, 2 = D … 5 = G, 6 = A. Men usually sing at 1–2½ kattai, women at 4½–6. The app's <b>Setup</b> finds yours.</p><p><b>Being 'in shruti'</b> means your Sa matches the tanpura exactly — the app shows this on the meter.</p>",
+      "try": {"play": "tanpura"},
+      "quiz": [{"q": "Why does a man and a woman sing the same song at different heights?", "options": ["Each sings relative to their own Sa", "One of them is wrong", "Women always sing faster"], "answer": 0}]
+    },
+    {
+      "id": "t3", "title": "The seven swaras", "titleTa": "ஸப்த ஸ்வரங்கள்",
+      "body": "<p>There are seven notes (swaras), sung by name:</p><table class='tbl'><tr><th>Sing</th><th>Full name</th></tr><tr><td>ஸ Sa</td><td>Shadjam</td></tr><tr><td>ரி Ri</td><td>Rishabham</td></tr><tr><td>க Ga</td><td>Gandharam</td></tr><tr><td>ம Ma</td><td>Madhyamam</td></tr><tr><td>ப Pa</td><td>Panchamam</td></tr><tr><td>த Da</td><td>Dhaivatam</td></tr><tr><td>நி Ni</td><td>Nishadam</td></tr></table><p>After Ni comes the higher Sa, and the series repeats. Sa and Pa never change (prakruti swaras). The other five have two or three versions each — the raga decides which one is used.</p>",
+      "try": {"play": "notes", "notes": "s r g m p d n S", "raga": "mela-15"},
+      "quiz": [{"q": "Which two swaras never change?", "options": ["Sa and Pa", "Ri and Ga", "Ma and Ni"], "answer": 0}]
+    },
+    {
+      "id": "t4", "title": "Sthayi: low, middle, high", "titleTa": "ஸ்தாயி",
+      "body": "<p>The same seven swaras repeat at different heights. These are <b>sthayis</b>:</p><ul><li><b>Mandra</b> (lower) — written with a dot <i>below</i>: ந̣ி</li><li><b>Madhya</b> (middle) — no dot: your main range</li><li><b>Tara</b> (upper) — written with a dot <i>above</i>: ஸ̇</li></ul><p>In this app the tara notes have a small dot above and the mandra notes a dot below. Never strain your voice for high notes: if tara Sa feels hard, choose a slightly lower shruti in Settings.</p>",
+      "try": {"play": "notes", "notes": ".p .d .n s r g m p d n S", "raga": "mela-15"},
+      "quiz": [{"q": "A dot above a swara means…", "options": ["Sing it in the upper (tara) octave", "Sing it louder", "Skip it"], "answer": 0}]
+    },
+    {
+      "id": "t5", "title": "Tala: keeping rhythm with your hand", "titleTa": "தாளம்",
+      "body": "<p>A <b>tala</b> is a repeating rhythm cycle that you show with your hand. One full cycle is an <b>avartanam</b> (ஆவர்த்தம்).</p><p>Hand actions: <b>clap</b> (தட்டு) on your thigh, <b>finger counts</b> (little, ring, middle finger touching the thigh), and <b>wave</b> (வீச்சு) — turn the palm up.</p><p><b>Adi tala</b> (ஆதி தாளம்) has 8 beats: <i>clap, little, ring, middle | clap, wave | clap, wave</i>. Most beginner lessons and many songs use Adi tala.</p><p>Keep the tala with your hand every time you sing — the app's tala strip shows which action comes next.</p>",
+      "try": {"play": "tala", "tala": "adi"},
+      "quiz": [{"q": "How many beats are in Adi tala?", "options": ["8", "6", "7"], "answer": 0}]
+    },
+    {
+      "id": "t6", "title": "Reading notation", "titleTa": "ஸ்வரக் குறிப்பு",
+      "body": "<p>Each swara written in notation takes one unit of time called an <b>akshara</b>. A comma <b>,</b> (karvai) means: hold the previous swara for one more unit. A semicolon <b>;</b> holds for two.</p><p>The bar <b>|</b> marks a part of the tala, and <b>||</b> marks the end of a cycle.</p><p>Under the swaras, the lyrics (sahityam, ஸாஹித்யம்) are written syllable by syllable. A dash <b>-</b> under a swara means the previous syllable continues.</p><p><b>Speeds (kalam):</b> 1st speed = 1 swara per beat, 2nd speed = 2 per beat, 3rd speed = 4 per beat.</p>",
+      "quiz": [{"q": "What does a comma (,) after a swara mean?", "options": ["Hold the swara one more unit", "Take a breath", "Sing it softly"], "answer": 0}]
+    },
+    {
+      "id": "t7", "title": "Raga: arohanam and avarohanam", "titleTa": "ராகம்",
+      "body": "<p>A <b>raga</b> is a set of swaras plus rules for how to move between them. Every raga has an <b>arohanam</b> (ஆரோகணம், the way up) and <b>avarohanam</b> (அவரோகணம், the way down).</p><p><b>Melakarta</b> (parent) ragas use all seven swaras in order, both ways. There are exactly 72 of them. <b>Janya</b> (child) ragas come from a melakarta: they may skip swaras (Mohanam uses only five) or zig-zag.</p><p>But a raga is more than a scale: each has typical phrases and gamakas (see the Ragas tab to hear any raga's scale).</p>",
+      "try": {"play": "aro", "raga": "mohanam"},
+      "quiz": [{"q": "How many melakarta ragas are there?", "options": ["72", "7", "108"], "answer": 0}]
+    },
+    {
+      "id": "t8", "title": "Mayamalavagowla — the first raga", "titleTa": "மாயாமாளவகௌளை",
+      "body": "<p>All beginner exercises are in <b>Mayamalavagowla</b>, the 15th melakarta. Its swaras are: ஸ ரி₁ க₃ ம₁ ப த₁ நி₃ ஸ̇.</p><p>It was chosen by Purandara Dasa because its notes are spread symmetrically: the gap Sa–Ri₁–Ga₃–Ma₁ is the same as Pa–Da₁–Ni₃–Sa. This trains your voice to place every interval accurately.</p><p>Listen to the scale many times. Notice that Ri₁ is very close to Sa, and Ga₃ is far above Ri₁.</p>",
+      "try": {"play": "aro", "raga": "mela-15"},
+      "quiz": [{"q": "Which melakarta number is Mayamalavagowla?", "options": ["15", "29", "65"], "answer": 0}]
+    },
+    {
+      "id": "t9", "title": "The 12 swarasthanas", "titleTa": "ஸ்வரஸ்தானங்கள்",
+      "body": "<p>There are 12 note positions in an octave, but 16 names, because some positions have two names:</p><table class='tbl'><tr><td>ஸ</td><td>Sa</td></tr><tr><td>ரி₁</td><td>Shuddha Ri</td></tr><tr><td>ரி₂ = க₁</td><td>Chatushruti Ri = Shuddha Ga</td></tr><tr><td>ரி₃ = க₂</td><td>Shatshruti Ri = Sadharana Ga</td></tr><tr><td>க₃</td><td>Antara Ga</td></tr><tr><td>ம₁</td><td>Shuddha Ma</td></tr><tr><td>ம₂</td><td>Prati Ma</td></tr><tr><td>ப</td><td>Pa</td></tr><tr><td>த₁</td><td>Shuddha Da</td></tr><tr><td>த₂ = நி₁</td><td>Chatushruti Da = Shuddha Ni</td></tr><tr><td>த₃ = நி₂</td><td>Shatshruti Da = Kaishiki Ni</td></tr><tr><td>நி₃</td><td>Kakali Ni</td></tr></table><p>Which one a raga uses is what makes Mayamalavagowla sound different from Shankarabharanam.</p>",
+      "try": {"play": "notes", "notes": "s r1 r2 r3 g3 m1 m2 p d1 d2 d3 n3 S", "raga": "mela-15"},
+      "quiz": [{"q": "Ri₂ and Ga₁ are…", "options": ["The same pitch with two names", "One octave apart", "Different ragas"], "answer": 0}]
+    },
+    {
+      "id": "t10", "title": "Gamakas: the soul of a raga", "titleTa": "கமகம்",
+      "body": "<p><b>Gamakas</b> are the movements on and between notes: oscillation (<b>kampita</b>), slides (<b>jaru</b>), touching a neighbouring note (<b>sphurita</b>, <b>nokku</b>)… They are why the same notes can sound like two different ragas.</p><p>As a beginner, first learn to sing every note <b>plain and steady</b> (that is the purpose of the varisais). Gamakas come naturally from geethams onward, by copying the guide voice. In this app a swara marked <b>~</b> has a kampita gamaka, and the pitch check is more tolerant there.</p>",
+      "quiz": [{"q": "What should a beginner master before gamakas?", "options": ["Plain, steady notes", "Fast speed", "Loud singing"], "answer": 0}]
+    },
+    {
+      "id": "t11", "title": "Parts of a song", "titleTa": "பாடலின் பகுதிகள்",
+      "body": "<p>Most Carnatic songs (kritis, keertanams) have three parts:</p><ul><li><b>Pallavi</b> (பல்லவி) — the opening theme, repeated often</li><li><b>Anupallavi</b> (அனுபல்லவி) — goes higher, then returns to the pallavi</li><li><b>Charanam</b> (சரணம்) — the verse(s), ends by returning to the pallavi</li></ul><p><b>Geethams</b> are simpler: one continuous melody, one swara per syllable. <b>Varnams</b> are longer study pieces that teach a raga's phrases. <b>Sangathis</b> are variations of a line that get more elaborate each time.</p>",
+      "quiz": [{"q": "Which part of a kriti is the opening theme?", "options": ["Pallavi", "Charanam", "Sangathi"], "answer": 0}]
+    },
+    {
+      "id": "t12", "title": "Voice care and daily practice", "titleTa": "குரல் பராமரிப்பு",
+      "body": "<ul><li>Sit straight, shoulders relaxed, breathe from the stomach.</li><li>Start every day with <b>akara sadhakam</b>: hold Sa, Pa and upper Sa on 'aa' against the tanpura.</li><li>Sing at a comfortable volume. Never shout or strain for high notes.</li><li>Drink warm water; avoid very cold drinks before singing.</li><li>Practice every day, even 15 minutes: daily practice beats one long weekend session.</li><li>If your throat hurts, stop for the day.</li><li>Use earphones with the app so the microphone hears only you.</li></ul>",
+      "quiz": [{"q": "If your throat hurts while practising, you should…", "options": ["Stop for the day", "Sing louder", "Sing higher"], "answer": 0}]
+    },
+    {
+      "id": "t13", "title": "Tamil music heritage", "titleTa": "தமிழிசை மரபு",
+      "body": "<p>Tamil has the oldest living song tradition in Carnatic music:</p><ul><li><b>Thevaram</b> (7th–8th c., Appar, Sambandar, Sundarar) — sung in <i>panns</i>, the ancient Tamil ragas.</li><li><b>Divya Prabandham</b> — the Alwars' hymns, including Andal's <b>Thiruppavai</b>.</li><li><b>Thiruppugazh</b> by Arunagirinathar — famous for complex rhythms.</li><li>The <b>Tamil music trinity</b> — Muthu Thandavar, Arunachala Kavirayar, Marimutha Pillai — composed kritis before the Carnatic trinity.</li><li>Gopalakrishna Bharathi (<i>Nandanar Charitram</i>), Oothukkadu Venkata Kavi, Bharathiyar, Papanasam Sivan (the 'Tamil Tyagaraja').</li></ul><p>Use <b>My songs</b> to add any of these from your books.</p>",
+      "quiz": [{"q": "Who composed Thiruppugazh?", "options": ["Arunagirinathar", "Bharathiyar", "Andal"], "answer": 0}]
+    }
+  ]
+}

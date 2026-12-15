@@ -1,0 +1,337 @@
+{
+ "items": [
+  {
+   "id": "sarali-1",
+   "type": "varisai",
+   "title": "Sarali Varisai 1",
+   "titleTa": "ஸரளி வரிசை 1",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p d | n S ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-2",
+   "type": "varisai",
+   "title": "Sarali Varisai 2",
+   "titleTa": "ஸரளி வரிசை 2",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r s r | s r | g m ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n S n | S n | d p ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-3",
+   "type": "varisai",
+   "title": "Sarali Varisai 3",
+   "titleTa": "ஸரளி வரிசை 3",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g s | r g | s r ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n d S | n d | S n ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-4",
+   "type": "varisai",
+   "title": "Sarali Varisai 4",
+   "titleTa": "ஸரளி வரிசை 4",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | s r | g m ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n d p | S n | d p ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-5",
+   "type": "varisai",
+   "title": "Sarali Varisai 5",
+   "titleTa": "ஸரளி வரிசை 5",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p , | s r ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n d p | m , | S n ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-6",
+   "type": "varisai",
+   "title": "Sarali Varisai 6",
+   "titleTa": "ஸரளி வரிசை 6",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p d | s r ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n d p | m g | S n ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-7",
+   "type": "varisai",
+   "title": "Sarali Varisai 7",
+   "titleTa": "ஸரளி வரிசை 7",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p d | n , ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n d p | m g | r , ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-8",
+   "type": "varisai",
+   "title": "Sarali Varisai 8",
+   "titleTa": "ஸரளி வரிசை 8",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p m | g r ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n d p | m p | d n ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-9",
+   "type": "varisai",
+   "title": "Sarali Varisai 9",
+   "titleTa": "ஸரளி வரிசை 9",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p m | d p ||  s r g m | p d | n S ||"
+      },
+      {
+       "swaram": "S n d p | m p | g m ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-10",
+   "type": "varisai",
+   "title": "Sarali Varisai 10",
+   "titleTa": "ஸரளி வரிசை 10",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p , | g m ||  p , , , | p , | , , ||"
+      },
+      {
+       "swaram": "g m p d | n d | p m ||  g m p g | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-11",
+   "type": "varisai",
+   "title": "Sarali Varisai 11",
+   "titleTa": "ஸரளி வரிசை 11",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "S , n d | n , | d p ||  d , p m | p , | p , ||"
+      },
+      {
+       "swaram": "g m p d | n d | p m ||  g m p g | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-12",
+   "type": "varisai",
+   "title": "Sarali Varisai 12",
+   "titleTa": "ஸரளி வரிசை 12",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "S S n d | n n | d p ||  d d p m | p , | p , ||"
+      },
+      {
+       "swaram": "g m p d | n d | p m ||  g m p g | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-13",
+   "type": "varisai",
+   "title": "Sarali Varisai 13",
+   "titleTa": "ஸரளி வரிசை 13",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g r | g , | g m ||  p m p , | d p | d , ||"
+      },
+      {
+       "swaram": "m p d p | d n | d p ||  m p d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sarali-14",
+   "type": "varisai",
+   "title": "Sarali Varisai 14",
+   "titleTa": "ஸரளி வரிசை 14",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 1 (corrected tara Sa typos in 3 and 4)",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r g m | p , | p , ||  d d p , | m m | p , ||"
+      },
+      {
+       "swaram": "d n S , | S n | d p ||  S n d p | m g | r s ||"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "_note": "Tamil repertoire WITHOUT notation. Ragas/talas are the commonly sung settings - always check against your book. pd = public domain composer (notation may be added to the repo); otherwise keep notation in 'My songs' only.",
+  "songs": [
+    {"title":"Margazhi thingal","titleTa":"மார்கழித் திங்கள்","composer":"Andal (Thiruppavai 1)","raga":"nattai","tala":"adi","pd":true,"family":"Divya Prabandham"},
+    {"title":"Vaiyathu vazhveergal","titleTa":"வையத்து வாழ்வீர்காள்","composer":"Andal (Thiruppavai 2)","raga":"gowla","tala":"adi","pd":true,"family":"Divya Prabandham"},
+    {"title":"Ongi ulagalandha","titleTa":"ஓங்கி உலகளந்த","composer":"Andal (Thiruppavai 3)","raga":"arabhi","tala":"adi","pd":true,"family":"Divya Prabandham"},
+    {"title":"Thodudaiya seviyan","titleTa":"தோடுடைய செவியன்","composer":"Thirugnana Sambandar (Thevaram)","raga":"gambhiranattai","tala":"adi","pd":true,"family":"Thevaram","notes":"Pann Nattapadai"},
+    {"title":"Muthai tharu","titleTa":"முத்தைத் தரு","composer":"Arunagirinathar (Thiruppugazh)","raga":"mela-56","tala":"adi","pd":true,"family":"Thiruppugazh","notes":"Commonly Shanmukhapriya; rhythm is tisra (3s) - learn after varisai."},
+    {"title":"Yaro ivar yaro","titleTa":"யாரோ இவர் யாரோ","composer":"Arunachala Kavirayar","raga":"bhairavi","tala":"adi","pd":true,"family":"Rama Natakam"},
+    {"title":"Thiruvadi charanam","titleTa":"திருவடி சரணம்","composer":"Gopalakrishna Bharathi","raga":"kambhoji","tala":"adi","pd":true,"family":"Nandanar Charitram"},
+    {"title":"Sabhapathikku veru deivam","titleTa":"சபாபதிக்கு வேறு தெய்வம்","composer":"Gopalakrishna Bharathi","raga":"abhogi","tala":"rupaka","pd":true,"family":"Nandanar Charitram"},
+    {"title":"Varugalamo","titleTa":"வருகலாமோ","composer":"Gopalakrishna Bharathi","raga":"manji","tala":"misrachapu","pd":true,"family":"Nandanar Charitram"},
+    {"title":"Alaipayuthe","titleTa":"அலைபாயுதே","composer":"Oothukkadu Venkata Kavi","raga":"kanada","tala":"adi","pd":true,"family":"Krishna songs"},
+    {"title":"Thaye Yashoda","titleTa":"தாயே யசோதா","composer":"Oothukkadu Venkata Kavi","raga":"mela-8","tala":"adi","pd":true,"family":"Krishna songs"},
+    {"title":"Chinnanchiru kiliye","titleTa":"சின்னஞ்சிறு கிளியே","composer":"Subramania Bharathiyar","raga":"ragamalika","tala":"adi","pd":true,"family":"Bharathiyar"},
+    {"title":"Theeratha vilaiyattu pillai","titleTa":"தீராத விளையாட்டுப் பிள்ளை","composer":"Subramania Bharathiyar","raga":"ragamalika","tala":"adi","pd":true,"family":"Bharathiyar"},
+    {"title":"Kapali","titleTa":"கபாலி","composer":"Papanasam Sivan","raga":"mohanam","tala":"adi","pd":false,"family":"Papanasam Sivan"},
+    {"title":"Karpagame kan paaraai","titleTa":"கற்பகமே கண் பாராய்","composer":"Papanasam Sivan","raga":"madhyamavati","tala":"adi","pd":false,"family":"Papanasam Sivan"},
+    {"title":"Sri Valli Devasenapathe","titleTa":"ஸ்ரீ வள்ளி தேவசேனாபதே","composer":"Papanasam Sivan","raga":"mela-20","tala":"adi","pd":false,"family":"Papanasam Sivan"},
+    {"title":"Ka va va","titleTa":"கா வா வா","composer":"Papanasam Sivan","raga":"varali","tala":"adi","pd":false,"family":"Papanasam Sivan"},
+    {"title":"Nee irangayenil","titleTa":"நீ இரங்காயெனில்","composer":"Papanasam Sivan","raga":"atana","tala":"adi","pd":false,"family":"Papanasam Sivan"},
+    {"title":"Enna thavam seithanai","titleTa":"என்ன தவம் செய்தனை","composer":"Papanasam Sivan","raga":"kapi","tala":"adi","pd":false,"family":"Papanasam Sivan"},
+    {"title":"Kurai ondrum illai","titleTa":"குறை ஒன்றும் இல்லை","composer":"C. Rajagopalachari","raga":"ragamalika","tala":"adi","pd":false,"family":"20th century","notes":"Sivaranjani, Kapi, Sindhu Bhairavi"}
+  ]
+}

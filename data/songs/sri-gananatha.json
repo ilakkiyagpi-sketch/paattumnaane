@@ -1,0 +1,31 @@
+{
+  "id": "sri-gananatha",
+  "type": "geetham",
+  "title": "Sri Gananatha (Lambodara)",
+  "titleTa": "ஸ்ரீ கணநாத (லம்போதர)",
+  "composer": "Purandara Dasa",
+  "language": "Sanskrit",
+  "raga": "malahari",
+  "tala": "rupaka",
+  "nadai": 1,
+  "tempo": 60,
+  "source": "dhanyasy.org, from Ganamrudha Bodhini geetham 1 (p.56)",
+  "notes": "The first geetham every student learns. One swara per syllable, no repeats. After sections 2 and 3, sing the 'Lambodara lakumikara' lines again. Sources differ on Malahari's avarohanam (G2 vs G3); this app uses G3.",
+  "sections": [
+    {"name": "1", "lines": [
+      {"swaram": "m p | d S S r' ||  r' S | d p m p ||", "sahityam": "ஸ்ரீ - | க ண நா த ||  ஸின் து | - ர வர் ண ||", "meaning": "Lord of the ganas, coloured red like sindhur"},
+      {"swaram": "r m | p d m p ||  d p | m g r s ||", "sahityam": "க ரு | ணா ஸா க ர ||  க ரி | வ த - ன ||", "meaning": "Ocean of compassion, elephant-faced one"},
+      {"swaram": "s , | r m g r ||  s r | g r s , ||", "sahityam": "லம் - | போ - த ர ||  ல கு | மி க ர - ||", "meaning": "Big-bellied one, giver of prosperity"},
+      {"swaram": "r m | p d m p ||  d p | m g r s ||", "sahityam": "அம் - | பா - ஸு த ||  அ ம | ர வி நு த ||", "meaning": "Son of Amba (Parvati), praised by the gods"},
+      {"swaram": "s , | r m g r ||  s r | g r s , ||", "sahityam": "லம் - | போ - த ர ||  ல கு | மி க ர - ||", "meaning": "Big-bellied one, giver of prosperity"}
+    ]},
+    {"name": "2", "lines": [
+      {"swaram": "m p | d S S r' ||  r' S | d p m p ||", "sahityam": "ஸித் த | சா - ர ண ||  க ண | ஸே - வி த ||", "meaning": "Served by siddhas, charanas and ganas"},
+      {"swaram": "r m | p d m p ||  d p | m g r s ||", "sahityam": "ஸித் தி | வி நா ய க ||  தே - | ந மோ ந மோ ||", "meaning": "Vinayaka who grants success, salutations to you"}
+    ]},
+    {"name": "3", "lines": [
+      {"swaram": "m p | d S S r' ||  r' S | d p m p ||", "sahityam": "ஸ க | ல வித் யா - ||  - தி | பூ - ஜி த ||", "meaning": "Worshipped first in all learning"},
+      {"swaram": "r m | p d m p ||  d p | m g r s ||", "sahityam": "ஸர் - | வோத் - த ம ||  தே - | ந மோ ந மோ ||", "meaning": "The highest of all, salutations to you"}
+    ]}
+  ]
+}

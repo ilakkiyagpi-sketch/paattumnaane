@@ -1,0 +1,541 @@
+{
+ "items": [
+  {
+   "id": "janta-1",
+   "type": "varisai",
+   "title": "Janta Varisai 1",
+   "titleTa": "ஜண்டை வரிசை 1",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s r r | g g | m m ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S S n n | d d | p p ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-2",
+   "type": "varisai",
+   "title": "Janta Varisai 2",
+   "titleTa": "ஜண்டை வரிசை 2",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s r r | g g | m m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g g m m | p p | d d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p p d d | n n | S S ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n n d d | p p | m m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p p m m | g g | r r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-3",
+   "type": "varisai",
+   "title": "Janta Varisai 3",
+   "titleTa": "ஜண்டை வரிசை 3",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s r r | g g | r r ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r r g g | m m | g g ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g g m m | p p | m m ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m m p p | d d | p p ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p p d d | n n | d d ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S S n n | d d | n n ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n n d d | p p | d d ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d d p p | m m | p p ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p p m m | g g | m m ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m m g g | r r | g g ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-4",
+   "type": "varisai",
+   "title": "Janta Varisai 4",
+   "titleTa": "ஜண்டை வரிசை 4",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s r s | s r | s r ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r r g r | r g | r g ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g g m g | g m | g m ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m m p m | m p | m p ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p p d p | p d | p d ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S S n S | S n | S n ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n n d n | n d | n d ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d d p d | d p | d p ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p p m p | p m | p m ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m m g m | m g | m g ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-5",
+   "type": "varisai",
+   "title": "Janta Varisai 5",
+   "titleTa": "ஜண்டை வரிசை 5",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s r r | g s | r g ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r r g g | m r | g m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g g m m | p g | m p ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m m p p | d m | p d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p p d d | n p | d n ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S S n n | d S | n d ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n n d d | p n | d p ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d d p p | m d | p m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p p m m | g p | m g ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m m g g | r m | g r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-6",
+   "type": "varisai",
+   "title": "Janta Varisai 6",
+   "titleTa": "ஜண்டை வரிசை 6",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s , r | r , | g g ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r r , g | g , | m m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g g , m | m , | p p ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m m , p | p , | d d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p p , d | d , | n n ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S S , n | n , | d d ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n n , d | d , | p p ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d d , p | p , | m m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p p , m | m , | g g ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m m , g | g , | r r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-7",
+   "type": "varisai",
+   "title": "Janta Varisai 7",
+   "titleTa": "ஜண்டை வரிசை 7",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s , s r | , r | g g ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r , r g | , g | m m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g , g m | , m | p p ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m , m p | , p | d d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p , p d | , d | n n ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S , S n | , n | d d ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n , n d | , d | p p ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d , d p | , p | m m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p , p m | , m | g g ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m , m g | , g | r r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-8",
+   "type": "varisai",
+   "title": "Janta Varisai 8",
+   "titleTa": "ஜண்டை வரிசை 8",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s s r | r r | g g ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r r r g | g g | m m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g g g m | m m | p p ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m m m p | p p | d d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p p p d | d d | n n ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S S S n | n n | d d ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n n n d | d d | p p ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d d d p | p p | m m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p p p m | m m | g g ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m m m g | g g | r r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-9",
+   "type": "varisai",
+   "title": "Janta Varisai 9",
+   "titleTa": "ஜண்டை வரிசை 9",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s , r g | , s | r g ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r , g m | , r | g m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g , m p | , g | m p ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m , p d | , m | p d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p , d n | , p | d n ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S , n d | , S | n d ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n , d p | , n | d p ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d , p m | , d | p m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p , m g | , p | m g ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m , g r | , m | g r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-10",
+   "type": "varisai",
+   "title": "Janta Varisai 10",
+   "titleTa": "ஜண்டை வரிசை 10",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s r , g | , s | r g ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r g , m | , r | g m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g m , p | , g | m p ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m p , d | , m | p d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p d , n | , p | d n ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S n , d | , S | n d ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n d , p | , n | d p ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d p , m | , d | p m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p m , g | , p | m g ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m g , r | , m | g r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-11",
+   "type": "varisai",
+   "title": "Janta Varisai 11",
+   "titleTa": "ஜண்டை வரிசை 11",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s , r , | g s | r g ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r , g , | m r | g m ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g , m , | p g | m p ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m , p , | d m | p d ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p , d , | n p | d n ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S , n , | d S | n d ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n , d , | p n | d p ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d , p , | m d | p m ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p , m , | g p | m g ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m , g , | r m | g r ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "janta-12",
+   "type": "varisai",
+   "title": "Janta Varisai 12",
+   "titleTa": "ஜண்டை வரிசை 12",
+   "raga": "mela-15",
+   "tala": "adi",
+   "nadai": 1,
+   "tempo": 60,
+   "source": "karnatik.com lesson 2",
+   "sections": [
+    {
+     "name": "",
+     "lines": [
+      {
+       "swaram": "s s m m | g g | r r ||  s s r r | g g | m m ||"
+      },
+      {
+       "swaram": "r r p p | m m | g g ||  r r g g | m m | p p ||"
+      },
+      {
+       "swaram": "g g d d | p p | m m ||  g g m m | p p | d d ||"
+      },
+      {
+       "swaram": "m m n n | d d | p p ||  m m p p | d d | n n ||"
+      },
+      {
+       "swaram": "p p S S | n n | d d ||  p p d d | n n | S S ||"
+      },
+      {
+       "swaram": "S S p p | d d | n n ||  S S n n | d d | p p ||"
+      },
+      {
+       "swaram": "n n m m | p p | d d ||  n n d d | p p | m m ||"
+      },
+      {
+       "swaram": "d d g g | m m | p p ||  d d p p | m m | g g ||"
+      },
+      {
+       "swaram": "p p r r | g g | m m ||  p p m m | g g | r r ||"
+      },
+      {
+       "swaram": "m m s s | r r | g g ||  m m g g | r r | s s ||"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "_note": "The daily path. kind: warmup | theory | lesson. lesson ids refer to data/lessons/*.json items or data/songs/*.json. passScore applies per line.",
+  "passScore": 75,
+  "stages": [
+    {"id": "s0", "title": "Foundation", "titleTa": "அடிப்படை", "items": [
+      {"kind": "theory", "id": "t1"}, {"kind": "theory", "id": "t2"}, {"kind": "theory", "id": "t3"},
+      {"kind": "theory", "id": "t4"}, {"kind": "theory", "id": "t5"}, {"kind": "theory", "id": "t6"}
+    ]},
+    {"id": "s1", "title": "Sarali Varisai", "titleTa": "ஸரளி வரிசை", "items": [
+      {"kind": "theory", "id": "t8"},
+      {"kind": "lesson", "id": "sarali-1"}, {"kind": "lesson", "id": "sarali-2"}, {"kind": "lesson", "id": "sarali-3"},
+      {"kind": "lesson", "id": "sarali-4"}, {"kind": "lesson", "id": "sarali-5"}, {"kind": "theory", "id": "t7"},
+      {"kind": "lesson", "id": "sarali-6"}, {"kind": "lesson", "id": "sarali-7"}, {"kind": "lesson", "id": "sarali-8"},
+      {"kind": "lesson", "id": "sarali-9"}, {"kind": "theory", "id": "t9"}, {"kind": "lesson", "id": "sarali-10"},
+      {"kind": "lesson", "id": "sarali-11"}, {"kind": "lesson", "id": "sarali-12"}, {"kind": "lesson", "id": "sarali-13"},
+      {"kind": "lesson", "id": "sarali-14"}
+    ]},
+    {"id": "s2", "title": "Janta Varisai", "titleTa": "ஜண்டை வரிசை", "items": [
+      {"kind": "theory", "id": "t12"},
+      {"kind": "lesson", "id": "janta-1"}, {"kind": "lesson", "id": "janta-2"}, {"kind": "lesson", "id": "janta-3"},
+      {"kind": "lesson", "id": "janta-4"}, {"kind": "lesson", "id": "janta-5"}, {"kind": "lesson", "id": "janta-6"},
+      {"kind": "theory", "id": "t10"},
+      {"kind": "lesson", "id": "janta-7"}, {"kind": "lesson", "id": "janta-8"}, {"kind": "lesson", "id": "janta-9"},
+      {"kind": "lesson", "id": "janta-10"}, {"kind": "lesson", "id": "janta-11"}, {"kind": "lesson", "id": "janta-12"}
+    ]},
+    {"id": "s3", "title": "First Geetham", "titleTa": "முதல் கீதம்", "items": [
+      {"kind": "theory", "id": "t11"},
+      {"kind": "lesson", "id": "sri-gananatha"}
+    ]},
+    {"id": "s4", "title": "Tamil songs", "titleTa": "தமிழ்ப் பாடல்கள்", "items": [
+      {"kind": "theory", "id": "t13"}
+    ]}
+  ]
+}
