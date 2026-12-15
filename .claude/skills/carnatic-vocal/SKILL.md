@@ -5,7 +5,7 @@ description: Knowledge base and working rules for the Paattum Naane Carnatic voc
 
 # Carnatic vocal (Paattum Naane)
 
-The learner is an **absolute beginner**, learning **South Indian Carnatic vocal music on their own**, mostly on a **phone**, wants **swaras shown in Tamil**, and wants to sing as many **Tamil compositions** as possible. The app must stay **fully offline and free** (no API keys, no servers, no CDN at runtime).
+The learner is an **absolute beginner**, learning **South Indian Carnatic vocal music on their own**, mostly on a **phone**, wants **swaras shown in Tamil**, and wants to sing as many **Tamil compositions** as possible. The app must stay **fully offline and free** (no API keys, no servers, no CDN at runtime). The one exception: the book-photo reader (OCR) downloads Tesseract.js once from cdn.jsdelivr.net on first use and is cached for offline use afterwards.
 
 ## What lives where
 
