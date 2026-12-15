@@ -1,7 +1,20 @@
 import { h, toast, talaStrip, notationGrid, scoreRing, swaraPills } from './ui.js';
 import * as M from './music.js';
 import * as S from './store.js';
-import { ac, tanpura, playSequence, click, playGuide } from './audio.js';
+import { ac, tanpura, playSequence, click, playGuide, speakTamil, tamilVoice } from './audio.js';
+
+// Tanpura volume slider shown on practice screens
+function tanpuraSlider() {
+  const r = h('input', { type: 'range', min: 0, max: 1, step: 0.05, value: set().tanpuraVol, oninput: e => { S.setSetting('tanpuraVol', +e.target.value); tanpura.setVolume(+e.target.value); } });
+  return h('label', { class: 'vol' }, h('span', {}, '🔉 Tanpura'), r);
+}
+// Speak a line's lyrics with the phone's Tamil voice
+function sayWords(syl) {
+  const text = (syl || []).filter(s => s && s !== '-' && s !== '|' && s !== '||').join('');
+  if (!text) { toast('This line has no lyrics (swaras only).'); return; }
+  const ok = speakTamil(text);
+  if (!ok) toast(tamilVoice() === null && window.speechSynthesis ? 'No Tamil voice on this phone. Install "Google Speech Services" Tamil voice (Settings → Text-to-speech) to hear the words.' : 'Speaking…');
+}
 import { mic, median } from './pitch.js';
 import { runSession, scoreLine, mistakeText, timing } from './practice.js';
 import { PitchView } from './pitchview.js';
@@ -245,8 +258,9 @@ function screenLesson(id) {
   }
   btnTan.onclick = () => { ac(); if (tanpura.on) { tanpura.stop(); btnTan.classList.remove('on'); } else { startTanpura(); btnTan.classList.add('on'); } };
 
-  app.append(pills, card(lineBox, strip, canvas, h('div', { class: 'status-row' }, status, btnTan),
-    h('div', { class: 'controls' }, btnListen, btnSing)),
+  const btnWords = h('button', { class: 'btn small', onclick: () => sayWords(parsedNow().syl) }, '🗣 Words');
+  app.append(pills, card(lineBox, strip, canvas, h('div', { class: 'status-row' }, status, btnWords, btnTan),
+    h('div', { class: 'controls' }, btnListen, btnSing), tanpuraSlider()),
   h('div', { class: 'opts' },
     h('label', {}, 'Speed ', speedSeg), h('label', {}, 'Tempo ', bpmCtl),
     h('label', { class: 'chk' }, guideChk, ' Guide voice while I sing'),
@@ -271,7 +285,7 @@ function screenWarmup() {
   const step = h('div', { class: 'center step' }, '');
   const btn = h('button', { class: 'btn primary big' }, '▶ Start warm-up');
   const res = h('div', {});
-  app.append(card(step, big, h('div', { class: 'tuner' }, h('div', { class: 'zone' }), needle), centsTxt, h('div', { class: 'center' }, h('small', {}, 'Steadiness '), steady), h('div', { class: 'controls' }, btn)), res);
+  app.append(card(step, big, h('div', { class: 'tuner' }, h('div', { class: 'zone' }), needle), centsTxt, h('div', { class: 'center' }, h('small', {}, 'Steadiness '), steady), h('div', { class: 'controls' }, btn), tanpuraSlider()), res);
   let target = null, collecting = null, off = null, running = false, recent = [];
   const live = f => {
     if (!f.hz) { needle.style.opacity = 0.3; return; }
@@ -388,9 +402,43 @@ function screenSongs() {
     const l2 = h('div', { class: 'list' });
     for (const [s, i] of arr) {
       const r = M.getRaga(s.raga);
-      l2.append(h('a', { class: 'row', href: `#/song-edit/new?c=${i}` }, h('span', { class: 'ico' }, '+'), h('div', {}, h('b', {}, s.titleTa), h('small', {}, `${s.title} · ${s.composer} · ${s.raga === 'ragamalika' ? 'Ragamalika' : M.ragaLabel(r)} · ${tala(s.tala).name}`))));
+      l2.append(h('a', { class: 'row', href: `#/song/${i}` }, h('span', { class: 'ico' }, s.lyrics ? '📖' : '+'), h('div', {}, h('b', {}, s.titleTa), h('small', {}, `${s.title} · ${s.composer} · ${s.raga === 'ragamalika' ? 'Ragamalika' : M.ragaLabel(r)} · ${tala(s.tala).name}${s.lyrics ? ' · lyrics' : ''}`))));
     }
     app.append(l2);
+  }
+}
+
+// Lyrics with a 🗣 button per line (phone's Tamil voice)
+function lyricsView(s) {
+  return h('div', { class: 'lyrics' }, s.lyrics.map(sec => h('div', { class: 'stanza' },
+    h('span', { class: 'tag' }, sec.name),
+    sec.lines.map(line => h('p', {}, h('button', { class: 'say', title: 'Hear the words', onclick: () => speakLine(line) }, '🗣'), h('span', {}, line))))));
+}
+function speakLine(line) {
+  const ok = speakTamil(line.replace(/[-–!?;.,'"]+/g, ' '));
+  if (!ok) toast('No Tamil voice found on this phone. Android: Settings → Text-to-speech → install Tamil (Google). Then try again.');
+}
+
+// --------- One catalog song: lyrics + how to learn it ---------
+function screenSongInfo(i) {
+  const s = D.catalog[+i];
+  if (!s) { app.append(topbar('Not found', '#/songs')); return; }
+  const r = M.getRaga(s.raga);
+  app.append(topbar(s.titleTa, '#/songs'));
+  app.append(h('p', { class: 'sub' }, `${s.title} · ${s.composer}`), h('div', { class: 'meta' },
+    r ? h('a', { class: 'chip', href: `#/raga/${r.id}` }, 'ராகம்: ', M.ragaLabel(r)) : h('span', { class: 'chip' }, 'ராகமாலிகை · Ragamalika'),
+    h('span', { class: 'chip' }, 'தாளம்: ', `${tala(s.tala).nameTa} · ${tala(s.tala).name}`)));
+  if (s.notes) app.append(card(h('p', {}, s.notes)));
+  app.append(card(h('h3', {}, '🎤 To sing it with the guide voice'),
+    h('p', {}, 'The guide voice needs the tune (swaras). Take a photo of this song\'s notation page in your book: the app reads it, puts these words under the swaras, and then teaches you line by line, singing the words with you.'),
+    h('a', { class: 'btn primary block', href: `#/song-edit/new?c=${i}` }, '📷 Add the tune from my book')));
+  if (s.lyrics) {
+    app.append(h('h2', { class: 'sec' }, 'பாடல் வரிகள் · Lyrics'), h('p', { class: 'muted' }, 'Tap 🗣 to hear a line spoken in Tamil. Read the words aloud slowly first — knowing the words makes singing much easier.'));
+    app.append(card(lyricsView(s), h('p', { class: 'muted' }, 'Text: ', s.lyricsSource, ' (public domain).')));
+  } else if (s.pd === false) {
+    app.append(card(h('p', { class: 'muted' }, 'The words of this song are still under copyright, so they are not included. Use the words in your own book.')));
+  } else {
+    app.append(card(h('p', { class: 'muted' }, 'Lyrics not added yet — use the words in your book.')));
   }
 }
 function songRow(l, mine = false) {
@@ -520,6 +568,7 @@ function screenSongEdit(id, query) {
     h('p', { class: 'muted' }, 'Photograph one notation page (printed, flat, good light). The app reads the swaras and Tamil lyrics on your phone and fills in the notation for you to check. The first time, it downloads the text reader (about 15 MB) — after that it works offline.'),
     photoBtn, photoIn, photoBox);
 
+  if (cat && cat.lyrics) app.append(h('details', { class: 'notes' }, h('summary', {}, '📖 Lyrics of this song (to check the words)'), lyricsView(cat)));
   app.append(photoCard, card(f('Name (Tamil)', titleTa), f('Name (English letters)', title), f('Composer', composer), f('Raga', ragaSel), ragaInfo, f('Tala', talaSel), f('Swaras per beat', nadaiSel), f('Source (book, page)', source)),
     card(h('h3', {}, 'Notation'), help, ta), card(h('h3', {}, 'Preview'), preview), actions);
   updateRaga(); doPreview();
@@ -665,7 +714,7 @@ function route() {
   const [path, qs] = (location.hash || '#/today').split('?');
   const query = new URLSearchParams(qs || '');
   const parts = path.replace(/^#\//, '').split('/');
-  const tab = { lesson: '#/learn', warmup: '#/today', setup: '#/today', 'song-edit': '#/songs', ragas: '#/theory', raga: '#/theory', talas: '#/theory' }[parts[0]] || `#/${parts[0]}`;
+  const tab = { lesson: '#/learn', warmup: '#/today', setup: '#/today', 'song-edit': '#/songs', song: '#/songs', ragas: '#/theory', raga: '#/theory', talas: '#/theory' }[parts[0]] || `#/${parts[0]}`;
   try {
     switch (parts[0]) {
       case 'learn': screenLearn(); break;
@@ -674,6 +723,7 @@ function route() {
       case 'setup': screenSetup(); break;
       case 'songs': screenSongs(); break;
       case 'song-edit': screenSongEdit(parts[1] || 'new', query); break;
+      case 'song': screenSongInfo(parts[1]); break;
       case 'theory': parts[1] ? screenTheoryLesson(parts[1]) : screenTheory(); break;
       case 'ragas': screenRagas(); break;
       case 'raga': screenRaga(decodeURIComponent(parts[1])); break;

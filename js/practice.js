@@ -28,7 +28,7 @@ export function runSession(opts) {
   for (let i = 0; i < countBeats; i++) click(t0 - (countBeats - i) * beatDur, 'clap', opts.clickVol, true);
   for (let i = 0; i < lineBeats; i++) click(t0 + i * beatDur, tala.beats[i % L], opts.clickVol);
   let guide = null;
-  if (opts.guideVol > 0) guide = playGuide(parsed.events, t0, akDur, sa, opts.guideVol);
+  if (opts.guideVol > 0) guide = playGuide(parsed.events, t0, akDur, sa, opts.guideVol, parsed.syl);
 
   const frames = [];
   let off = null;

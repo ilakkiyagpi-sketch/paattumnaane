@@ -1,25 +1,475 @@
 {
-  "_note": "Tamil repertoire WITHOUT notation. Ragas/talas are the commonly sung settings - always check against your book. pd = public domain composer (notation may be added to the repo); otherwise keep notation in 'My songs' only.",
-  "songs": [
-    {"title":"Margazhi thingal","titleTa":"மார்கழித் திங்கள்","composer":"Andal (Thiruppavai 1)","raga":"nattai","tala":"adi","pd":true,"family":"Divya Prabandham"},
-    {"title":"Vaiyathu vazhveergal","titleTa":"வையத்து வாழ்வீர்காள்","composer":"Andal (Thiruppavai 2)","raga":"gowla","tala":"adi","pd":true,"family":"Divya Prabandham"},
-    {"title":"Ongi ulagalandha","titleTa":"ஓங்கி உலகளந்த","composer":"Andal (Thiruppavai 3)","raga":"arabhi","tala":"adi","pd":true,"family":"Divya Prabandham"},
-    {"title":"Thodudaiya seviyan","titleTa":"தோடுடைய செவியன்","composer":"Thirugnana Sambandar (Thevaram)","raga":"gambhiranattai","tala":"adi","pd":true,"family":"Thevaram","notes":"Pann Nattapadai"},
-    {"title":"Muthai tharu","titleTa":"முத்தைத் தரு","composer":"Arunagirinathar (Thiruppugazh)","raga":"mela-56","tala":"adi","pd":true,"family":"Thiruppugazh","notes":"Commonly Shanmukhapriya; rhythm is tisra (3s) - learn after varisai."},
-    {"title":"Yaro ivar yaro","titleTa":"யாரோ இவர் யாரோ","composer":"Arunachala Kavirayar","raga":"bhairavi","tala":"adi","pd":true,"family":"Rama Natakam"},
-    {"title":"Thiruvadi charanam","titleTa":"திருவடி சரணம்","composer":"Gopalakrishna Bharathi","raga":"kambhoji","tala":"adi","pd":true,"family":"Nandanar Charitram"},
-    {"title":"Sabhapathikku veru deivam","titleTa":"சபாபதிக்கு வேறு தெய்வம்","composer":"Gopalakrishna Bharathi","raga":"abhogi","tala":"rupaka","pd":true,"family":"Nandanar Charitram"},
-    {"title":"Varugalamo","titleTa":"வருகலாமோ","composer":"Gopalakrishna Bharathi","raga":"manji","tala":"misrachapu","pd":true,"family":"Nandanar Charitram"},
-    {"title":"Alaipayuthe","titleTa":"அலைபாயுதே","composer":"Oothukkadu Venkata Kavi","raga":"kanada","tala":"adi","pd":true,"family":"Krishna songs"},
-    {"title":"Thaye Yashoda","titleTa":"தாயே யசோதா","composer":"Oothukkadu Venkata Kavi","raga":"mela-8","tala":"adi","pd":true,"family":"Krishna songs"},
-    {"title":"Chinnanchiru kiliye","titleTa":"சின்னஞ்சிறு கிளியே","composer":"Subramania Bharathiyar","raga":"ragamalika","tala":"adi","pd":true,"family":"Bharathiyar"},
-    {"title":"Theeratha vilaiyattu pillai","titleTa":"தீராத விளையாட்டுப் பிள்ளை","composer":"Subramania Bharathiyar","raga":"ragamalika","tala":"adi","pd":true,"family":"Bharathiyar"},
-    {"title":"Kapali","titleTa":"கபாலி","composer":"Papanasam Sivan","raga":"mohanam","tala":"adi","pd":false,"family":"Papanasam Sivan"},
-    {"title":"Karpagame kan paaraai","titleTa":"கற்பகமே கண் பாராய்","composer":"Papanasam Sivan","raga":"madhyamavati","tala":"adi","pd":false,"family":"Papanasam Sivan"},
-    {"title":"Sri Valli Devasenapathe","titleTa":"ஸ்ரீ வள்ளி தேவசேனாபதே","composer":"Papanasam Sivan","raga":"mela-20","tala":"adi","pd":false,"family":"Papanasam Sivan"},
-    {"title":"Ka va va","titleTa":"கா வா வா","composer":"Papanasam Sivan","raga":"varali","tala":"adi","pd":false,"family":"Papanasam Sivan"},
-    {"title":"Nee irangayenil","titleTa":"நீ இரங்காயெனில்","composer":"Papanasam Sivan","raga":"atana","tala":"adi","pd":false,"family":"Papanasam Sivan"},
-    {"title":"Enna thavam seithanai","titleTa":"என்ன தவம் செய்தனை","composer":"Papanasam Sivan","raga":"kapi","tala":"adi","pd":false,"family":"Papanasam Sivan"},
-    {"title":"Kurai ondrum illai","titleTa":"குறை ஒன்றும் இல்லை","composer":"C. Rajagopalachari","raga":"ragamalika","tala":"adi","pd":false,"family":"20th century","notes":"Sivaranjani, Kapi, Sindhu Bhairavi"}
-  ]
+ "_note": "Tamil repertoire WITHOUT notation. Ragas/talas are the commonly sung settings - always check against your book. pd = public domain composer (notation may be added to the repo); otherwise keep notation in 'My songs' only.",
+ "songs": [
+  {
+   "title": "Margazhi thingal",
+   "titleTa": "மார்கழித் திங்கள்",
+   "composer": "Andal (Thiruppavai 1)",
+   "raga": "nattai",
+   "tala": "adi",
+   "pd": true,
+   "family": "Divya Prabandham",
+   "lyrics": [
+    {
+     "name": "பாசுரம் 1",
+     "lines": [
+      "மார்கழித் திங்கள் மதி நிறைந்த நன்னாளால்",
+      "நீராடப் போதுவீர் போதுமினோ நேரிழையீர்",
+      "சீர் மல்கும் ஆய்ப்பாடிச் செல்வச் சிறுமீர்காள்",
+      "கூர்வேல் கொடுந்தொழிலன் நந்தகோபன் குமரன்",
+      "ஏரார்ந்த கண்ணி யசோதை இளம் சிங்கம்",
+      "கார் மேனி செங்கண் கதிர் மதியம் போல் முகத்தான்",
+      "நாராயணனே நமக்கே பறை தருவான்",
+      "பாரோர் புகழப் படிந்தேலோர் எம்பாவாய்"
+     ]
+    }
+   ],
+   "lyricsSource": "Project Madurai: Nalayira Divya Prabandham (pmuni0005_02)"
+  },
+  {
+   "title": "Vaiyathu vazhveergal",
+   "titleTa": "வையத்து வாழ்வீர்காள்",
+   "composer": "Andal (Thiruppavai 2)",
+   "raga": "gowla",
+   "tala": "adi",
+   "pd": true,
+   "family": "Divya Prabandham",
+   "lyrics": [
+    {
+     "name": "பாசுரம் 2",
+     "lines": [
+      "வையத்து வாழ்வீர்காள் நாமும் நம்பாவைக்குச்",
+      "செய்யும் கிரிசைகள் கேளீரோ பாற்கடலுள்",
+      "பையத் துயின்ற பரமனடி பாடி",
+      "நெய்யுண்ணோம் பாலுண்ணோம் நாட்காலே நீராடி",
+      "மையிட்டு எழுதோம் மலரிட்டு நாம் முடியோம்",
+      "செய்யாதன செய்யோம் தீக்குறளைச் சென்றோதோம்",
+      "ஐயமும் பிச்சையும் ஆந்தனையும் கை காட்டி",
+      "உய்யுமாற் எண்ணி உகந்தேலோர் எம்பாவாய்."
+     ]
+    }
+   ],
+   "lyricsSource": "Project Madurai (pmuni0005_02)"
+  },
+  {
+   "title": "Ongi ulagalandha",
+   "titleTa": "ஓங்கி உலகளந்த",
+   "composer": "Andal (Thiruppavai 3)",
+   "raga": "arabhi",
+   "tala": "adi",
+   "pd": true,
+   "family": "Divya Prabandham",
+   "lyrics": [
+    {
+     "name": "பாசுரம் 3",
+     "lines": [
+      "ஓங்கி உலகளந்த உத்தமன் பேர் பாடி",
+      "நாங்கள் நம் பாவைக்குச் சாற்றி நீராடினால்",
+      "தீங்கின்றி நாடெல்லாம் திங்கள் மும் மாரி பெய்து",
+      "ஓங்கு பெறும் செந் நெல் ஊடு கயலுகளப்",
+      "பூங்குவளைப் போதில் பொறி வண்டு கண் படுப்பத்",
+      "தேங்காதே புக்கிருந்து சீர்த்த முலை பற்றி",
+      "வாங்க குடம் நிறைக்கும் வள்ளல் பெரும் பசுக்கள்",
+      "நீங்காத செல்வம் நிறைந்தேலோர் எம்பாவாய்"
+     ]
+    }
+   ],
+   "lyricsSource": "Project Madurai (pmuni0005_02)"
+  },
+  {
+   "title": "Thodudaiya seviyan",
+   "titleTa": "தோடுடைய செவியன்",
+   "composer": "Thirugnana Sambandar (Thevaram)",
+   "raga": "gambhiranattai",
+   "tala": "adi",
+   "pd": true,
+   "family": "Thevaram",
+   "notes": "Pann Nattapadai",
+   "lyrics": [
+    {
+     "name": "பாடல் 1",
+     "lines": [
+      "தோடுடைய செவியன் விடையேறியோர் தூவெண்மதிசூடிக்",
+      "காடுடையசுட லைப்பொடிபூசியென் னுள்ளங்கவர் கள்வன்",
+      "ஏடுடையமல ரான்முனைநாட்பணிந் தேத்த அருள்செய்த",
+      "பீடுடையபிர மாபுரமேவிய பெம்மா னிவனன்றே."
+     ]
+    },
+    {
+     "name": "பாடல் 2",
+     "lines": [
+      "முற்றலாமையிள நாகமோடேன முளைக்கொம் பவைபூண்டு",
+      "வற்றலோடுகலனாப் பலிதேர்ந்தென துள்ளங் கவர்கள்வன்",
+      "கற்றல்கேட்டலுடை யார்பெரியார்கழல் கையால் தொழுதேத்தப்",
+      "பெற்றமூர்ந்தபிர மாபுரமேவிய பெம்மா னிவனன்றே."
+     ]
+    }
+   ],
+   "lyricsSource": "Project Madurai: Thevaram 1.1 (pmuni0150)"
+  },
+  {
+   "title": "Muthai tharu",
+   "titleTa": "முத்தைத் தரு",
+   "composer": "Arunagirinathar (Thiruppugazh)",
+   "raga": "mela-56",
+   "tala": "adi",
+   "pd": true,
+   "family": "Thiruppugazh",
+   "notes": "Project Madurai lists raga Gowlai, tala Tisra Triputa (7) / Misra Chapu; it is also widely sung in Shanmukhapriya. Rhythm is fast and tricky: learn after the varisais.",
+   "lyrics": [
+    {
+     "name": "திருப்புகழ் 6",
+     "lines": [
+      "முத்தைத்தரு பத்தித் திருநகை",
+      "அத்திக்கிறை சத்திச் சரவண",
+      "முத்திக்கொரு வித்துக் குருபர எனவோதும்",
+      "முக்கட்பர மற்குச் சுருதியின்",
+      "முற்பட்டது கற்பித் திருவரும்",
+      "முப்பத்துமு வர்க்கத் தமரரும் அடிபேணப்",
+      "பத்துத்தலை தத்தக் கணைதொடு",
+      "ஒற்றைக்கிரி மத்தைப் பொருதொரு",
+      "பட்டப்பகல் வட்டத் திகிரியில் இரவாகப்",
+      "பத்தற்கிர தத்தைக் கடவிய",
+      "பச்சைப்புயல் மெச்சத் தகுபொருள்",
+      "பட்சத்தொடு ரட்சித் தருள்வதும் ஒருநாளே",
+      "தித்தித்தெய ஒத்தப் பரிபுர",
+      "நிர்த்தப்பதம் வைத்துப் பயிரவி",
+      "திக்கொட்கந டிக்கக் கழுகொடு கழுதாடத்",
+      "திக்குப்பரி அட்டப் பயிரவர்",
+      "தொக்குத்தொகு தொக்குத் தொகுதொகு",
+      "சித்ரப்பவு ரிக்குத் த்ரிகடக எனவோதக்",
+      "கொத்துப்பறை கொட்டக் களமிசை",
+      "குக்குக்குகு குக்குக் குகுகுகு",
+      "குத்திப்புதை புக்குப் பிடியென முதுகூகை",
+      "கோட்புற்றெழ நட்பற் றவுணரை",
+      "வெட்டிப்பலி யிட்டுக் குலகிரி",
+      "குத்துப்பட ஒத்துப் பொரவல பெருமாளே."
+     ]
+    }
+   ],
+   "lyricsSource": "Project Madurai: Thiruppugazh song 6 (pmuni0180)"
+  },
+  {
+   "title": "Yaro ivar yaro",
+   "titleTa": "யாரோ இவர் யாரோ",
+   "composer": "Arunachala Kavirayar",
+   "raga": "bhairavi",
+   "tala": "adi",
+   "pd": true,
+   "family": "Rama Natakam"
+  },
+  {
+   "title": "Thiruvadi charanam",
+   "titleTa": "திருவடி சரணம்",
+   "composer": "Gopalakrishna Bharathi",
+   "raga": "kambhoji",
+   "tala": "adi",
+   "pd": true,
+   "family": "Nandanar Charitram"
+  },
+  {
+   "title": "Sabhapathikku veru deivam",
+   "titleTa": "சபாபதிக்கு வேறு தெய்வம்",
+   "composer": "Gopalakrishna Bharathi",
+   "raga": "abhogi",
+   "tala": "rupaka",
+   "pd": true,
+   "family": "Nandanar Charitram"
+  },
+  {
+   "title": "Varugalamo",
+   "titleTa": "வருகலாமோ",
+   "composer": "Gopalakrishna Bharathi",
+   "raga": "manji",
+   "tala": "misrachapu",
+   "pd": true,
+   "family": "Nandanar Charitram"
+  },
+  {
+   "title": "Alaipayuthe",
+   "titleTa": "அலைபாயுதே",
+   "composer": "Oothukkadu Venkata Kavi",
+   "raga": "kanada",
+   "tala": "adi",
+   "pd": true,
+   "family": "Krishna songs"
+  },
+  {
+   "title": "Thaye Yashoda",
+   "titleTa": "தாயே யசோதா",
+   "composer": "Oothukkadu Venkata Kavi",
+   "raga": "mela-8",
+   "tala": "adi",
+   "pd": true,
+   "family": "Krishna songs"
+  },
+  {
+   "title": "Chinnanchiru kiliye",
+   "titleTa": "சின்னஞ்சிறு கிளியே",
+   "composer": "Subramania Bharathiyar",
+   "raga": "bhairavi",
+   "tala": "rupaka",
+   "pd": true,
+   "family": "Bharathiyar",
+   "lyrics": [
+    {
+     "name": "1",
+     "lines": [
+      "சின்னஞ் சிறு கிளியே, - கண்ணம்மா!",
+      "செல்வக் களஞ்சியமே!",
+      "என்னைக் கலி தீர்த்தே - உலகில்",
+      "ஏற்றம் புரிய வந்தாய்!"
+     ]
+    },
+    {
+     "name": "2",
+     "lines": [
+      "பிள்ளைக் கனியமுதே - கண்ணம்மா",
+      "பேசும்பொற் சித்திரமே!",
+      "அள்ளி யணைத்திடவே - என் முன்னே",
+      "ஆடி வருந் தேனே!"
+     ]
+    },
+    {
+     "name": "3",
+     "lines": [
+      "ஓடி வருகையிலே - கண்ணம்மா!",
+      "உள்ளங் குளிரு தடீ!",
+      "ஆடித்திரிதல் கண்டால் - உன்னைப்போய்",
+      "ஆவி தழுவு தடீ!"
+     ]
+    },
+    {
+     "name": "4",
+     "lines": [
+      "உச்சி தனை முகந்தால் - கருவம்",
+      "ஓங்கி வளரு தடீ!",
+      "மெச்சி யுனை யூரார் - புகழ்ந்தால்",
+      "மேனி சிலிர்க்குதடீ!"
+     ]
+    },
+    {
+     "name": "5",
+     "lines": [
+      "கன்னத்தில் முத்தமிட்டால் - உள்ளந்தான்",
+      "கள்வெறி கொள்ளு தடீ!",
+      "உன்னைத் தழுவிடிலோ - கண்ணம்மா!",
+      "உன்மத்த மாகுதடீ!"
+     ]
+    },
+    {
+     "name": "6",
+     "lines": [
+      "சற்றுன் முகஞ் சிவந்தால் - மனது",
+      "சஞ்சல மாகு தடீ!",
+      "நெற்றி சுருங்கக் கண்டால் - எனக்கு",
+      "நெஞ்சம் பதைக்கு தடீ!"
+     ]
+    },
+    {
+     "name": "7",
+     "lines": [
+      "உன்கண்ணில் நீர்வழிந்தால் - என்நெஞ்சில்",
+      "உதிரம் கொட்டு தடீ!",
+      "என்கண்ணிற் பாவையன்றோ? - கண்ணம்மா!",
+      "என்னுயிர் நின்ன தன்றோ?"
+     ]
+    },
+    {
+     "name": "8",
+     "lines": [
+      "சொல்லு மழலையிலே - கண்ணம்மா!",
+      "துன்பங்கள் தீர்த்திடு வாய்;",
+      "முல்லைச் சிரிப்பாலே - எனது",
+      "மூர்க்கந் தவிர்த்திடு வாய்."
+     ]
+    },
+    {
+     "name": "9",
+     "lines": [
+      "இன்பக் கதைகளெல்லாம் - உன்னைப்போல்",
+      "ஏடுகள் சொல்வ துண்டோ ?",
+      "அன்பு தருவதிலே - உனைநேர்",
+      "ஆகுமோர் தெய்வ முண்டோ ?"
+     ]
+    },
+    {
+     "name": "10",
+     "lines": [
+      "மார்பில் அணிவதற்கே - உன்னைப்போல்",
+      "வைர மணிக ளுண்டோ ?",
+      "சீர்பெற்று வாழ்வதற்கே - உன்னைப்போல்",
+      "செல்வம் பிறிது முண்டோ ?"
+     ]
+    }
+   ],
+   "lyricsSource": "Project Madurai: Bharathiyar, Kannan Pattu (pmuni0049)",
+   "notes": "Bharathiyar's own book gives Bhairavi, Rupakam, with this swara outline to sing from (and vary as you like): ஸ ஸ ஸ - ஸா ஸா - பபப / தநீத - பதப - பா / பபப - பதப - பமா - கரிஸா / ரிகம - ரிகரி - ஸா. Concerts often sing it as a ragamalika."
+  },
+  {
+   "title": "Theeratha vilaiyattu pillai",
+   "titleTa": "தீராத விளையாட்டுப் பிள்ளை",
+   "composer": "Subramania Bharathiyar",
+   "raga": "ragamalika",
+   "tala": "adi",
+   "pd": true,
+   "family": "Bharathiyar",
+   "lyrics": [
+    {
+     "name": "பல்லவி",
+     "lines": [
+      "தீராத விளையாட்டுப் பிள்ளை - கண்ணன்",
+      "தெருவிலே பெண்களுக் கோயாத தொல்லை."
+     ]
+    },
+    {
+     "name": "சரணம் 1",
+     "lines": [
+      "தின்னப் பழங்கொண்டு தருவான்; - பாதி",
+      "தின்கின்ற போதிலே தட்டிப் பறிப்பான்;",
+      "என்னப்பன் என்னையன் என்றால் - அதனை",
+      "எச்சிற் படுத்திக் கடித்துக் கொடுப்பான்."
+     ]
+    },
+    {
+     "name": "சரணம் 2",
+     "lines": [
+      "தேனொத்த பண்டங்கள் கொண்டு - என்ன",
+      "செய்தாலும் எட்டாத உயரத்தில் வைப்பான்;",
+      "மானொத்த பெண்ணடி என்பான் - சற்று",
+      "மனமகிழும் நேரத்தி லேகிள்ளி விடுவான்;"
+     ]
+    },
+    {
+     "name": "சரணம் 3",
+     "lines": [
+      "அழகுள்ள மலர்கொண்டு வந்தே - என்னை",
+      "அழஅழச் செய்துபின், ''கண்ணை மூடிக்கொள்;",
+      "குழலிலே சூட்டுவேன்'' - என்பான் - என்னைக்",
+      "குருடாக்கி மலரினைத் தோழிக்கு வைப்பான்."
+     ]
+    },
+    {
+     "name": "சரணம் 4",
+     "lines": [
+      "பின்னலைப் பின்னின் றிழுப்பான்; - தலை",
+      "பின்னே திரும்புமுன் னேசென்று மறைவான்;",
+      "வன்னப் புதுச்சேலை தனிலே - புழுதி",
+      "வாரிச் சொரிந்தே வருத்திக் குலைப்பான்."
+     ]
+    },
+    {
+     "name": "சரணம் 5",
+     "lines": [
+      "புல்லாங் குழல்கொண்டு வருவான்; - அமுது",
+      "பொங்கித் ததும்புநற் பீதம் படிப்பான்;",
+      "கள்ளால் மயங்குவது போலே - அதைக்",
+      "கண்மூடி வாய்திறந் தேகேட் டிருப்போம்."
+     ]
+    },
+    {
+     "name": "சரணம் 6",
+     "lines": [
+      "அங்காந் திருக்கும்வாய் தனிலே - கண்ணன்",
+      "ஆறேழு கட்டெறும் பைப்போட்டு விடுவான்;",
+      "எங்காகிலும் பார்த்த துண்டோ ? - கண்ணன்",
+      "எங்களைச் செய்கின்ற வேடிக்கை யொன்றோ?"
+     ]
+    },
+    {
+     "name": "சரணம் 7",
+     "lines": [
+      "விளையாட வாவென் றழைப்பான்; - வீட்டில்",
+      "வேலையென் றாலதைக் கேளா திழுப்பான்;",
+      "இளையாரொ டாடிக் குதிப்பான்; - எம்மை",
+      "இடையிற் பிரிந்துபோய் வீட்டிலே சொல்வான்."
+     ]
+    },
+    {
+     "name": "சரணம் 8",
+     "lines": [
+      "அம்மைக்கு நல்லவன் கண்டீர்! - மூளி",
+      "அத்தைக்கு நல்லவன், தந்தைக்கு மஃதே,",
+      "எம்மைத் துயர்செய்யும் பெரியோர் - வீட்டில்",
+      "யாவர்க்கும் நல்லவன் போலே நடப்பான்."
+     ]
+    },
+    {
+     "name": "சரணம் 9",
+     "lines": [
+      "கோளுக்கு மிகவும் சமர்த்தன்; - பொய்ம்மை",
+      "குத்திரம் பழிசொலக் கூசாச் சழக்கன்;",
+      "ஆளுக் கிசைந்தபடி பேசித் - தெருவில்",
+      "அத்தனை பெண்களையும் ஆகா தடிப்பான்."
+     ]
+    }
+   ],
+   "lyricsSource": "Project Madurai: Bharathiyar, Kannan Pattu (pmuni0049)",
+   "notes": "Bharathiyar's book: Kedaram, Khanda jati Eka talam. Today usually sung as a ragamalika (Sindhu Bhairavi pallavi)."
+  },
+  {
+   "title": "Kapali",
+   "titleTa": "கபாலி",
+   "composer": "Papanasam Sivan",
+   "raga": "mohanam",
+   "tala": "adi",
+   "pd": false,
+   "family": "Papanasam Sivan"
+  },
+  {
+   "title": "Karpagame kan paaraai",
+   "titleTa": "கற்பகமே கண் பாராய்",
+   "composer": "Papanasam Sivan",
+   "raga": "madhyamavati",
+   "tala": "adi",
+   "pd": false,
+   "family": "Papanasam Sivan"
+  },
+  {
+   "title": "Sri Valli Devasenapathe",
+   "titleTa": "ஸ்ரீ வள்ளி தேவசேனாபதே",
+   "composer": "Papanasam Sivan",
+   "raga": "mela-20",
+   "tala": "adi",
+   "pd": false,
+   "family": "Papanasam Sivan"
+  },
+  {
+   "title": "Ka va va",
+   "titleTa": "கா வா வா",
+   "composer": "Papanasam Sivan",
+   "raga": "varali",
+   "tala": "adi",
+   "pd": false,
+   "family": "Papanasam Sivan"
+  },
+  {
+   "title": "Nee irangayenil",
+   "titleTa": "நீ இரங்காயெனில்",
+   "composer": "Papanasam Sivan",
+   "raga": "atana",
+   "tala": "adi",
+   "pd": false,
+   "family": "Papanasam Sivan"
+  },
+  {
+   "title": "Enna thavam seithanai",
+   "titleTa": "என்ன தவம் செய்தனை",
+   "composer": "Papanasam Sivan",
+   "raga": "kapi",
+   "tala": "adi",
+   "pd": false,
+   "family": "Papanasam Sivan"
+  },
+  {
+   "title": "Kurai ondrum illai",
+   "titleTa": "குறை ஒன்றும் இல்லை",
+   "composer": "C. Rajagopalachari",
+   "raga": "ragamalika",
+   "tala": "adi",
+   "pd": false,
+   "family": "20th century",
+   "notes": "Sivaranjani, Kapi, Sindhu Bhairavi"
+  }
+ ]
 }
