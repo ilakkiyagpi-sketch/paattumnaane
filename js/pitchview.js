@@ -31,7 +31,8 @@ export class PitchView {
     const Y = c => h - 8 - ((c - this.lo) / (this.hi - this.lo)) * (h - 16);
     const fg = this.css('--muted', '#888'), line = this.css('--line', '#ddd'), accent = this.css('--accent', '#b3541e');
     // swara guide lines
-    g.font = '11px system-ui, sans-serif'; g.textBaseline = 'middle';
+    const scale = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1;
+    g.font = `${Math.round(12 * scale)}px "Noto Sans Tamil", "Nirmala UI", system-ui, sans-serif`; g.textBaseline = 'middle';
     const seen = new Set();
     for (const e of this.parsed.events) {
       if (seen.has(e.cents)) continue; seen.add(e.cents);

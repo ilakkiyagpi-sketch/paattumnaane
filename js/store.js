@@ -5,7 +5,7 @@ const DEFAULTS = {
   settings: {
     setupDone: false, saHz: 196.0, kattai: '5', fineCents: 0,
     tanpuraVol: 0.45, guideVol: 0.5, clickVol: 0.5,
-    earphones: true, latencyMs: 0, bpm: 60, tolerance: 35
+    earphones: true, latencyMs: 0, bpm: 60, tolerance: 35, textScale: 1.1
   },
   progress: {},       // lessonId -> { lines: { 'i@k': {best, attempts, last} }, done: {1:bool,2:bool} }
   theoryRead: {},     // theoryId -> date

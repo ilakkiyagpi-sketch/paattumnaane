@@ -58,6 +58,15 @@ sahityam: ஸ்ரீ - | க ண நா த ||
 
 A **line** is the unit taught at once (normally 1–2 avartanams). Keep lines short for a beginner.
 
+## Reading a book photo in the app (js/ocr.js + js/ocrparse.js)
+
+- OCR: Tesseract.js 5.1.1 (Tamil + English), loaded from cdn.jsdelivr.net on first use and cached by `sw.js` (`pn-ocr` cache) and Tesseract's IndexedDB, so later use is offline. The photo never leaves the phone.
+- `ocrToNotation()` turns OCR text into the editor format: a row that is ≥ 80 % swara syllables is a swaram row; the next non-swara row is its sahityam.
+  - Long forms ஸா/ரீ… → swara + `,`; consonant + pulli (ஸ் ம் ப்…) → tara swara (OCR reads the tara dot as a pulli); `]`, `।`, `!` → `|`; zero-width joiners are stripped.
+  - Lyrics are split into singing syllables (a dead consonant joins the syllable before: கண்ணா → கண் ணா). If the syllable count equals the number of swaras, `-` is placed under each karvai automatically; if it equals the akshara count, the book's own `-` marks are kept; otherwise the syllables are left unaligned and the editor preview flags the mismatch.
+  - Headings பல்லவி / அனுபல்லவி / சரணம் become `# Pallavi` etc.; raga and tala names in the text pre-select the raga/tala fields.
+- OCR is never perfect: the learner must compare each line with the photo. Improvements belong in `ocrparse.js` (pure functions, testable in the browser console).
+
 ## Transcribing from a book (photo or typed)
 
 1. Note raga, tala, composer, and how many swaras are written per beat (nadai).

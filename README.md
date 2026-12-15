@@ -16,7 +16,8 @@ On your phone, open the link in Chrome, then use **⋮ → Add to Home screen**.
   - a pitch graph of your voice over the target swaras
 - **Daily plan**: warm-up (hold Sa, Pa, upper Sa) → next lesson → a theory card with a quiz. It also tracks your streak and most frequent mistakes.
 - **Curriculum**: Sarali Varisai 1–14 → Janta Varisai 1–12 (Mayamalavagowla, Adi tala) → geetham *Sri Gananatha* (Malahari, Rupaka) → Tamil songs.
-- **Your own books**: in *Songs → Add a song from my book*, type the swaras and Tamil lyrics, choose any raga (all 72 melakartas plus about 40 janya ragas) and tala, and the app teaches it the same way.
+- **Your own books**: in *Songs → Add a song from my book*, **take a photo of the notation page**. The app reads the Tamil swaras and lyrics on the phone (OCR) and fills in the notation, raga and tala for you to check and correct. You can also type the notation. Any raga works (all 72 melakartas plus about 40 janya ragas), and the app teaches the song the same way. The photo reader downloads about 15 MB the first time; after that it works offline.
+- **Text size**: Settings → Text size (Small / Normal / Large / Extra large).
 - **Theory**: 13 short lessons, a raga explorer where you can hear any scale, and talas with hand actions.
 - Swaras are shown in Tamil (ஸ ரி க ம ப த நி). Upper and lower octave notes are marked with a coloured dot.
 

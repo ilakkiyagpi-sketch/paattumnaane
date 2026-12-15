@@ -5,6 +5,7 @@ import { ac, tanpura, playSequence, click, playGuide } from './audio.js';
 import { mic, median } from './pitch.js';
 import { runSession, scoreLine, mistakeText, timing } from './practice.js';
 import { PitchView } from './pitchview.js';
+import { ocrToNotation } from './ocrparse.js';
 
 const D = { talas: new Map(), theory: [], curriculum: null, catalog: [], lessons: new Map() };
 const app = document.getElementById('app');
@@ -16,6 +17,8 @@ const saHz = () => set().saHz * Math.pow(2, (set().fineCents || 0) / 1200);
 const kattaiLabel = () => { const k = M.KATTAI.find(x => x.k === set().kattai); return k ? `${k.k} kattai · ${k.note}` : `${Math.round(saHz())} Hz`; };
 const tala = id => D.talas.get(id) || D.talas.get('adi');
 const go = hash => { location.hash = hash; };
+const applyScale = () => document.documentElement.style.setProperty('--scale', String(set().textScale || 1.1));
+applyScale();
 
 function allLessons() {
   const m = new Map(D.lessons);
@@ -369,8 +372,8 @@ function screenSetup() {
 // --------- Songs ---------
 function screenSongs() {
   app.append(h('header', { class: 'top' }, h('h1', {}, 'Songs · பாடல்கள்')));
-  app.append(h('a', { class: 'btn primary block', href: '#/song-edit/new' }, '+ Add a song from my book'));
-  app.append(h('p', { class: 'muted' }, 'Type the swaras and Tamil lyrics from your book, choose the raga and tala, and the app will teach it to you line by line.'));
+  app.append(h('a', { class: 'btn primary block', href: '#/song-edit/new' }, '📷 Add a song from my book'));
+  app.append(h('p', { class: 'muted' }, 'Take a photo of the notation page (or type it), check the raga and tala, and the app will teach it to you line by line.'));
   const mine = S.get().userSongs;
   app.append(h('h2', { class: 'sec' }, 'Ready to learn'));
   const list = h('div', { class: 'list' });
@@ -480,7 +483,44 @@ function screenSongEdit(id, query) {
   const actions = h('div', { class: 'actions' }, saveBtn,
     existing && h('button', { class: 'btn', onclick: () => { navigator.clipboard?.writeText(JSON.stringify(song, null, 1)); toast('Song JSON copied'); } }, 'Copy JSON'),
     existing && h('button', { class: 'btn danger', onclick: () => { if (confirm('Delete this song from your phone?')) { S.deleteUserSong(song.id); go('#/songs'); } } }, 'Delete'));
-  app.append(card(f('Name (Tamil)', titleTa), f('Name (English letters)', title), f('Composer', composer), f('Raga', ragaSel), ragaInfo, f('Tala', talaSel), f('Swaras per beat', nadaiSel), f('Source (book, page)', source)),
+  // ---- read a book page photo ----
+  const photoIn = h('input', { type: 'file', accept: 'image/*', style: { display: 'none' } });
+  const photoBtn = h('button', { class: 'btn primary', onclick: () => photoIn.click() }, '📷 Take photo / choose image');
+  const photoBox = h('div', {});
+  photoIn.onchange = async () => {
+    const file = photoIn.files[0]; photoIn.value = '';
+    if (!file) return;
+    photoBox.innerHTML = '';
+    const img = h('img', { class: 'ocr-img', src: URL.createObjectURL(file), alt: 'Book page' });
+    const bar = h('progress', { max: 1, value: 0 });
+    const st = h('p', { class: 'ocr-status' }, 'Getting ready…');
+    photoBox.append(img, st, bar);
+    photoBtn.disabled = true;
+    try {
+      const { readImage } = await import('./ocr.js');
+      const text = await readImage(file, p => { st.textContent = p.label; bar.value = p.value; });
+      bar.remove();
+      const r = ocrToNotation(text, M.allRagas());
+      if (r.lines) {
+        ta.value = (ta.value.trim() ? ta.value.trim() + '\n\n' : '') + r.notation;
+        if (r.raga && !existing) { ragaSel.value = r.raga; updateRaga(); }
+        if (r.tala && !existing) talaSel.value = r.tala;
+        if (r.title && !titleTa.value.trim()) titleTa.value = r.title;
+        doPreview();
+        st.textContent = `✓ Found ${r.lines} line${r.lines > 1 ? 's' : ''} of swaras${r.raga ? ` · raga: ${M.getRaga(r.raga).name}` : ''}${r.tala ? ` · tala: ${tala(r.tala).name}` : ''}. They are added below. Please compare each line with the photo and correct it — the reader can miss upper-octave dots, commas and some letters. Lines with problems show in red in the preview.`;
+      } else {
+        st.textContent = 'I could not find swara rows in this photo. Try again with the page flat, in good light, filling the screen — or type the swaras below. The text I could read is shown underneath.';
+      }
+      photoBox.append(h('details', { class: 'notes' }, h('summary', {}, 'Text read from the photo'), h('pre', { class: 'raw' }, text || '(nothing)')));
+    } catch (e) {
+      bar.remove(); st.textContent = e.message || 'Could not read the photo.';
+    } finally { photoBtn.disabled = false; }
+  };
+  const photoCard = card(h('h3', {}, '📷 From a book photo'),
+    h('p', { class: 'muted' }, 'Photograph one notation page (printed, flat, good light). The app reads the swaras and Tamil lyrics on your phone and fills in the notation for you to check. The first time, it downloads the text reader (about 15 MB) — after that it works offline.'),
+    photoBtn, photoIn, photoBox);
+
+  app.append(photoCard, card(f('Name (Tamil)', titleTa), f('Name (English letters)', title), f('Composer', composer), f('Raga', ragaSel), ragaInfo, f('Tala', talaSel), f('Swaras per beat', nadaiSel), f('Source (book, page)', source)),
     card(h('h3', {}, 'Notation'), help, ta), card(h('h3', {}, 'Preview'), preview), actions);
   updateRaga(); doPreview();
 }
@@ -590,7 +630,14 @@ function screenSettings() {
   const ear = h('input', { type: 'checkbox', checked: st.earphones, onchange: e => S.setSetting('earphones', e.target.checked) });
   const tolSel = h('select', { onchange: e => S.setSetting('tolerance', +e.target.value) }, [[50, 'Gentle (±50 cents) — first weeks'], [35, 'Normal (±35 cents)'], [25, 'Strict (±25 cents)']].map(([v, t]) => h('option', { value: v, selected: st.tolerance === v }, t)));
   const fileIn = h('input', { type: 'file', accept: 'application/json', style: { display: 'none' }, onchange: async e => { try { S.importJSON(await e.target.files[0].text()); toast('Backup restored'); go('#/today'); } catch (err) { toast('Could not read that file'); } } });
+  const sizes = [[0.95, 'Small'], [1.1, 'Normal'], [1.25, 'Large'], [1.4, 'Extra large']];
+  const sizeRow = h('div', { class: 'textsize' }, sizes.map(([v, t]) => h('button', {
+    class: Math.abs((st.textScale || 1.1) - v) < 0.01 ? 'on' : '',
+    style: { fontSize: `${v}rem` },
+    onclick: e => { S.setSetting('textScale', v); applyScale(); sizeRow.querySelectorAll('button').forEach(b => b.classList.remove('on')); e.currentTarget.classList.add('on'); }
+  }, `அ ${t}`)));
   app.append(
+    card(h('h3', {}, 'Text size · எழுத்து அளவு'), sizeRow, h('p', { class: 'muted' }, 'Changes the size of all letters, swaras and lyrics.')),
     card(h('h3', {}, 'Shruti (your Sa)'), h('label', { class: 'field' }, h('span', {}, 'Kattai'), kSel), h('label', { class: 'field' }, h('span', {}, 'Octave'), octSel),
       h('label', { class: 'field' }, h('span', {}, 'Fine tune ', fineV), fine),
       h('p', { class: 'muted' }, `Sa = ${saHz().toFixed(1)} Hz`),
