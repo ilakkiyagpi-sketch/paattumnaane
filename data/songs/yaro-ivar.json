@@ -1,0 +1,146 @@
+{
+ "id": "yaro-ivar",
+ "type": "song",
+ "title": "Yaro ivar yaro",
+ "titleTa": "யாரோ இவர் யாரோ",
+ "composer": "Arunachala Kavirayar",
+ "language": "Tamil",
+ "raga": "bhairavi",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 60,
+ "source": "shivkumar.org - Yaro Ivar Yaro class notes",
+ "notes": "Words are in English letters (transliteration) as in the source. Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": "s , , , , g r s n. , d. , n. r g r | m d p m , , g , | m d p g r , g r ||",
+     "sahityam": "yA - - - - - rO - - - - - ivar yA - rO-enna | pE - - - - - rO-- - | a - ri - - - - yE--nE--- ||",
+     "meaning": "Song"
+    },
+    {
+     "swaram": "s , , , , g r s n. d. n. s r g g r | m d p m , , g , | m p p d p g r m ||",
+     "sahityam": "yA - - - - - rO - - - ivar - yA - rO enna | pE - - - - - rO-- - | a - - - ri - - yE--nE ||"
+    },
+    {
+     "swaram": "n. r r r d. , s s r m p r , , r g | m d p m , , g , | m d d g r g m s ||",
+     "sahityam": "yA - - rO - - - i-var yA - - - - - - rO- | enna pE - - - - rO - | - - a ri - - - yE--nE--- ||"
+    },
+    {
+     "swaram": "n. s , g s g s n. d. , , , s r m r | m d p m , , m d | s' g' r' d m d p r ||",
+     "sahityam": "yA - - - - - rO - - - - - - i- var yA---rO- | enna pE - - - - - rO | - - a - - ri - yE-----nE-- ||"
+    },
+    {
+     "swaram": "n. s , g s g s n. d. , , , n. r m m | m d p m , , m d | s' g' r' d m d p r ||",
+     "sahityam": "yA - - - - - rO - - - - - - ivar yA - | rO - enna - - - pE - | - rO - - - - a ri-yE--nE----- ||"
+    },
+    {
+     "swaram": "n. s , g s g s n. d. , , , n. r m m | m d p m , , g r | n. d. p. g s d. p. r ||",
+     "sahityam": "yA - - - - - rO - - - - - - ivar yA - | rO - enna - - - pE - | - rO - - - a - ri-yE-----nE-- ||"
+    },
+    {
+     "swaram": "s , , , , g r s n. , d. , r r g r | m , , , , , d m | , , , , , , , , ||",
+     "sahityam": "yA - - - - - rO - - - - - I-var yA - rO-enna | pE - - - - - - rO | - - - - - - - - ||"
+    },
+    {
+     "swaram": "p , , , d m p , , , d , n s' s' r' | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "kA - - - ru- lA - - - - - - vum shI- ru lA-vummi-thi-laiyil | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "p' , , , d m p , , , d , n s' s' r' | p' , , , d m p , | , , d , d n s' r' ||",
+     "sahityam": "kA - - - ru- lA - - - - - - vum shI- ru lA-vummi-thi-laiyil | kAru- - - - lA - - - | - - vum - shI- ru lA- vummi-thi-laiyil ||"
+    },
+    {
+     "swaram": "p' d p d p , , , d , n s' r' r' s' r' | p' d p d p , , , | d , n s' r' r' s' r' ||",
+     "sahityam": "kA ru- - - lA - - - - - vum - shI- - ru lA-vummi-thi-laiyil | kA ru- - - lA - - - | - - vum shI- ru lA- vum mi-thi-laiyil ||"
+    },
+    {
+     "swaram": "s' r' s' s' p d p p p , , , d r' s' n | s' n d r' d , r' , | n , d , p , , , ||",
+     "sahityam": "kA - - - ru- - - - lA - - - - vum shI- rulA-vummi-thi-laiyilkA | ru- lA - vumshI-rulA-vum mi-thi-lai - - - | - - - - yil - - - ||"
+    },
+    {
+     "swaram": "s' n d r' d , r' , n , d , p , , , | p , , , r , r r | s d. p. d. s s m p ||",
+     "sahityam": "kA ru- lA vumshI-rulA-vum mi-thi-laiyil - - - - - - - - - - - | kan - - - ni - mA- - | -Dam tan-nil mun- - - nE- - nin--ra-var ||"
+    },
+    {
+     "swaram": "p d d r' d , r' , n , d , p , , , | p , , , r , r r | s d. p. d. s s m p ||",
+     "sahityam": "kA ru- lA vumshI-rulA-vum mi-thi-laiyil - - - - - - - - - - - | kan - - - ni - mA- - | - Dam tan-nil mun- - nE- - nin--ra-var- ||"
+    },
+    {
+     "swaram": "s' d d r' d , r' , n , d , p , , , | p , , , g r r s | n. d. p. d. s s m p ||",
+     "sahityam": "kA ru- lA vumshI-rulA-vum mi-thi-laiyil - - - - - - - - - - - | kan - - - ni mA- - - | -Dam tan-nil- mun- - - nE- - nin--ra-var- ||"
+    },
+    {
+     "swaram": "p n p p , d m n. r r s s d. n. d. p. | p. , , , g r r s | , n. d. p. m n. p. g ||",
+     "sahityam": "kA ru- - - - lA-vum shI- - - - ru lAvum mi-thi-laiyilkan - - - | - - - - ni mA - - | - - -Dam - tan-nil- mun- - nE--nin--ra-var- ||"
+    },
+    {
+     "swaram": "n. s , g s g s n. d. , , , n. r m m | m d p m , , g r | n. d. p. g s d. p. r ||",
+     "sahityam": "yA - - - - - rO - - - - - - ivar yA - | rO - enna - - - pE - | - rO - - - a - ri-yE-----nE-- ||"
+    },
+    {
+     "swaram": "s , , , , g r s n. , d. , r r g r | s , , , , , , , | , , , , , , , , ||",
+     "sahityam": "yA - - - - - rO - - - - - I-var yA - rO | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , n. , , , d. , p. p. , p. | , , , , p. , m , | m n. d. , n. , r d. ||",
+     "sahityam": "- - - - - - - - - - Chandra - bim- ba - - | mu - - - kha- - malarA— - | - - - - - - - lE------ ||"
+    },
+    {
+     "swaram": ", , , , , , m n. , , d. , p. p. , p. | , , , , p. , m , | m n. d. , n. , r d. ||",
+     "sahityam": "- - - - - - Chan - - - dra - bim- ba - - | mu - - - kha- - malarA— - | - - - - - - - lE------ ||"
+    },
+    {
+     "swaram": "p. n. p. d. n. , , , d. , p. , p. , , d. | , , , , p. , m , | m n. d. , n. , r d. ||",
+     "sahityam": "- - - - Chan - - - dra - - - bim- - - ba--- | mukha--- - - - - - mala - | rA— - - - - - - lE------ ||"
+    },
+    {
+     "swaram": "p. n. p. d. n. , , , d. , p. , p. , , d. | , , p. m m d n , | , , r' n d d p , ||",
+     "sahityam": "- - - - Chan - - - dra - - - bim- - - ba--- | - - mu kha----mala rA— - - - | - - - lE -- - ennai - ||"
+    },
+    {
+     "swaram": ", d p m m d p p g m p p p p m m | r s , , , , , , | r g m d d m p , ||",
+     "sahityam": "- - tA - - - - - - - nE pA - - - rkki | - rAr - - - - - - | - - - - - - orukkA--lai--- - ||"
+    },
+    {
+     "swaram": "p , , , d m p , , , d , d n s' r' | p' , , , d m p , | , , d , d n s' r' ||",
+     "sahityam": "An - - - da nA - - - - Lil - shon- dam pO lEu-ru-girAr | AndanA - - - - Lil shon- - | - - - - dam pO lE u-ru-girAr ||"
+    },
+    {
+     "swaram": "p' d p d p , , , d , n s' r' s' s' s' | p d p d p , , , | d , n s' r' r' s' r' ||",
+     "sahityam": "An da - - nA - - - - - Lil shon- dam pO lE u-ru-girArAn | da - - - nA-Lil - - - | shon- - - - dam pO lE u-ru-girAr ||"
+    },
+    {
+     "swaram": "s' r' s' s' p d p p p , , , d r' s' n | s' n d r' d , r' , | n , d , p , , , ||",
+     "sahityam": "An - - - da - - - nA - - - - Lil shon- dampOlEu-ru-girAr | An da nA -Lilshon-dampOlE u- - - - | ru-gi - - - rAr - - - ||"
+    },
+    {
+     "swaram": "s' n d r' d , r' , n , d , p , , , | p , , , r , r r | s d. p. d. s s m p ||",
+     "sahityam": "An da nA Lilshon-dampOlE u- - - - ru-gi - - - rAr - - - | in - - - da - nA - | - - Lil van-du sE - - vai--ta-ru-gi-rAr- ||"
+    },
+    {
+     "swaram": "p d d r' d , r' , n , d , p , , , | p , , , r , r r | s d. p. d. s s m p ||",
+     "sahityam": "An da nA Lilshon-dampOlE u- - - - ru-gi - - - rAr - - - | in - - - da - nA - | - - Lil van-du sE - - vai--ta-ru-gi-rAr- ||"
+    },
+    {
+     "swaram": "p n p p , d m n. r r s s d. n. d. p. | p. , , , g r r s | , n. d. p. m n. p. g ||",
+     "sahityam": "An da - - - nA - Lilshon- dam pO lE - u- ru-gi rAr - | - - - - in da - - | - nA - - Lil van-du sE vai--ta-ru-gi-rAr- ||"
+    },
+    {
+     "swaram": "n. s , g s g s n. d. , , , n. r m m | m d p m , , g r | n. d. p. g s d. p. r ||",
+     "sahityam": "yA - - - - - rO - - - - - - ivar yA - | rO - enna - - - pE - | - rO - - - a - ri-yE-----nE-- ||"
+    },
+    {
+     "swaram": "s , , , , g r s n. , d. , r r g r | m , , , , m d m | , , , , , , , , ||",
+     "sahityam": "yA - - - - - rO - - - - - I-var yA - rO-enna | pE - - - - - - - | rO - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/yArOIvaryArO-class.mp3",
+  "youtube": []
+ }
+}

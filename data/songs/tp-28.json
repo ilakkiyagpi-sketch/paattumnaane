@@ -1,0 +1,167 @@
+{
+ "id": "tp-28",
+ "type": "song",
+ "title": "Karavaigal Pin Senru (Thiruppavai 28)",
+ "titleTa": "கறவைகள் பின்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "kambhoji",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #28 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , r n. d. p. , p. m g r r p m r | r , , s r g m p | p g p d s' r' s' d ||",
+     "sahityam": "- - - க ற வை கள்பின் - - - - - சென் - - - | று - - கா னம் சேர்ந் - - | து - - - உண் - - - ||",
+     "meaning": "kaRavaikaL pin cenRu  kaanam  cErn^thu uNpOm *"
+    },
+    {
+     "swaram": "m p d r' n d p , p m r , r p m r | r , , s r g m p | p g p d s' r' s' d ||",
+     "sahityam": "க - - - ற வை கள் - பின் - - - சென் - - - | று - - - கா னம் - - | சேர்ந் து - - உண் - - - ||"
+    },
+    {
+     "swaram": "m p , d d r' s' , n , d , p m d s' | r' , , s' r' g' m' p' | p' g' p' d s' g' r' , ||",
+     "sahityam": "- - - - - - - - க - - - ற வை கள் பின் | சென் - - - று கா - - | னம் சேர்ந் - - து உண் - - ||"
+    },
+    {
+     "swaram": "s' d p r n. d. p. , m d d d s' r' p' r' | r' , , s' r' g' m' p' | p' g' p' d s' g' r' , ||",
+     "sahityam": "- - - - க ற வைகள் - பின் - - - - - - - | சென் - - - று கா - - | னம் சேர்ந் - - து உண் - - ||"
+    },
+    {
+     "swaram": "s' d p r n. d. p. , p. m g g p n d g | s , r s g , s r | g m p , m d p g ||",
+     "sahityam": "- - - - க ற வைகள் - பின் - - - சென் - - - | - - - - று - கா - | - - - - னம் சேர்ந் து - ||"
+    },
+    {
+     "swaram": "p m m p d r' s' , n , d , p p r p | r s , , , , s , | r , g , m p p s' ||",
+     "sahityam": "க - - - - - - - ற - வைகள்பின் - சென் று - - | - - - - - - கா - | னம் - - - சேர்ந் து உண் போம் ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , , , s' n , d d m , p m p n | p m g m p d n d | d , d p d n n d ||",
+     "sahityam": "- - - - - அ - - றி வு - - ஒன் றும் இல் - | லா - - - த - - - | ஆய்க் - கு - லத் து உந் தன் ||",
+     "meaning": "aRivu onRum illaatha  aaykkulaththu *   un^thannaip"
+    },
+    {
+     "swaram": ", , s' n d d m , p , , , g p n d | m g , m p d n d | d , , , d s' d n ||",
+     "sahityam": "- - அ - றி வு - - ஒன் - - - றும் இல் - - | - - - - லா த - - | ஆய்க் - - - கு லத் து உந்தன் ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , , p , n d m g p , p d , s' | r' , s' r' m' r' s' s' | s' , n n d d n d ||",
+     "sahityam": "- - - - பி - ற - - - - - வி பெ - றுந்தனைப் | புண் - - - ணி - - - | யம் - யாம் - உ டை - - ||",
+     "meaning": "piRavi  peRun^ thanaip  puNNiyam  yaam  utaiyOm                    *"
+    },
+    {
+     "swaram": "d , , , p , n d m g p , p d , s' | r' , s' r' m' r' s' s' | s' , n n d d n d ||",
+     "sahityam": "பிற - - - வி - - - - - - - பெ றுந் - தனைப்புண் | ணி - - - யம் - - - | யாம் - உ - டை யோம் - - ||"
+    },
+    {
+     "swaram": "d p d p m p , p d , , , p p p s' | g' m' r' r' m' r' r' s' | s' , n n d d n d ||",
+     "sahityam": "பி ற வி - பெ - - - றுந்த - - - னைப் புண் - - | - - - - ணி யம் - - | யாம் - உ - டை யோம் - - ||"
+    },
+    {
+     "swaram": "d p d p m p , p d , , , p p p s' | g' , m' g' r' , s' r' | r' p' m' g' r' r' g' d ||",
+     "sahityam": "பி ற வி - பெ - - - றுந்த - - - னைப் புண் - - | - - - - - - - - | ணி - - - யம் யாம் உ டையோம் ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": "d , , p d m g s s , n. n. d. , d. , | , , p. , r n. d. p. | p. p. d. m g p n d ||",
+     "sahityam": "கு - - றைஒன் றும் இல் லா - த - - - கோ - - - | - - விந்தா - உந் தன் - - | - - - - னோ டு - - ||",
+     "meaning": "kuRai  onRum illaatha   kOvin^thaa * un^ thannOtu"
+    },
+    {
+     "swaram": "d , , , p d s' r' g' m' , , m' r' n d | , , p , r n. d. p. | p. p. d. m g p n d ||",
+     "sahityam": "கு - - - றை - - - ஒன் - - - றும் இல் லா தகோ | - - விந் - தா - - - | உந் தன் - - னோ டு - - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": "d , , , d , s' , d n , d n , d n | , , , , p , , d | p , d , s' s' r' p' ||",
+     "sahityam": "உ - - - ற - வேல் - ந - - - மக் - கு இங்கு | - - - - ஒ - - ழிக் | - - - - க ஒ ழி யாது ||",
+     "meaning": "uRavEl   namakku iNGku  ozhikka ozhiyaathu *"
+    },
+    {
+     "swaram": "n m p s' d n d d , , , , d n n d | , , , , p , , d | p , d , s' s' r' p' ||",
+     "sahityam": "உ - - - ற வேல் - - நமக் - - - கு - - - | இங் - - - கு - - - | ஒ - - - ழிக் க ஒ ழியா ||"
+    },
+    {
+     "swaram": "n m r d. d. , , , , , , , d. n. m p | d , d p p , , d | p , d , s' s' r' p' ||",
+     "sahityam": "உ ற வேல் - ந - - - மக் - - - கு - - - | - - - - - - - - | இங் - கு - ஒ ழிக் க ஒழியா ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , , n , d , p , , , p p s' d | , , , p d p d , | , r' s' , d , s' , ||",
+     "sahityam": "- - - - அ - றி - யா - - - த பிள் ளை க | - - - ளோம்அன் பி னால் - - | - உந் - - தன் - னை - ||",
+     "meaning": "aRiyaatha piLLaikaLOm  anpinaal * un^ thannai"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , p , n d m g p , p d s' s' | r' , , , , s' , , | , , , , , , , , ||",
+     "sahityam": "- - - - சி - று - - - - - பேர் அ ழைத் தனமும் | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "ciRu  pEr azhaiththanavum cIRi aruLaathE *"
+    },
+    {
+     "swaram": ", , , , p , n d m g p , p d s' s' | r' , s' r' m' r' s' s' | s' , n n d p d , ||",
+     "sahityam": "- - - - சி - று - - - - - பேர் அ ழைத் தனமும் | சீ - - - - - - - | றி - அ ரு ளா தே - - ||"
+    },
+    {
+     "swaram": ", , , , p d p p m g p , p d s' s' | r' , s' r' m' r' s' s' | s' , n n d p d , ||",
+     "sahityam": "- - - - சி று - - - - - - பேர் அ ழைத் தனமும் | சீ - - - - - - - | றி - அ ரு ளா தே - - ||"
+    },
+    {
+     "swaram": ", p d p m p , p d , , p p p p s' | g' m' r' r' g' r' g' s' | s' , n n d p d , ||",
+     "sahityam": "- சி று - பேர் அ - - ழைத் - - - த ன மும் - | - - - - சீ - - - | றி - அ - ரு ளா தே - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , p d m r s , s , n. n. d. , p. , | , , , , p. d. p. d. | r s n. d. p. p. m p ||",
+     "sahityam": "- - இ றை வா நீ - - தா - - - ராய் - - - | - - - - ப றை - - | - - - - யே லோர் எம் பாவாய் ||",
+     "meaning": "iRaivaa! nI  thaaraay paRai El Or empaavaay"
+    },
+    {
+     "swaram": ", , , , p d s' r' g' m' , , m' r' n d | , , , , p d p d | r' s' n d p p m p ||",
+     "sahityam": "- - - - இ - - - றை - - - வா நீ தா - | ராய் - - - ப றை - - | - - - - யே லோர் எம் பா ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai28-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=gAIjfnhnWzg",
+   "https://www.youtube.com/watch?v=SEBhqq-y1_A"
+  ]
+ }
+}

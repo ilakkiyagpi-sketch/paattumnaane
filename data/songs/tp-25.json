@@ -1,0 +1,129 @@
+{
+ "id": "tp-25",
+ "type": "song",
+ "title": "Oruthi Maganai (Thiruppavai 25)",
+ "titleTa": "ஒருத்தி மகனாய்ப்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "behag",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #25 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , n. r s n. d. , m d p p p m g , | g , , , , , , , | , , , , g m p n ||",
+     "sahityam": "- - ஒ - ருத் தி ம - க னாய்ப் - - பி றந் - - | து - - - - - - - | - - - - - - - - ||",
+     "meaning": "oruththi makanaayp piRan^thu * Or iravil"
+    },
+    {
+     "swaram": "d s' n r' s' n d , m d p p p m g , | g , , , , , , , | g m n. d. , r m g ||",
+     "sahityam": "ஒ - - - ருத் தி ம - க னாய்ப் - - பி றந் - - | து - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "s s n. r s n. d. , m d p p p m g , | g , , , , , , , | m , g , r g r s ||",
+     "sahityam": "ஒ - - - ருத் தி ம - க னாய்ப் - - பி றந் - - | து - - - - - - - | ஓர் - இ - ர வில் - - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": "s s , n. s g m , p , p , , n d , | s' , , , , , r' s' | n d p m g m p n ||",
+     "sahityam": "ஒ - - - ருத் தி ம - க - னாய் - - ஒ ளித் - | து - - - - - வ ள | - - - - ரத் - - - ||",
+     "meaning": "oruththi makanaay oLiththu vaLarath *"
+    },
+    {
+     "swaram": "d s' n r' s' n d , m d p p p m g , | g , , , , , , , | r m , g r g r s ||",
+     "sahityam": "- - - - O ru thima - ka – nay- - - pi - - | Ranthu* - - - - - - - | Or- I - - ra-vil- - - - ||"
+    },
+    {
+     "swaram": "s s , n. s g m , p , p , , n d , | s' , , , , , r' s' | n d p m g m p d ||",
+     "sahityam": "ஒ - - - ருத் தி ம - க - னாய் - - ஒ ளித் - | து - - - - - வ ள | - - - - ரத் - - - ||"
+    },
+    {
+     "swaram": "n s' n r' s' n d , p p d n , m d p | m , g , , , g m | p d n d p g r r ||",
+     "sahityam": "O - - - ru thi ma - ka – nay- - - pi Ran - | thu - * - - - - Or- | - - - - - - - I-ra-vil- ||"
+    },
+    {
+     "swaram": "s s , n. s g m , p , p , , n d , | s' , , , m' m' g' r' | s' n d p m g m p ||",
+     "sahityam": "ஒ - - - ருத் தி ம - க - னாய் - - ஒ ளித் - | து - - - வ - - - | ள - - - ரத் - - - ||"
+    },
+    {
+     "swaram": "d n n r' s' n d , p p d n , m d p | m , g , , , g m | p d n d p g r r ||",
+     "sahityam": "- - - - O ru thima - ka – nay- - - - pi Ran | thu - * - - - - Or- | - - - - - - - I-ra-vil- ||"
+    },
+    {
+     "swaram": "s s , n. s g m , p , p , , n d , | s' , , , m' m' g' r' | s' n d p m g m p ||",
+     "sahityam": "ஒ - - - ருத் தி ம - க - னாய் - - ஒ ளித் - | து - - - வ - - - | ள - - - ரத் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": "d n n r' s' n p , , d n , , , n , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "த - - - ரிக் கி லான் - - ஆ - - - - கித் - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "tharikkilaanaakith thaan thINGku ninain^tha *"
+    },
+    {
+     "swaram": ", , n r' g' s' n , , d n , , , n , | , , , s' , s' , s' | s' , s' , , n s' , ||",
+     "sahityam": "- - த - ரிக் கி லான் - - ஆ - - - - கித் - | - - - தான் - தீங் - குநினைந் | த - - - - - - - ||"
+    },
+    {
+     "swaram": ", , n r' g' s' n , , d d n , , n , | , , d s' , s' , s' | s' , s' , , n s' , ||",
+     "sahityam": "- - த - ரிக் கி லான் - - ஆ - - - - கித் - | - - தான் - - தீங் - குநி | னைந் - - - - த - - ||"
+    },
+    {
+     "swaram": ", , n r' g' s' n m , m d n r' s' n , | , , d s' , s' , s' | s' , s' , , n s' , ||",
+     "sahityam": "- - த - ரிக் கி லான் - - - - - ஆ கித் - - | - - - - - தான் - தீங்கு | நி - னைந் - - த - - ||"
+    },
+    {
+     "swaram": ", , n r' g' s' n m , m d n r' s' n , | , , d s' , s' , s' | n s' m' p' m' g' r' r' ||",
+     "sahityam": "- - த - ரிக் கி லான் - - - - - ஆ - - - | - - கித் - - தான் - தீங்கு | நி னைந் - - த - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , p' s' , s' r' s' s' s' n d p m p , | p d r' s' n d p , | m d p p m , g , ||",
+     "sahityam": "- - க ருத் - தைப் பி ழைப் பித் துக் - - கஞ் - - - | சன் - - - வ யிற் - - | - - - - றில் - - - ||",
+     "meaning": "karuththaip pizhai-ppiththu  kaNcan vayiRRil *"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , p s' , s' g' s' n d s' n d m p , | p d r' s' n d p p | m d p , m , g , ||",
+     "sahityam": "- - தி ருத் - தக் க செல் வ - - - மும் சே - - | வ க - - மும் - - - | யாம் பா - - - - - - ||",
+     "meaning": "varuththamum thIrn^thu makizhn^thu ElOr empaavaay."
+    },
+    {
+     "swaram": ", , p s' , s' g' s' n d s' n p m p , | m p n s' m' g' s' s' | n p m s g m p d ||",
+     "sahityam": "- - தி ருத் - தக் க செல் வ - - - மும் சே - - | வ க - - மும் - - - | யாம் - - - பா - - - ||"
+    },
+    {
+     "swaram": "n s' n r' s' n d , m d p p p m g , | g , , , , , , , | , , , , , , , , ||",
+     "sahityam": "தி - - - ருத் தக் - - க செல் வ - மும் - - - | சேவ - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai25-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=9AV01yWq-So",
+   "https://www.youtube.com/watch?v=ddlhtthGemY"
+  ]
+ }
+}

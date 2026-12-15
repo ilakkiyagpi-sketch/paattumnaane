@@ -1,0 +1,167 @@
+{
+ "id": "tp-09",
+ "type": "song",
+ "title": "Thumani Madathu (Thiruppavai 9)",
+ "titleTa": "தூமணி மாடத்து",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "hamirkalyani",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #9 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , , , , s , , , r , r m g m | , , , , , , p , | p , , , p p d m ||",
+     "sahityam": "- - - - - - தூ - - - ம - ணி மா டத் து | - - - - - - - - | சுற்றும் - - - வி ளக் கெ ரியத் ||",
+     "meaning": "thoomaNi maadaththuc cuRRum viLakkeriyath * — (with) flawless jewels (in a) palace      all around lamps  burning"
+    },
+    {
+     "swaram": "m r , , s , s , , , r , r s g m | , , , , , , p , | p , , , p p d m ||",
+     "sahityam": "- - - - தூ - - - - - - - ம ணி மா டத் | து - - - - - - - | சுற் - - - றும் வி ளக் கெரியத் ||"
+    },
+    {
+     "swaram": "m r , , s , s , , , r , r n. m m | , , , , , , p , | m d n d p m p m ||",
+     "sahityam": "- - - - தூ - - - - - - - ம ணி மா - | டத் - - - - - து - | சுற் றும் - - வி ளக் கெ ரியத் ||"
+    },
+    {
+     "swaram": "m r m r s , , , r , r , s n. g d | , , , , , , p , | m d n d p m p m ||",
+     "sahityam": "- - - - தூ - - - ம - - - ணி மா - - | டத் - - - - - து - | சுற் - - - றும் வி ளக் கெரியத் ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": "m , , m , d , n m n. d. n. p. , m p | , , g , m m p , | , , , , p p m p ||",
+     "sahityam": "- - - - - தூ - பம்க ம - - - ழத் - து - | - - யி - ல - - - | ணை - - - மேல் கண் வ ளரும் ||",
+     "meaning": "thoopam kamazhath thuyilaNaimEl kaN vaLarum * — incense surrounded mattress   atop sleeping"
+    },
+    {
+     "swaram": "s' , , , , , m' , , , d , n m n. , | p. p. g p m m p , | , , , , p p m p ||",
+     "sahityam": "- - - - - - - - - - தூ - பம் க மழத்து - | யி - - - ல - - - | ணை - - - மேல் கண் வ ளரும் ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": "s' , , , , , m' , g' p' , , m' d n , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - மா - மான் - - - ம க ளே - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "maamaan magaLE! maNik kadhavam thaaL thiRavaay * — (O my) uncle's daughter ! jewelled door latch open"
+    },
+    {
+     "swaram": ", , , , , , m , g p , , m d n , | s' , n , g' r' s' , | n r' s' d d n d , ||",
+     "sahityam": "- - - - - - மா - மான் - - - ம க ளே - | ம - ணிக்கதவம் - தாழ் - - - | தி ற வாய் - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , m m , g p , , m d n , | s' , n , g' r' s' , | n r' s' d d n d , ||",
+     "sahityam": "- - - - - மா - - மான் - - - ம க - - | ளே - மணிக்கதவம் - தாழ் - - - | தி ற - - வாய் - - - ||"
+    },
+    {
+     "swaram": ", , , , , m m p m m d p p p d s' | s' , , n s' n , m | , g p , m n. s n. ||",
+     "sahityam": "- - - - - - - - மா - - - மான் ம க - | ளே - - மணிக் - - - - | - க த - வம் தாழ் தி றவாய் ||"
+    },
+    {
+     "swaram": "d. p. d. p. m m m p p , m p d n s' , | s' , , n s' n , m | , g p , m n. s n. ||",
+     "sahityam": "- - - - மா - - - - - - - மான் ம க - | - - - - ளே ம - ணிக் | - - - - க த வம் தாழ்திறவாய் ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , m p p d n s' d d s' d p , m | p p , m m , , , | , , d , , p p g ||",
+     "sahityam": "- - - மா மீர் அ வ - - - - - ளை எ - - | ழுப் - - - பீ - - - | - - - - - ரோ உன் மகள்தான் ||",
+     "meaning": "maameer! avaLai ezhuppeerO * un magaL thaan — Aunty   that girl  will you wake up (she is) your daughter only"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , , , , s , , n. r , r m g m | , , p , p , , , | d n d p p p d m ||",
+     "sahityam": "- - - - - - ஊ - - மை - - யோ அன் - - | - - றி - செவி - - - | - - - - டோ அ னந் தலோ ||",
+     "meaning": "oomaiyO? anRic cevidO? anandhalO? * — Is she dumb? or    Is she deaf? or Is she               tired?"
+    },
+    {
+     "swaram": "m r s , s , , n. r , r , s s p. p. | , , p. , p. , , , | d. n. d. p. p. p. p. g ||",
+     "sahityam": "- - - - ஊ - - - மை - - - யோ அன் - - | - - றி - செவி - - - | - - - - டோ அ னந் தலோ ||"
+    },
+    {
+     "swaram": ", , , , , , s , , n. r , r m g m | , , p , p , , , | d n d p p p p g ||",
+     "sahityam": "- - - - - - ஊ - - மை - - யோ அன் - - | - - றி - செவி - - - | - - - - டோ அ னந் தலோ ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , m , d , n m n. d. d. , p. p. , | , , g m m p p , | p d p , m p m , ||",
+     "sahityam": "- - - ஏ - மப் - பெ ருந் - - - - து யில் - | - - மந் - தி - - - | ரப் பட் - - டா ளோ - - ||",
+     "meaning": "Emap perunthuyil mandhirap pattaaLO? * — (or) curse long sleep    spell      has she been pl            aced under ?"
+    },
+    {
+     "swaram": "s , , m , d , n m n. d. d. , p. p. , | , , , , g , m , | m g d , d p p g ||",
+     "sahityam": "ஏ - - - - மப் - பெ ருந் - - - - து யில் - | - - - - மந் - - - | - - - - தி ரப் பட் டாளோ ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": "s , , , , , m , g p , , m d n s' | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - மா - மா - - - யன் மா - - | தவன் - - - - - - - | - - - - - - - - ||",
+     "meaning": "maamaayan maadhavan vaikundhan enRenRu * — great magician (Lord) Madhavan (L                  ord of) Vaikunta repeating"
+    },
+    {
+     "swaram": ", , , , , , m' , g' p' , , m' d n s' | , , s' , n r' r' , | n r' s' d d n d , ||",
+     "sahityam": "- - - - - - மா - மா - - - யன் மா - - | - - தவன்வை - குந் தன் என் - | - - - - றென் று - - ||"
+    },
+    {
+     "swaram": ", , , , , , m , g p , , m d n s' | , , s' , n r' r' , | n r' s' d d s' d , ||",
+     "sahityam": "- - - - - - மா - மா - - - யன் மா - - | - - தவன்வை - குந் தன் என் - | - - - - றென் று - - ||"
+    },
+    {
+     "swaram": ", , , , , , m p m m d p p p d s' | , , , , n s' , m' | , g' p' , r' n s' n ||",
+     "sahityam": "- - - - - - மா - - - - - மா யன் மா - | தவன் - - - - - - - | - வை - - குந் தன் என் றென்று ||"
+    },
+    {
+     "swaram": "d p d p m m m p p m n. s s r s , | , , , , n. s , m | , g p , r n. n. s ||",
+     "sahityam": "- - - - மா - - - மா யன் - - மா - - - | - - - - த - - - | - வன் - - வை குந் தன் என்றென்று ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , m p p d s' s' d d s' d p , m | p , m m g p , , | p d p , m p m , ||",
+     "sahityam": "- - - நா மன் ப - - ல - - - வும் ந - - | வின் - - - றே லோர் - - | என் - - - பா வாய் - - ||",
+     "meaning": "naamam palavum navinRElOr embaavaay. — names  many    (we will) benefit … Come (Let us do) (the penance of) paav                       ai nOmbu"
+    },
+    {
+     "swaram": "s , , , , , s , , , r , r m g m | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - நா - - - மன் - ப ல வும் ந | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai09-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=JfxOOQqg83g",
+   "https://www.youtube.com/watch?v=Myhf_ReRiJ0"
+  ]
+ }
+}

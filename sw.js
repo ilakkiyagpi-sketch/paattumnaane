@@ -1,17 +1,21 @@
-﻿// Offline support: cache every app file on install, serve from cache first.
+// Offline support: cache every app file on install, serve from cache first.
 // Bump VERSION whenever any file changes so phones pick up the update.
-const VERSION = 'pn-v3';
+const VERSION = 'pn-v4';
 const OCR_CACHE = 'pn-ocr'; // OCR engine from cdn.jsdelivr.net, kept across versions
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/main.js', 'js/ui.js', 'js/music.js', 'js/audio.js', 'js/pitch.js', 'js/practice.js', 'js/pitchview.js', 'js/store.js',
-  'js/ocr.js', 'js/ocrparse.js',
+  'js/ocr.js', 'js/ocrparse.js', 'js/analyze.js',
   'data/ragas.json', 'data/talas.json', 'data/theory.json', 'data/curriculum.json', 'data/catalog.json',
   'data/lessons/sarali.json', 'data/lessons/janta.json', 'data/songs/index.json', 'data/songs/sri-gananatha.json',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'
 ];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+  // also cache every song listed in data/songs/index.json, so all songs work offline
+  e.waitUntil(caches.open(VERSION).then(async c => {
+    await c.addAll(FILES);
+    try { const idx = await (await fetch('data/songs/index.json', { cache: 'no-cache' })).json(); await c.addAll(idx.songs.map(id => `data/songs/${id}.json`)); } catch (_) {}
+  }).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION && k !== OCR_CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));

@@ -1,0 +1,162 @@
+{
+ "id": "tp-01",
+ "type": "song",
+ "title": "Margazhi Thingal (Thiruppavai 1)",
+ "titleTa": "மார்கழித் திங்கள்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "nattai",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #1 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , s , g m , p , , , , , p , | , , g m , p m , | m , m g g p m r ||",
+     "sahityam": "- - - மார் - க ழித்திங் - கள் - - - - - மதி - | - - நி றைந் - த நன் - | னா - - - ளால் - - - ||",
+     "meaning": "maargazhi(th) thingaL madhi niRaindha nannaaLaal — The full moon day of Margazhi is here. What an auspicious day it is!"
+    },
+    {
+     "swaram": ", , , s , g m , p m g m p , p , | , , s' n , n p p | m g m p p m m r ||",
+     "sahityam": "- - - மார் - க ழித்திங் - - - - - கள் - - - | - - ம தி - நி றைந் த | நன் - - - னா ளால் - - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , g m p , m m g p m g m r , | s , r s , g m , | p , , p n , p , ||",
+     "sahityam": "- - - நீ ரா டப் - - போ - - - து வீர் - - | போ - து - - மி னோநே - | ரி - - ழையீர் - - - - ||",
+     "meaning": "neeraada(p) pOdhuveer pOdhuminO nEr izhaiyeer — O dear ornamented girls. Come along, let us go bathe. Come along if you so desire."
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , n n p m m p n n p n , s' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - சீர் மல் கும் - - ஆய்ப் - - - பா - டிச் - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "seer malgum aayppaadi(ch) chelva(ch) chiRumeergaaL — O dear young girls  who thrive in Brindavana (Ayarpadi),  overflowing with prosperity"
+    },
+    {
+     "swaram": ", , , n n p m m p n n p n , s' , | , , n s' , r' s' , | s' , s' n r' s' s' n ||",
+     "sahityam": "- - - சீர் மல் கும் - - ஆய்ப் - - - பா - டிச் - | - - செல் வச் - சி று - | மீர் - காள் - - - - - ||"
+    },
+    {
+     "swaram": "n , , n n p m m p n n p n , s' , | , , n s' , r' s' , | s' , s' n r' s' s' n ||",
+     "sahityam": "சீர் - - - மல் கும் - - ஆய்ப் - - - பா - டிச் - | - - செல் வச் - சி று - | மீர் - - - காள் - - - ||"
+    },
+    {
+     "swaram": "n p m g m p n p r r s n. p. n. , s | , n. s r m r , s | s , s n. r s s n. ||",
+     "sahityam": "சீர் - - - மல் கும் - - ஆய்ப் - - - பா டிச் - - | - செல் - - வச் சி - - | று - மீர் - காள் - - - ||"
+    },
+    {
+     "swaram": "n. p. m g m p n p g m p n s' r' s' s' | s' n s' r' p' m' , s' | s' , s' n r' s' n , ||",
+     "sahityam": "சீர் - - - மல் கும் - - ஆய்ப் - - - பா - - - | டிச் செல் - - வச் சி - - | று - மீர் - காள் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , g' p' m' m' r' s' s' n p p n , s' , | , , s' n , n p p | m , m g g p m r ||",
+     "sahityam": "- - கூர் - வேல் கொ - - டுந் தொ - - ழி - லன்நந்த - | - - கோ - - பன் - - | கு - ம - ரன் - - - ||",
+     "meaning": "koorvEl kodun dhozhilan nandhagOpan kumaran — Narayana -- The son of Nandagopa,                       whose sharp spear is readily so cruel             --"
+    },
+    {
+     "swaram": ", , g p m m r s s n. p. p. n. , s , | g p n m s s n. m | g p n p g p m r ||",
+     "sahityam": "- - கூர் - வேல் கொ - - டுந் தொ - - ழி - லன்நந் - | த - - - கோ பன் - - | கு ம - - ரன் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , p , p , m p , , , , , p , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - ஏ - ரார்ந் - தகண் - - - - - - ணி - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "Eraarndha kaNNi yasOdhai iLam                       singam — The young lion of Yashoda,                     whose eyes are so full of love --"
+    },
+    {
+     "swaram": ", , , p , p , m p , , , , , p , | , , s' n , p m , | m , m g g p m r ||",
+     "sahityam": "- - - ஏ - ரார்ந் - தகண் - - - - - - ணி - | - - ய சோதைஇ - ளம் சிங் - | கம் - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , g m p , m m g p m g m r , | , , s s , g g m | p , , p n , p , ||",
+     "sahityam": "- - - கார் மே னி - - செங் - - - கண் - - - | - - க திர் - ம தி யம்போல் | மு - - கத்தான் - - - - ||",
+     "meaning": "kaar mEni cengaN kadhir madhiyam pOl mugaththaan — With dark body,  red eyes,     face like the sun and moon"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , n n p m m p n n p n , s' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - நா ரா ய - - ண - - - னே - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "naaraayaNanE namakkE paRai tharuvaan — Narayana    alone   will give   us   The drum! (boons)"
+    },
+    {
+     "swaram": ", , , n n p m m p n n p n , s' , | , , n s' , r' s' , | s' , s' n r' s' s' n ||",
+     "sahityam": "- - - நா ரா ய - - ண - - - னே - - - | - - ந மக் - கே ப - | றை - த ரு வான் - - - ||"
+    },
+    {
+     "swaram": "n , , n n p m m p n n p n , s' , | , , n s' , r' s' , | s' , s' n r' s' s' n ||",
+     "sahityam": "நா - - - ரா ய - - ண - - - னே - - - | - - ந மக் - கே பறை - | த - ரு - வான் - - - ||"
+    },
+    {
+     "swaram": "n p m g m p n p r r s n. p. n. , s | , n. s r m r , s | s , s n. r s s n. ||",
+     "sahityam": "- - - - நா ரா ய - ண - - - னே - - - | - ந மக் - கே ப - - | றை - த - ரு வான் - - ||"
+    },
+    {
+     "swaram": "n. p. m g m p n p g m p n s' r' s' s' | , n s' r' p' m' , s' | s' , s' n r' s' n , ||",
+     "sahityam": "- - - - நா ரா ய - - - - - ண னே - - | - ந மக் - கே - - - | ப - றை த ரு வான் - - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , g' p' m' m' r' s' s' n p p n , s' , | , , s' n , n p p | m g p m g m r , ||",
+     "sahityam": "- - பா - ரோர் பு - - க - - - ழப் - - - | - - ப டிந் - தே லோர் - | எம் - - - பா வாய் - - ||",
+     "meaning": "paarOr pugazha(p) padindhElOr empaavaay — So join us in praising his glory, Girls, so that the people   Of the world will celebrate."
+    },
+    {
+     "swaram": ", , g p m m r s s n. p. p. n. , s , | g p n m s s n. m | g p n g' r' , , , ||",
+     "sahityam": "- - பா - ரோர் பு - - க - - - ழப் - - - | ப - - - டிந் தே லோர் - | எம் - - - பாவாய் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "9",
+   "lines": [
+    {
+     "swaram": ", , , s' , g' m' , p' , , , , , p' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - Maar - gazhi thin - gaL - - - - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "maargazhi(th) thingaL — The full moon day of Margazhi is here."
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai01-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=pmBfcjr1etw",
+   "https://www.youtube.com/watch?v=-mrXhDpQIT0",
+   "https://www.youtube.com/watch?v=Wdx-6z_yxhI"
+  ]
+ }
+}

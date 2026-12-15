@@ -1,0 +1,168 @@
+{
+ "id": "alaipayuthe",
+ "type": "song",
+ "title": "Alaipayuthe",
+ "titleTa": "அலைபாயுதே",
+ "composer": "Oothukkadu Venkata Kavi",
+ "language": "Tamil",
+ "raga": "kanada",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 60,
+ "source": "shivkumar.org - Alaipayudhe class notes",
+ "notes": "Words are in English letters (transliteration) as in the source. Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": "n. s , r , , p , p m g , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "alai pA - - - - yu - dE - - - - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "Song"
+    },
+    {
+     "swaram": "n. s , r , , p , p m g , , , g , | g p m r s r , , | s , , , , , s , ||",
+     "sahityam": "alai pA - - - - yu - dE - - - - - kaN - | NA - - enmanam mi - - - | gha - - - - - - - ||"
+    },
+    {
+     "swaram": "n. s , r , , p , p m g , , , g , | g p m r s r , , | r , s , s , s , ||",
+     "sahityam": "alai pA - - - - yudE - - - - - - - kaN - | NA - - enmanam mi - - - | - - - - gha - - - ||"
+    },
+    {
+     "swaram": "n. s , r m p , n g' , , , , , g' , | g' m' p' , , , r' , | s' r' r' s' s' , s' , ||",
+     "sahityam": "alai pA - - - - - - yu-dE--- - - - - - kaN - | NA - - - - - enmanam - | mi - gha - - - - - ||"
+    },
+    {
+     "swaram": "n s' , r' m' p' , n g' , , , , , s' , | n r' s' n p , p p | m n. p. g , m r s ||",
+     "sahityam": "alai pA - - - - - yu- dE---un - - - - - - - | A -nanda mOhana - vE - - - | -nu gA - - - namadil - - ||"
+    },
+    {
+     "swaram": "n. s , r m p , n g' , , , , , s' , | n r' s' n p n p n | p m n. p. g , m s ||",
+     "sahityam": "alai pA - - - - - yu- dE---un - - - - - - - | A -nanda mOhana - vE - - - | - - - - - - nu gAnamadil ||"
+    },
+    {
+     "swaram": "n. s , r , , r , r , g m r s p. , | , , , , , , n. s | , r r p m m g , ||",
+     "sahityam": "alai pA - - - - yu - dE - - - - - - - | - - - - - - kaN - | - -- NA - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , g p m m , , r , | s , , , , , , , | , , , , , , , , ||"
+    },
+    {
+     "swaram": ", , g m , d n , s' , , , , , s' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - nilai - - peyar - - rA- - - - - - du - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , g' m' , d n , s' , , , , , s' , | , , n s' , s' s' , | s' , , n n s' , n ||",
+     "sahityam": "- - nilai - - peyar - - rA- - - - - - du - | - - -shilai - - pOla vE - | - - - nin—ra- - - - - ||"
+    },
+    {
+     "swaram": ", , g' m' , d n , s' r' g' , r' , s' , | , , n s' , s' s' , | s' , , n n s' , n ||",
+     "sahityam": "- - nilai - - peyar - - rA - - - - - du - | - - -shilai - - pOla - - | vE - - - nin—ra- - - - ||"
+    },
+    {
+     "swaram": ", , g' m' , d n , s' r' g' , r' , s' , | , , n s' , r' r' , | r' s' , , r' g' , r' ||",
+     "sahityam": "- - nilai - - peyar - - rA - - - - - du - | - - -shilai - - pOla - - | vE - - - - nin - ra ||"
+    },
+    {
+     "swaram": "d , n s' , n p m d , n p , m m , | d d n p , p m p | n d p , g , , , ||",
+     "sahityam": "nEra - mA- vadari - yAmalE - - mig - - - - - - - | ha vinOda - - - mA - namura | lI- dha rA - - - - - ||"
+    },
+    {
+     "swaram": "d , n r' s' n p m d , n p , m m , | d d n p , p m p | n d p m g m r s ||",
+     "sahityam": "nEra - mA- - vadari yAmalE - - migha - - - - vinOda - - | - - - - - mA - na | mura lI- dharA - en- manam - - ||"
+    },
+    {
+     "swaram": "n. s s , , , n. p. g , , , , , s , | n. r s n. p. n. p. n. | p. m n. p. g , m s ||",
+     "sahityam": "alai pA - - - - - yu-dE - - - - - - un - | A -nanda mOhana - vE - - - | - - - - nu - gA namadil ||"
+    },
+    {
+     "swaram": "n. s , r , , r , r , g m r s p. , | , , , , , , n. s | , r g , , , , , ||",
+     "sahityam": "alai pA - - - - yu - dE - - - - - - - | - - - - - - kaN - | - -- NA - - - - - ||"
+    },
+    {
+     "swaram": ", , d n , d p , p , p , , m p , | m p , p , , m , | p , n d p m g , ||",
+     "sahityam": "- - teLin - - da ni - la - vu - - paTTa paghal - | pOl - - e - - riyu- - | - - - - dE - - - ||"
+    },
+    {
+     "swaram": ", , d n , d p , p , p , , m p , | m p , p , , m , | p , n d p m , g ||",
+     "sahityam": "- - teLin - - da ni - la - vu - - paTTa paghal - | pOl - - e - - riyu- - | - - - - dE - - un ||"
+    },
+    {
+     "swaram": "g g m r , , , , s , , , s , , , | g m , d d , d , | m , d , n r' , p' ||",
+     "sahityam": "Dik kai - nO - - - - kki - - - enn- - - - | i ru - puruvam ne - ri - | yu- - dE - - - - - ||"
+    },
+    {
+     "swaram": ", , g' m' , d n , s' , , s' s' , s' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - kanin - - da unvENu - gAnam - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , g' m' , d n , s' , , s' s' , s' , | , , , s' , s' s' , | s' n r' s' d n , , ||",
+     "sahityam": "- - kanin - - da unvENu - gAnam - - - - - - - | - - - kA-Tril - va ru - | -gu- - - - dE - - - ||"
+    },
+    {
+     "swaram": "d , g m , d n , s' r' , r' s' , s' , | , , , s' , s' s' , | s' n r' s' d n , , ||",
+     "sahityam": "kanin - - - - da unvE - - Nu - - gAnam - - - | - - - kA-Tril - va ru - | -gu- - - - dE - - - ||"
+    },
+    {
+     "swaram": "d , , d , d , m d , d , , m d , | m d , n s' , s' , | s' n r' s' n p , , ||",
+     "sahityam": "- - - -kaN - gaL - sho rugi - - - - o ru - | vidhamai - - - - - varu- - | gu- dE - - - - - - ||"
+    },
+    {
+     "swaram": ", , , d , d , m d , d , , m d , | m d , n s' , s' , | n s' , g' s' n , , ||",
+     "sahityam": "- - - -kaN - gaL - sho rugi - - - - o ru - | vidhamai - - - - - varu- - | gu- dE - - - - - - ||"
+    },
+    {
+     "swaram": "s' s' , s' p p , p m m , m d d , d | m d , n s' n , p | m d , n s' , , , ||",
+     "sahityam": "kaditta - - - manattil - - - u ru - - tti padattai - - | enakku aLittu - - magizhtta - - - | vA - - - - - - - ||"
+    },
+    {
+     "swaram": "s' s' , s' p p , p m m , m d d , d | m d , n s' n , p | m d , n s' , n s' ||",
+     "sahityam": "kaditta - - - manattil - - - u ru - - tti padattai - - | enakku aLittu - - magizhtta - - - | vA - - - oru - - - ||"
+    },
+    {
+     "swaram": "r' r' , r' r' r' , r' g' m' , r' s' s' , s' | m' d , n s' n , p | m d , n s' , , , ||",
+     "sahityam": "tanitta - - - vanattil - - - aNaittu enakku - - uNarcci - - - | koDuTTu - - - mugizhtta - - - | vA - - - - - - - ||"
+    },
+    {
+     "swaram": "s' s' s' s' p p p p m m m m d d d d | m d d n s' n p m | m d , n s' , , , ||",
+     "sahityam": "kalai kaDal alaiyinil - - - - - kadiravan - - - oLiyena - - - | iNaiyiru kazhal-ena - - kkaLitta - - - | vA- - - - - - - - ||"
+    },
+    {
+     "swaram": "n s' r' r' r' r' r' r' r' , s' r' , p' g' , | g' g' m' r' , r' s' s' | n , d n , n s' , ||",
+     "sahityam": "kadari - - - manam uruga nAn azhai kkavO - i - - - - - | dara mA - daruDan - nI kaLi - | kkavO - - - - - - - ||"
+    },
+    {
+     "swaram": "s' s' n s' r' , , , s' s' n s' r' , , , | s' r' s' r' r' , s' r' | p' , g' , , , , , ||",
+     "sahityam": "idu taghu mO- - idu - - - murai yO- - - idu - - - | dharu mam tA- - nO - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "g' g' g' m' r' s' s' n s' n p m n. p. m d | , n s' , , n n p | n n p m g m r s ||",
+     "sahityam": "kuzhal U - - diDum - - - pozhu dA-diDum - - kuzhaigaL pO - lavEmanadu | - vE-danai - - - mighavODu - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "n. s s , , , n. p. g , , , , , s , | n. r s n. p. n. p. n. | p. m n. p. g , m s ||",
+     "sahityam": "alai pA - - - - - yu-dE - - - - - - un - | A -nanda mOhana - vE - - - | - - - - nu - gA namadil ||"
+    },
+    {
+     "swaram": "n. s , r , , r , r , g m r s p. n. | r p m g , , g , | g p m r , , s , ||",
+     "sahityam": "alai pA - - - - yudE - - - - - - - kaN - | NA - - - - - en - | manam mi - - - - gha - ||"
+    },
+    {
+     "swaram": "n. r s n. , , , n. s , , , , , , , | n. r s n. , , , n. | s , , , , , , , ||",
+     "sahityam": "alai pA - - - - - yu dE-- - - - - - - - | alai - pA - - - - yu | dE- - - - - - - - ||"
+    },
+    {
+     "swaram": "n. r s n. , , , n. r , , , , , , , | s , , , , , , , | , , , , , , , , ||",
+     "sahityam": "alai pA - - - - - yu dE-- - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/alaipayudhe-detailed.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=KKAVDdL3E_I",
+   "https://www.youtube.com/watch?v=qPeOjQGST8I"
+  ]
+ }
+}

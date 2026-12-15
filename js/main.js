@@ -149,6 +149,7 @@ function screenLesson(id) {
     lesson.composer && h('span', { class: 'chip ghost' }, lesson.composer));
   app.append(h('p', { class: 'sub' }, lesson.title), meta);
   if (lesson.notes) app.append(h('details', { class: 'notes' }, h('summary', {}, 'About this lesson'), h('p', {}, lesson.notes), lesson.source && h('p', { class: 'muted' }, 'Source: ', lesson.source)));
+  if (lesson.audio && (lesson.audio.classMp3 || lesson.audio.youtube?.length)) app.append(realSinger(lesson.audio));
 
   const pills = h('div', { class: 'pills' });
   const lineBox = h('div', { class: 'linebox' });
@@ -394,7 +395,8 @@ function screenSongs() {
   for (const l of [...D.lessons.values()].filter(l => l.type !== 'varisai')) list.append(songRow(l));
   for (const l of mine) list.append(songRow(l, true));
   app.append(list);
-  app.append(h('h2', { class: 'sec' }, 'Tamil songs to add'), h('p', { class: 'muted' }, 'Commonly sung settings. Tap one to add its notation from your book (check the raga in your book).'));
+  app.append(h('a', { class: 'btn block', href: '#/analyze' }, '🎧 Find raga & swaras from a recording'));
+  app.append(h('h2', { class: 'sec' }, 'More Tamil songs'), h('p', { class: 'muted' }, '🎤 = ready to learn · 📖 = lyrics, add the tune from your book · + = add from your book.'));
   const fams = {};
   D.catalog.forEach((s, i) => (fams[s.family] ||= []).push([s, i]));
   for (const [fam, arr] of Object.entries(fams)) {
@@ -402,10 +404,108 @@ function screenSongs() {
     const l2 = h('div', { class: 'list' });
     for (const [s, i] of arr) {
       const r = M.getRaga(s.raga);
-      l2.append(h('a', { class: 'row', href: `#/song/${i}` }, h('span', { class: 'ico' }, s.lyrics ? '📖' : '+'), h('div', {}, h('b', {}, s.titleTa), h('small', {}, `${s.title} · ${s.composer} · ${s.raga === 'ragamalika' ? 'Ragamalika' : M.ragaLabel(r)} · ${tala(s.tala).name}${s.lyrics ? ' · lyrics' : ''}`))));
+      l2.append(h('a', { class: 'row', href: s.lesson ? `#/lesson/${s.lesson}` : `#/song/${i}` }, h('span', { class: 'ico' }, s.lesson ? '🎤' : s.lyrics ? '📖' : '+'), h('div', {}, h('b', {}, s.titleTa), h('small', {}, `${s.title} · ${s.composer} · ${s.raga === 'ragamalika' ? 'Ragamalika' : M.ragaLabel(r)} · ${tala(s.tala).name}${s.lyrics ? ' · lyrics' : ''}`))));
     }
     app.append(l2);
   }
+}
+
+// --------- Find raga, Sa and swaras from a recording ---------
+function screenAnalyze() {
+  app.append(topbar('Find raga & swaras · ராகம் அறிய', '#/songs'));
+  app.append(card(h('p', {}, 'Choose a song recording (mp3, m4a, wav… from your phone). The app listens to it on your phone and estimates its Sa (shruti), the raga, the swaras of the melody and the speed.'),
+    h('p', { class: 'muted' }, 'Works best with a clear solo voice or a slow class recording. With violin, mridangam or film orchestra the result is rougher. Gamakas are written as their main swara. Always check by ear. Tala cannot be heard reliably by a computer, so the app only suggests it.')));
+  const inp = h('input', { type: 'file', accept: 'audio/*,video/mp4', style: { display: 'none' } });
+  const btn = h('button', { class: 'btn primary block' }, '🎧 Choose a recording');
+  const prog = h('progress', { max: 1, value: 0, style: { display: 'none', width: '100%' } });
+  const st = h('p', { class: 'ocr-status' }, '');
+  const res = h('div', {});
+  btn.onclick = () => inp.click();
+  app.append(card(btn, inp, st, prog), res);
+  let stopPlay = null;
+  inp.onchange = async () => {
+    const file = inp.files[0]; inp.value = ''; if (!file) return;
+    res.innerHTML = ''; btn.disabled = true; prog.style.display = ''; prog.value = 0;
+    try {
+      const A = await import('./analyze.js');
+      st.textContent = 'Opening the recording…';
+      const dec = await A.decodeFile(file, ac());
+      st.textContent = `Listening to ${Math.round(dec.seconds)} seconds${dec.fullSeconds > dec.seconds + 1 ? ` (first 4 minutes of ${Math.round(dec.fullSeconds / 60)})` : ''}…`;
+      const tr = await A.track(dec.data, dec.sr, v => { prog.value = v; });
+      const an = A.analyse(tr);
+      prog.style.display = 'none';
+      if (!an) { st.textContent = 'I could not hear a clear melody in this recording.'; return; }
+      st.textContent = `✓ ${file.name}`;
+      show(A, an, file.name);
+    } catch (e) { prog.style.display = 'none'; st.textContent = 'Could not read this file: ' + (e.message || e); }
+    finally { btn.disabled = false; }
+  };
+  function show(A, an, name) {
+    res.innerHTML = '';
+    let ci = 0, ri = 0;
+    const saSel = h('select', {}, an.cands.slice(0, 5).map((c, i) => { const hz = 55 * Math.pow(2, c.tonicCents / 1200); const k = nearestKattai(hz); return h('option', { value: i }, `${i === 0 ? 'Most likely: ' : ''}${Math.round(hz)} Hz · ${k.k} kattai (${k.note})`); }));
+    const body = h('div', {});
+    saSel.onchange = () => { ci = +saSel.value; ri = 0; render(); };
+    res.append(card(h('h3', {}, 'ஸ · Sa (shruti) of the recording'), saSel, h('p', { class: 'muted' }, 'If the raga below looks wrong, try the next Sa: the loudest steady note is not always Sa.')), body);
+    function render() {
+      body.innerHTML = '';
+      const c = an.cands[ci];
+      const r = c.ranked[ri].raga;
+      const notes = A.notesFor(an, c.tonicCents, r);
+      const tp = A.tempo(an, notes);
+      const lines = A.toNotation(notes, tp.bpm, r);
+      // raga choices
+      const top = c.ranked.slice(0, 6);
+      const best = top[0].score;
+      body.append(card(h('h3', {}, 'ராகம் · Raga (best matches)'),
+        h('div', { class: 'list' }, top.map((x, i) => h('button', { class: 'row' + (i === ri ? ' on' : ''), onclick: () => { ri = i; render(); } },
+          h('span', { class: 'ico' }, i === ri ? '●' : '○'), h('div', {}, h('b', {}, M.ragaLabel(x.raga)), h('small', {}, `${x.raga.isMela ? `Melakarta ${x.raga.mela}` : `Janya of mela ${x.raga.mela}`} · match ${Math.max(0, Math.round(100 * x.fit))}%${i ? '' : ' · most likely'}`))))),
+        h('p', { class: 'muted' }, 'Ragas with the same swaras (e.g. Mohanam and Bhupalam-like scales) can only be told apart by their phrases and gamakas — trust your ears and your book.')));
+      // swara usage
+      const used = c.prof.map((v, k) => [v, k]).filter(([v]) => v > 0.02);
+      body.append(card(h('h3', {}, 'Swaras heard'), h('div', { class: 'usage' }, used.map(([v, k]) => h('div', {}, h('b', {}, M.POS_NAMES[k]), h('meter', { min: 0, max: 0.3, value: v }))))));
+      // tempo + tala suggestion
+      const cyc = tp.cycle[0];
+      const talaGuess = { 8: 'Adi (8 beats)', 7: 'Misra chapu (7)', 6: 'Rupaka (3 beats, counted 6)', 5: 'Khanda chapu (5)', 3: 'Rupaka / Tisra (3)' }[cyc.beats];
+      body.append(card(h('h3', {}, 'தாளம் · Speed and tala'), h('p', {}, `Speed ≈ ${tp.bpm} beats per minute. Possible tala: ${talaGuess} — low confidence, check by clapping along.`)));
+      // notation
+      const pre2 = h('pre', { class: 'raw' }, lines.join('\n'));
+      const grids = h('div', {});
+      lines.slice(0, 3).forEach(l => grids.append(notationGrid(M.parseLine(l, '', r))));
+      const play = h('button', { class: 'btn' }, '▶ Play detected swaras');
+      play.onclick = () => {
+        if (stopPlay) { stopPlay.stop(); stopPlay = null; play.textContent = '▶ Play detected swaras'; return; }
+        const ev = M.parseLine(lines.slice(0, 4).join('  '), '', r).events;
+        stopPlay = playSequence(ev, saHz(), 60 / tp.bpm / 2, set().guideVol); play.textContent = '■ Stop';
+        setTimeout(() => { stopPlay = null; play.textContent = '▶ Play detected swaras'; }, 1000 * (60 / tp.bpm / 2) * 64 + 500);
+      };
+      const make = h('button', { class: 'btn primary' }, '➕ Make a lesson from this');
+      make.onclick = () => {
+        sessionStorage.setItem('pn.prefill', JSON.stringify({ text: lines.join('\n\n'), raga: r.id, tala: 'adi', nadai: 2, tempo: tp.bpm, title: name.replace(/\.[^.]+$/, ''), source: `Detected from recording: ${name}` }));
+        go('#/song-edit/new?prefill=1');
+      };
+      body.append(card(h('h3', {}, 'ஸ்வரம் · Swaras of the melody'), h('p', { class: 'muted' }, `${lines.length} lines (2 swaras per beat, Adi). First lines:`), grids,
+        h('div', { class: 'actions' }, play, make),
+        h('p', { class: 'muted' }, 'Played in your own shruti. "Make a lesson" opens the song editor with these swaras: correct them by ear, add the lyrics under them, then practise line by line.'),
+        h('details', { class: 'notes' }, h('summary', {}, 'All swaras (text)'), pre2)));
+    }
+    render();
+  }
+  cleanup = () => { if (stopPlay) stopPlay.stop(); };
+}
+function nearestKattai(hz) {
+  while (hz > 260) hz /= 2; while (hz < 123) hz *= 2;
+  return M.KATTAI.reduce((b, k) => Math.abs(Math.log2(k.hz / hz)) < Math.abs(Math.log2(b.hz / hz)) ? k : b);
+}
+
+// Real human recordings (need internet): a teacher's class recording and concert versions
+function realSinger(a) {
+  const box = h('details', { class: 'notes singer', open: true }, h('summary', {}, '🎧 Hear a real singer'));
+  if (a.classMp3) box.append(h('p', { class: 'muted' }, 'A teacher sings this song slowly, line by line. Listen to a line here, then sing it below with the app.'),
+    h('audio', { controls: true, preload: 'none', src: a.classMp3 }));
+  if (a.youtube?.length) box.append(h('p', { class: 'muted' }, 'Concert versions on YouTube:'), h('div', { class: 'actions' }, a.youtube.map((u, k) => h('a', { class: 'btn small', href: u, target: '_blank', rel: 'noopener' }, `▶ Version ${k + 1}`))));
+  box.append(h('p', { class: 'muted' }, 'Needs internet. Singers may sing in a different shruti from yours; the app always guides you in your own shruti.'));
+  return box;
 }
 
 // Lyrics with a 🗣 button per line (phone's Tamil voice)
@@ -429,7 +529,8 @@ function screenSongInfo(i) {
     r ? h('a', { class: 'chip', href: `#/raga/${r.id}` }, 'ராகம்: ', M.ragaLabel(r)) : h('span', { class: 'chip' }, 'ராகமாலிகை · Ragamalika'),
     h('span', { class: 'chip' }, 'தாளம்: ', `${tala(s.tala).nameTa} · ${tala(s.tala).name}`)));
   if (s.notes) app.append(card(h('p', {}, s.notes)));
-  app.append(card(h('h3', {}, '🎤 To sing it with the guide voice'),
+  if (s.lesson) app.append(h('a', { class: 'btn primary block', href: `#/lesson/${s.lesson}` }, '🎤 Learn this song now'));
+  else app.append(card(h('h3', {}, '🎤 To sing it with the guide voice'),
     h('p', {}, 'The guide voice needs the tune (swaras). Take a photo of this song\'s notation page in your book: the app reads it, puts these words under the swaras, and then teaches you line by line, singing the words with you.'),
     h('a', { class: 'btn primary block', href: `#/song-edit/new?c=${i}` }, '📷 Add the tune from my book')));
   if (s.lyrics) {
@@ -474,7 +575,12 @@ function parseSongText(text) {
 function screenSongEdit(id, query) {
   const existing = id !== 'new' ? S.get().userSongs.find(s => s.id === id) : null;
   const cat = query.get('c') != null ? D.catalog[+query.get('c')] : null;
-  const song = existing ? structuredClone(existing) : {
+  let pre = null;
+  if (query.get('prefill')) { try { pre = JSON.parse(sessionStorage.getItem('pn.prefill') || 'null'); } catch (_) {} }
+  const song = existing ? structuredClone(existing) : pre ? {
+    id: `my-${Date.now()}`, type: 'song', title: pre.title || '', titleTa: '', composer: '', raga: pre.raga, tala: pre.tala || 'adi', nadai: pre.nadai || 2, tempo: pre.tempo || 60,
+    language: 'Tamil', source: pre.source || 'Detected from a recording', notes: 'Swaras detected automatically from a recording: check them by ear and correct them.', sections: []
+  } : {
     id: `my-${Date.now()}`, type: 'song', title: cat?.title || '', titleTa: cat?.titleTa || '', composer: cat?.composer || '',
     raga: cat && cat.raga !== 'ragamalika' ? (M.getRaga(cat.raga)?.id || 'mela-15') : 'mela-15', tala: cat?.tala || 'adi', nadai: 1, tempo: 60, language: 'Tamil', source: '', notes: cat?.notes || '', sections: []
   };
@@ -489,7 +595,7 @@ function screenSongEdit(id, query) {
   const nadaiSel = h('select', {}, [[1, '1 swara per beat'], [2, '2 swaras per beat'], [3, '3 per beat (tisra)'], [4, '4 per beat']].map(([v, t]) => h('option', { value: v, selected: v === song.nadai }, t)));
   const source = h('input', { value: song.source, placeholder: 'Book name and page' });
   const ta = h('textarea', { rows: 14, spellcheck: 'false', placeholder: '# Pallavi\ns r g m | p , | g m ||\nஸ ரி க ம | பா - | க ம ||\n> meaning (optional)\n\n(blank line before the next line)' });
-  ta.value = existing ? serializeSong(song) : '';
+  ta.value = existing ? serializeSong(song) : pre ? pre.text : '';
   const preview = h('div', {});
   const ragaInfo = h('p', { class: 'muted' });
   const help = h('details', { class: 'notes' }, h('summary', {}, 'How to type notation'), h('div', { html: `
@@ -714,7 +820,7 @@ function route() {
   const [path, qs] = (location.hash || '#/today').split('?');
   const query = new URLSearchParams(qs || '');
   const parts = path.replace(/^#\//, '').split('/');
-  const tab = { lesson: '#/learn', warmup: '#/today', setup: '#/today', 'song-edit': '#/songs', song: '#/songs', ragas: '#/theory', raga: '#/theory', talas: '#/theory' }[parts[0]] || `#/${parts[0]}`;
+  const tab = { lesson: '#/learn', warmup: '#/today', setup: '#/today', 'song-edit': '#/songs', song: '#/songs', analyze: '#/songs', ragas: '#/theory', raga: '#/theory', talas: '#/theory' }[parts[0]] || `#/${parts[0]}`;
   try {
     switch (parts[0]) {
       case 'learn': screenLearn(); break;
@@ -724,6 +830,7 @@ function route() {
       case 'songs': screenSongs(); break;
       case 'song-edit': screenSongEdit(parts[1] || 'new', query); break;
       case 'song': screenSongInfo(parts[1]); break;
+      case 'analyze': screenAnalyze(); break;
       case 'theory': parts[1] ? screenTheoryLesson(parts[1]) : screenTheory(); break;
       case 'ragas': screenRagas(); break;
       case 'raga': screenRaga(decodeURIComponent(parts[1])); break;

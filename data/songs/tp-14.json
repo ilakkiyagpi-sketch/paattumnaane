@@ -1,0 +1,161 @@
+{
+ "id": "tp-14",
+ "type": "song",
+ "title": "Ungakal Puzhai (Thiruppavai 14)",
+ "titleTa": "உங்கள் புழக்கடைத்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "anandabhairavi",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #14 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , p , p , p p , , , p , n , | p m , g m p m , | m , n. g , g g , ||",
+     "sahityam": "- - - உங் - கள் - புழக் க - - - டைத் - - - | தோட் - - - டத் து வா - | - - - - - வி யுள் - ||",
+     "meaning": "uNGkaL puzhaikkataith thOttaththu vaaviyuL *"
+    },
+    {
+     "swaram": ", g s p. , p. , p. p. , , , p. , n. , | p. m , g m p m , | m , n. g , g g , ||",
+     "sahityam": "- உங் - - - கள் - பு ழக்க - - - டைத் - - - | தோட் - - - டத் து - - | வா - - - - வி யுள் - ||"
+    },
+    {
+     "swaram": "g n. s p. , p. , p. n. r s d. p. , , n. | n. , m g m p d , | g p d g , g g , ||",
+     "sahityam": "உங் - - - - கள் - பு ழக் - - - க - - - | டைத் - - - தோட் - - - | டத் து - - - வா வியுள் - ||"
+    },
+    {
+     "swaram": "p g r p , p , p n r' s' d p , , n | n , m g m p p , | g p d g , g g , ||",
+     "sahityam": "- - - - - உங் - கள்பு ழக் - - - க - - - | டைத் - - - தோட் - - - | டத் து வா - - வி யுள் - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , , g , m , n. , p. , p. g m s | , , n. s g r g , | , g m , m m m , ||",
+     "sahityam": "- - - - செங் - - - க - ழு - னீர் வாய் நெ கிழ்ந்து | - - ஆம் - பல் வாய் - - | - கூம் - - பி ன காண் - ||",
+     "meaning": "ceNGkazhunIr vaay nekizhn^thu aampal vaay kUmpina kaaN *"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , p , n m , m p s' , , s' , s' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - செங் - கற் பொ - - டிக் - - - கூ - ரை - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "ceNGkal potikkUrai veNpal thavaththavar *"
+    },
+    {
+     "swaram": ", , p , n m , m p s' , , s' , s' , | , , , , , , , , | , , , , , s' r' n ||",
+     "sahityam": "- - செங் - கற் பொ - - டிக் - - - கூ - ரை - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "p g g , n. m , m p s' , , s' , s' , | , , , , , , n s' | g' r' g' m' p' r' r' n ||",
+     "sahityam": "- - - - செங் கற் - - பொ டிக் - - கூ - ரை - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "p g g , n. m , m p s' , , s' , r' n | , , n s' g' r' g' r' | s' s' r' s' n n s' , ||",
+     "sahityam": "- - - - செங் கற் - - பொ டிக் - - கூ - ரை - | - - - - வெண் பல் - - | த - - - வத் த வர் - ||"
+    },
+    {
+     "swaram": ", , p r n. p. , p. n. r g s , s , r | n. , n. m , g g g | g s r m r s s , ||",
+     "sahityam": "- - செங் - கற் பொ - - டிக் - - - - கூ - ரை | வெண் - - - - பல் - - | த வத் - - த வர் - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , p. s , , s s s r s n. p. p. , | , , g m n. p. m , | m , n. g , g g , ||",
+     "sahityam": "- - - தங் கள் - - திருக் கோ - - - யில் - - - | - - சங் கிடு வான் போ - - | - - - - - தன் றார் - ||",
+     "meaning": "thaNGkaL thirukkOyil caNGkituvaan pOthan^thaar *"
+    },
+    {
+     "swaram": ", , , , , , p , s' , , , s' s' r' d | , , p s' g' r' g' m' | p' m' g' r' s' r' d m ||",
+     "sahityam": "- - - - - - தங் - கள் - - - தி ருக் கோ யில் | - - சங் கிடு வான் - - - | - - - - போ தன் றார் - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": "n. s r g p , , , p , p , p , , n | , , , , , m g , | m p , n p m n. r ||",
+     "sahityam": "- - - - எங் - - - - - - - க - - ளைமுன் | னம் - - - - எ - - | ழுப் பு - - வான் வாய் பே சும் ||",
+     "meaning": "eNGkaLai munnam ezhuppuvaan vaaypEcum *"
+    },
+    {
+     "swaram": ", g r g p , , , p , p , p , , n | , , , , , m g , | m p , n p g n. r ||",
+     "sahityam": "- - - - எங் - - - க - ளை - முன் - - - | னம் - - - - எ - - | ழுப் பு - - வான் வாய் பே சும் ||"
+    },
+    {
+     "swaram": ", m r g p , , , p , p , p n d d | , , m g m p d , | g p d g , g g , ||",
+     "sahityam": "- - - - எங் - - - - - - - க ளை முன் - | - - னம் - எ ழுப் பு - | வான் வாய் - - - பே சும் - ||"
+    },
+    {
+     "swaram": "p g r p , p , p p r d. n. p. , , n. | n. , m g m p p , | g p d g , g g , ||",
+     "sahityam": "- - - - - எங் - களை முன் - - - - - - - | னம் - - - எ ழுப் - - | பு வான் வாய் - - பே சும் - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , p , n m m p s' s' , , s' n n s' | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - சங் - கோ டு - - சக் - - - க ரம் - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "caNGkOtu cakkaram En^thum thatakkaiyan *"
+    },
+    {
+     "swaram": ", , , , , p , n n p m , m p , s' | , , , n s' g' r' , | r' s' s' s' n n s' , ||",
+     "sahityam": "- - - - - சங் - - கோ - - - டு சக் - கரம் | - - - ஏந் தும் - - - | த டக் - - கை யன் - - ||"
+    },
+    {
+     "swaram": ", , , , , , p n s' , r' s' n d p r | r n. n. m , g g g | g s r m r s s , ||",
+     "sahityam": "- - - - - - சங் - கோ - - - டு சக் க - | ரம் - - - - ஏந் தும் - | த டக் - - கை யன் - - ||"
+    },
+    {
+     "swaram": ", , , , , , p. n. s , r s n. d. p. r | , , n. m , g g g | g s r m r s s , ||",
+     "sahityam": "- - - - - - சங் - கோ - - - டு சக் க ரம் | - - ஏந் - - தும் - - | த டக் - - கை யன் - - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , , , p. , s , , , s s s d. | , , g m p n p m | m , n. g , g g , ||",
+     "sahityam": "- - - - - - தங்கள் - தி - - - ருக் கோ யில் - | - - சங் கி டு - - - | வான் - - - - போ தன் - ||",
+     "meaning": "paNGkayak kaNNaanaip paatu ElOr empaavaay.."
+    },
+    {
+     "swaram": ", , , p s' , , , s' , , , s' g' s' p | , , m m p n p m | m , n. g , g g , ||",
+     "sahityam": "- - - தங்கள் தி - - - ருக் - - - கோ யில் - - | - - சங் கி டு - - - | வான் - - - - போ தன் - ||"
+    },
+    {
+     "swaram": ", , , p s' , , , s' , , , s' g' s' p | , , m m p n p m | m , , , n. m g , ||",
+     "sahityam": "- - - தங்கள் தி - - - ருக் - - - கோ யில் - - | - - சங் கி டு - - - | வான் - - - - - - - ||"
+    },
+    {
+     "swaram": ", g g , , , , , g p d , g , d m | , , , r g m p m | g , r , g g p , ||",
+     "sahityam": "- தங் கள் - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai14-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=mzKd1HLOuqk",
+   "https://www.youtube.com/watch?v=BB2z4QiIZzs"
+  ]
+ }
+}

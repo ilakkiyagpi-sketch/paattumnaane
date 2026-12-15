@@ -24,7 +24,8 @@
      ]
     }
    ],
-   "lyricsSource": "Project Madurai: Nalayira Divya Prabandham (pmuni0005_02)"
+   "lyricsSource": "Project Madurai: Nalayira Divya Prabandham (pmuni0005_02)",
+   "lesson": "tp-01"
   },
   {
    "title": "Vaiyathu vazhveergal",
@@ -49,7 +50,8 @@
      ]
     }
    ],
-   "lyricsSource": "Project Madurai (pmuni0005_02)"
+   "lyricsSource": "Project Madurai (pmuni0005_02)",
+   "lesson": "tp-02"
   },
   {
    "title": "Ongi ulagalandha",
@@ -74,7 +76,8 @@
      ]
     }
    ],
-   "lyricsSource": "Project Madurai (pmuni0005_02)"
+   "lyricsSource": "Project Madurai (pmuni0005_02)",
+   "lesson": "tp-03"
   },
   {
    "title": "Thodudaiya seviyan",
@@ -156,7 +159,8 @@
    "raga": "bhairavi",
    "tala": "adi",
    "pd": true,
-   "family": "Rama Natakam"
+   "family": "Rama Natakam",
+   "lesson": "yaro-ivar"
   },
   {
    "title": "Thiruvadi charanam",
@@ -192,7 +196,8 @@
    "raga": "kanada",
    "tala": "adi",
    "pd": true,
-   "family": "Krishna songs"
+   "family": "Krishna songs",
+   "lesson": "alaipayuthe"
   },
   {
    "title": "Thaye Yashoda",
@@ -201,7 +206,8 @@
    "raga": "mela-8",
    "tala": "adi",
    "pd": true,
-   "family": "Krishna songs"
+   "family": "Krishna songs",
+   "lesson": "thaye-yashoda"
   },
   {
    "title": "Chinnanchiru kiliye",

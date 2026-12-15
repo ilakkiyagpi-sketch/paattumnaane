@@ -1,0 +1,159 @@
+{
+ "id": "tp-12",
+ "type": "song",
+ "title": "Kanaithi Ilan (Thiruppavai 12)",
+ "titleTa": "கனைத்து இளம்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "kedaragowla",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #12 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , , , , r , r , r , r r m g | , , , , , , n. , | s , r m r s n. p. ||",
+     "sahityam": "- - - - - - இ - னித் - - - தான் எ ழுந் திராய் | ஈ - - - - - தென் - | ன - பேர் - உ றக் - - ||",
+     "meaning": "kanaiththiLan kaRRerumai kanRukku irangi * — calling out, (The) young   crying  buffaloes  ,  for the calv             es  showing motherly affection"
+    },
+    {
+     "swaram": ", , , , , , r , r , r , r r m g | , , , n. s r r , | s , n. n. d. p. p. , ||",
+     "sahityam": "- - - - - - இ - னித் - - - தான் எ ழுந் திராய் | - - - ஈதென் ன பேர் உ - | - - - - றக் - - - ||"
+    },
+    {
+     "swaram": ", , , , , , r , r , r , r r d. g | s , , n. s r r , | n. s r n. n. p. p. , ||",
+     "sahityam": "- - - - - - இ - னித் - - - தான் எ ழுந் திராய்ஈ | தென் - - - ன பேர் - - | உ - - - றக் - - - ||"
+    },
+    {
+     "swaram": ", , , , , , r , r , r , r r d. r | s , , n. s r r , | p n r' n n p p , ||",
+     "sahityam": "- - - - - - இ - னித் - - - தான் எ ழுந் திராய்ஈ | தென் - - - ன பேர் - - | உ - - - றக் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , , , , n , s' , r' , r' r' p' m' | m' m' g' , s' , s' , | r' , m' , m' p' m' s' ||",
+     "sahityam": "- - - - - - நி - னைத் - - - து மு லை வழியே | - - - - - - - - | - - - - நின் று பால் சோர ||",
+     "meaning": "ninaiththu mulai vazhiyE ninRu paal cOra * — thinking (of those calves) (their) breasts -through them-     standing     milk     flows."
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , , , , r' p' m' g' g' s' s' r' s' r' | , , r' r' m' g' r' , | , s' n , , s' , , ||",
+     "sahityam": "- - - - - - Na - nai-thil-lam - - - cE- - - Raakkum | - - naR - cel- - van - | - than- - - - gaay - - ||",
+     "meaning": "nanaiththillam cERaakkum naR celvan thangaay * — Wet (now the) house   swampy  has become. (Oh you) good    prospero                              us cowherd   sister (of Lord Krishna's friend)!"
+    },
+    {
+     "swaram": ", , , , , , r' p' m' g' g' s' s' r' s' r' | , , r' m' m' g' r' , | s' n n g' n r' d p ||",
+     "sahityam": "- - - - - - Na - nai-thil-lam - - - cE- - - Raakkum | - - naR - cel- - van - | than- - - - - - - gaay ||"
+    },
+    {
+     "swaram": "n d p m r p m g g s s , r m r r | , , r m m g r , | s n. s r n. p. p. , ||",
+     "sahityam": "- - - - Na - - - nai-thil-lam - - - cE- - - Raakkum | - - naR - cel- - - - | van than- - - - - gaay - ||"
+    },
+    {
+     "swaram": "n. d. p. m r p m g g s s , r m r r | , , , , r , , , | r , r , r s g d ||",
+     "sahityam": "- - - - Na - - - nai-thil-lam - - - cE- - - Raakkum | - - - - naR - - - | cel- - - - - van than- gaay ||"
+    },
+    {
+     "swaram": "n d p m r p m g g s s , r s r r | , , , , r , p , | r , r , r n. g d ||",
+     "sahityam": "- - - - Na - - - nai-thil-lam - - - cE- - - - | - - - - Raakkum - - - | naR - - - cel- - van than----gaay ||"
+    },
+    {
+     "swaram": "d d m g r p m g g s s , r s r r | , , r p m g r , | n. r s r n. p. m p ||",
+     "sahityam": "- - - - Na - - - nai-thil-lam - - - cE- - - - | - - Raakkum - naR cel- - - | - van than- - - - - gaay ||"
+    },
+    {
+     "swaram": "d d m g r p m g g s s , r s r r | , , r p m g r , | s n. s r n. p. p. , ||",
+     "sahityam": "- - - - Na - - - nai-thil-lam - - - cE- - - - | - - Raakkum - naR cel- - - | - van than- - - - gaay - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , , , , n. , s , r , s s r p | , , m p d n d p | p m g m r r r , ||",
+     "sahityam": "- - - - - - ப - னித் - த - லை வீ ழ - | - - நின் வா சற் க - - | டை - - - பற் றிச் - - ||",
+     "meaning": "paniththalai vIzha nin vaacaR kadai paRRic * — mist (on our) heads   (is) falling  (and we)  your    outside entrance (are)  holdi                      ng on to."
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , r m r m , , p , p p , p , | , , , , m , p , | d , , , p p m r ||",
+     "sahityam": "- - - சி னத் தி னால் - - தென் - இ லங் - கைக் - | - - - - கோ - - - | மா - - - னைச் செற் ற - ||",
+     "meaning": "cinaththinaal thennilangaik kOmaanaic ceRRa * — because of anger    Southern Lanka's   ruler      (was) destroy                    ed (by the Lord)"
+    },
+    {
+     "swaram": ", , , r m r m , , p , p p , m , | , , , , m , p , | d , , , p p m r ||",
+     "sahityam": "- - - சி னத் தி னால் - - தென் - இ லங் - கைக் - | - - - - கோ - - - | மா - - - னைச் செற் ற - ||"
+    },
+    {
+     "swaram": ", , , , , , r , m , r , m r p p | , , , , m , p , | d , , , p p m r ||",
+     "sahityam": "- - - - - - சி - னத் - - - தி னால் தென் - | இலங்கைக் - - - - - - - | கோ - - - மா னைச் செற் ற ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , , , , r d. d. p. m , g g r m | , , , , , , r m | , m g r m p p s' ||",
+     "sahityam": "- - - - - - ம - னத் துக் - - கு இ னி - | யா - - - - - னைப் - | - பா - - ட வும் நீ வாய்திற ||",
+     "meaning": "manaththukku iniyaanaip paadavum nI vaay thiRavaay * — For the mind      sweet thoughts   we are singing.   You    mouth (are)    not opening"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , , , r' , m' g' g' s' s' r' s' r' | , , r' r' m' g' r' , | s' s' s' r' n p p , ||",
+     "sahityam": "- - - - - - இ - னித் - - - தான் எ ழுந் திராய் | - - ஈ - தென் - - - | ன பேர் உ - றக் கம் - - ||",
+     "meaning": "iniththaan ezhundhiraay eedhenna pEruRakka                   m * — Now at least    wake up       .   What i           s this    big sleep ?"
+    },
+    {
+     "swaram": "n d p m r p m g g s , , s m r r | , , r m r r g r | s n. s r n. p. p. , ||",
+     "sahityam": "- - - - இ - - - னித் - - - தான் எ ழுந் - | - - தி ராய் ஈ தென் - - | ன பேர் - - உ றக் கம் - ||"
+    },
+    {
+     "swaram": "n. d. p. m r p m g g s , , s s r r | , , , , r , p , | r , r , r n. g d ||",
+     "sahityam": "- - - - இ - - - னித் - - - தான் எ ழுந் - | - - - - தி - - - | ராய் - - - ஈ தென் ன பேர்உறக்கம் ||"
+    },
+    {
+     "swaram": "d d m g r p m g g s , , s s r r | , , r p m g r , | s n. s r n. p. p. , ||",
+     "sahityam": "- - - - இ - - - னித் - - - தான் எ ழுந் - | - - தி - ராய் ஈ - - | தென் ன - - பேர் உ றக்கம் - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , , , , m , p , r , s s r p | , , m p d n d p | p m g m r r m m ||",
+     "sahityam": "- - - - - - அ - னைத் - து - இல் லத் - - | - - தா ரும்அ றிந் தே - - | லோர் - - - எம் பா - - ||",
+     "meaning": "anaiththillath thaarum aRindhu ElOr empaavaay. — Other     house people    none (of them have) forgotten ? (They are awake)                    . Come (Let us do) (the penance of) paavai"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai12-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=xm-Y31sWx74",
+   "https://www.youtube.com/watch?v=NlHC2ki8JC0"
+  ]
+ }
+}

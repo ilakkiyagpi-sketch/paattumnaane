@@ -127,7 +127,7 @@ export function parseLine(swaram, sahityam, raga) {
     aks.push(...r.items);
     if (trail && aks.length) bars.push({ at: aks.length - 1, type: trail });
   }
-  if (aks.length && aks[0].kind === 'karvai') errors.push('Line starts with a karvai (,)');
+  // leading karvais (; ,) are a rest before the first swara (songs often start after the beat)
 
   // Resolve swarasthana variants using direction of movement
   const maps = raga ? ragaMaps(raga) : { aro: {}, ava: {}, parent: {} };

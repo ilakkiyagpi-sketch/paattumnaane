@@ -22,3 +22,8 @@ Collected December 2026. Lyrics/notation of public-domain composers may be store
 
 ## Not used
 - Commercial recordings (YouTube, Spotify) — copyrighted; the app synthesises its own guide voice and tanpura instead.
+
+
+## Song notation used in the app (added 2026-12-15)
+- shivkumar.org/music — free class notes by Shivkumar Kalyanaraman (Thiruppavai 1–30, Alaipayudhe, Thaye Yashoda, Yaro Ivar Yaro, many more) with class MP3s. Converted with `tools/convert_shivkumar.py` (Adi, 4 units per beat; lowercase 1, UPPERCASE 2; fast clusters simplified; octave inferred). Only PDFs that convert with zero problem rows are included. 18 Thiruppavai PDFs use a layout without the 1–8 beat header and are not converted yet.
+- Project Madurai (pmuni0005_02) — Tamil text of the Thiruppavai, used for the Tamil sahityam.

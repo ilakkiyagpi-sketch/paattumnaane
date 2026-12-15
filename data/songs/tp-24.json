@@ -1,0 +1,159 @@
+{
+ "id": "tp-24",
+ "type": "song",
+ "title": "anru Ivvulagam (Thiruppavai 24)",
+ "titleTa": "அன்று இவ்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "sindhubhairavi",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #24 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , p , p p , m d m g , , g , | g p m r s , s , | n. r n. d. , d. s , ||",
+     "sahityam": "- - - அன் - று இவ் - உ ல கம் - - - அ - | ளந் தாய் - - அ - டி - | போற் - - - - றி - - ||",
+     "meaning": "anRu ivvulakam aLan^thaay ati pORRi *"
+    },
+    {
+     "swaram": ", , , p. , p. p. , m d p m g , g , | g p m g s , s , | n. r s d. , d. s , ||",
+     "sahityam": "- - - அன் - று இவ் - உ ல - - கம் - அ - | ளந் தாய் - - அ - டி - | போற் - - - - றி - - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , g , g g , r g r g r s s , | n. r n. s r s s , | r p m g r s s , ||",
+     "sahityam": "- - - சென்றங் - குத் தென்இ - லங் கை - - செற் றாய் - - | தி - - - றல் போற் - - | றி - - - - - - - ||",
+     "meaning": "cenRaNGkuth thennilaNGkai ceRRaay thi                Ral pORRi *"
+    },
+    {
+     "swaram": ", , , g , g g , g , g m , , m , | s g , p d d m g | g p m g r s s , ||",
+     "sahityam": "- - - சென்றங் - குத் - - தென் - இ லங்கை - - செற்றாய் - | - - - - தி றல் - - | போற் றி - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , p. , g m , p , p , , , p , | p d , n , , n , | p n n d , , p , ||",
+     "sahityam": "- - - பொன் - றச் சக - டம் - - - - - உதைத் - | தாய் - - - - - புகழ் - | போற் றி - - - - - - ||",
+     "meaning": "ponRac cakatam uthaiththaay pukaz             h pORRi *"
+    },
+    {
+     "swaram": ", , , p , g m , p , p , , , n p | p s' n d d , p , | m d m g g , p , ||",
+     "sahityam": "- - - பொன் - றச் ச - க - டம் - - - உ தைத் | தாய் - - - பு - கழ் - | போற் - - - றி - - - ||"
+    },
+    {
+     "swaram": ", , , p , g m , p , p , n , p , | p r s d. d. , p. , | m d m g g , p , ||",
+     "sahityam": "- - - பொன் - றச் ச - க - டம்உ - தைத் - - - | தாய் - - - பு - கழ் - | போற் - - - றி - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , g , m m , m , m , , , s g | s g p d p m g r | g p , g s , s , ||",
+     "sahityam": "- - - கன் - று கு - ணில் - ஆ - - - வெ றிந்தாய் | - - - - க - - - | ழல் - - - போற் - றி - ||",
+     "meaning": "kanRu kuNilaa eRin^thaay kazhal                pORRi *"
+    },
+    {
+     "swaram": ", , , g , m g , m , m , , , g m | g p d r' n d p m | g p m g s , s , ||",
+     "sahityam": "- - - கன் - று கு - ணில் - ஆ - - - வெ றிந் | தாய் - - - க - - - | ழல் - - - போற் - றி - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , p. , p. p. , d. p. m , g , , g | g p m r s , s , | n. r n. d. , d. s , ||",
+     "sahityam": "- - - குன் - று குடை - - - - - யாய் - - எடுத் | தாய் - - - கு - - - | ணம் போற் - - - றி - - ||",
+     "meaning": "kunRu kutaiyaay etuththaay kuNam pORRi *"
+    },
+    {
+     "swaram": ", , , p. , p. p. , m d p m g , , g | g p m g s , s , | n. r s d. , d. s , ||",
+     "sahityam": "- - - குன் - று குடை - - - - - யாய் - - எ | டுத் தாய் - - கு - - - | ணம் போற் - - - றி - - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , g , g g , r g r g r s s , | n. r n. s r s r s | r p m g r s s , ||",
+     "sahityam": "- - - வென் - று பகை - கெ - - - டுக் கும் நின் - | கை யில் - - வேல் போற் - - | றி - - - - - - - ||",
+     "meaning": "venRu pakai ketukkum nin kaiyil vEl pORRi *"
+    },
+    {
+     "swaram": ", , , g , g g , m , g m , , m , | s g , p d d m g | g p m g r s s , ||",
+     "sahityam": "- - - வென் - று பகை - கெ - டுக் - - - கும்நின் - | கை - - - யில் வேல் - - | போற் - - - றி - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , g , m d n s' , , n r' , s' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - என் - றென் றும் உன் சே - - வகமே - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "enRenRu un cEvakamE Eththip paRai koLvaan *"
+    },
+    {
+     "swaram": ", , , g' , m' d n s' , , n r' , s' , | , , , s' , s' s' , | n r' s' n d , p , ||",
+     "sahityam": "- - - என் - றென் றும் உன் சே - - வகமே ஏத் - - - | - - - திப்ப - றை - - | கொள் வான் - - - - - - ||"
+    },
+    {
+     "swaram": ", , , g , m d n s' , , n r' , s' , | p d n s' r' g' g' g' | r' s' r' s' d , p , ||",
+     "sahityam": "- - - என் - றென் றும் உன் சே - - வகமே ஏத் - - - | - - - - திப் ப - - | றை கொள் வான் - - - - - ||"
+    },
+    {
+     "swaram": ", , , g , m d n s' , , n r' , s' , | g' m' g' g' g' m' g' g' | r' s' r' s' d , p , ||",
+     "sahityam": "- - - என் - றென் றும் உன் சே - - வகமே ஏத் - - - | - - - - திப் - - - | ப றை கொள் வான் - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , p , p p , m p s' n d , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - அன் - று இவ்உ - ல - - - - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "inRu yaam van^thOm iraNGku ElOr empaavaay"
+    },
+    {
+     "swaram": ", , , g , m d n s' , , n r' , s' , | p d n s' r' g' g' g' | r' s' r' s' d , p , ||",
+     "sahityam": "- - - En - RenRu un - cE - - vakamE E - - - | - - - - thi pa - - | Rai - - koLvaan - - - - ||"
+    },
+    {
+     "swaram": ", , , p , p p , p n n d , , p , | m p p m , , g , | g p , g , s , , ||",
+     "sahityam": "- - - அன் - று இவ்உ - ல - - - - - கம்அ - | ளந் தாய் - - - - அ - | டி போற் - - - - - - ||"
+    },
+    {
+     "swaram": ", , , p. , p. p. , p. n. n. d. , , p. , | g p d r' n d p m | g p m g s , s , ||",
+     "sahityam": "- - - அன் - று இவ்உ - ல - - - - - கம்அ - | ளந் - - - தாய் - - - | அ டி - - போற் - - - ||"
+    },
+    {
+     "swaram": ", , , p. , p. p. , p. n. n. d. , , p. , | m p p m , , g , | s s r p , g , , ||",
+     "sahityam": "- - - அன் - று இவ்உ - ல - - - - - கம்அ - | ளந் தாய் - - - - அ - | டி போற் - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai24-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=HsAz-edn6dA",
+   "https://www.youtube.com/watch?v=34E14YUrgxM"
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "id": "tp-02",
+ "type": "song",
+ "title": "Vaiyathu Vaazveergal (Thiruppavai 2)",
+ "titleTa": "வையத்து வாழ்வீர்காள்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "gowla",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #2 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , , , , r , s , , , s n. s s | , , , , , r p m | r g p m s r r s ||",
+     "sahityam": "- - - - - - வை - யத்து - - - வாழ் வீர் காள் - | - - - - - நா மும் நம்பா | வைக் குச் - - - - - - ||",
+     "meaning": "vaiyaththu vaazhveergaaL! naamum nampaavaikkuc * — In this world (those) born to live , We (for) our vow"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , , , , s r m , , , m p p m | , , r m p n p , | p m g m s r r s ||",
+     "sahityam": "- - - - - - செய் - யும் - - - கி ரி சை - | - - கள் கே ளீ ரோ பாற் - | - - - - க ட லுள் - ||",
+     "meaning": "ceyyum kirisaigaL kELeerO * paaRkadaluL — …will do (the following) deeds        Listen . (On the) milk ocean"
+    },
+    {
+     "swaram": ", , , , , , s r r m p m m , p m | , , r m p s' n , | p m g m s r r s ||",
+     "sahityam": "- - - - - - செய் - யும் - - - கி - ரி சை | - - கள் கே ளீ ரோ - - | பாற் - - - க ட லுள் - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , , , , s r r p , m p p n s' | , , , n s' r' s' , | s' , s' p p s' s' , ||",
+     "sahityam": "- - - - - - பை - யத் - - - து யின் - - | - - - றப ர ம ன - | டி - பா - டி - - - ||",
+     "meaning": "paiyath thuyinRa paraman adi paadi * — (in) meditative sleep (is) The Lord (in praise of His) feet (we) sing"
+    },
+    {
+     "swaram": ", , , , , , s' r' r' p' , m' p' p' n s' | , , , r' g' p' m' r' | r' s' r' n p s' s' s' ||",
+     "sahityam": "- - - - - - பை - யத் - - - து யின் - - | - - - றப ர ம ன - | டி பா - - டி - - - ||"
+    },
+    {
+     "swaram": "p n n s' r' , m' p' p' , n s' n r' s' , | , , , r' g' p' m' r' | r' s' r' n p s' s' , ||",
+     "sahityam": "- - - - பை - யத் - து - யின் - - - - - | - - - ற ப ர ம - | ன டி - - பா டி - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , , , , r' , s' , , , s' n n n | , , , , , r' , s' | n , s' , s' p n m ||",
+     "sahityam": "- - - - - - நெய் - யுண்ணோம் - - - பா லுண் ணோம் - | - - - - - நாட் - காலேநீ | ரா - டி - - - - - ||",
+     "meaning": "neyyuNNOm paaluNNOm naatkaalE neeraadi * — Ghee (we) won't eat , milk (we) won't eat  early morning (we will) bathe"
+    },
+    {
+     "swaram": ", , , , , , r , s , , , s p. s n. | , , r m p n p , | p m g m s r r s ||",
+     "sahityam": "- - - - - - நெய் - யுண்ணோம் - - - பா லுண் ணோம் - | - - நாட் காலே நீ - - - | - - - - ரா டி - - ||"
+    },
+    {
+     "swaram": ", , , , , , r , s , , , s p. r n. | , , r m p s' n , | p m g m s r r s ||",
+     "sahityam": "- - - - - - நெய் - யுண்ணோம் - - - பா லுண் ணோம் - | - - நாட் கா லே நீ - - | - - - - ரா டி - - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , r s , s , n. s s p. n. r s , | , , , s r r p m | r , g , p m r r ||",
+     "sahityam": "- - - செய் யா - த - ன - - - செய் - - - | - - - யோம்தீக்கு ற ளைச் - - | - - - - சென் றோ தோம் - ||",
+     "meaning": "maiyittezhudhOm malarittu naam mudiyOm * — Mai (we) won't use , flowers   we   won't tie on our hair ,"
+    },
+    {
+     "swaram": ", , , r s , s , n. r m n. n. r s , | , , , s r r p m | r , g , p m r r ||",
+     "sahityam": "- - - செய் யா - த - ன - - - செய் - - - | - - - யோம்தீக்கு ற ளைச் - - | - - - - சென் றோ தோம் - ||"
+    },
+    {
+     "swaram": ", , , r s , s , n. r m n. m n. s r | , , , s r r p m | r , g , p m r r ||",
+     "sahityam": "- - - செய் யா - த - ன - - - - - - - | - - - செய் யோம் தீக் கு - | ற - - - ளைச் சென் றோ தோம் ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , s m , , m p , , , p , m , | , , , , r , m , | p , n , p p g r ||",
+     "sahityam": "- - - செய் யா - - த னசெய் - - - யோம் - - - | தீக் - - - கு - ற - | ளைச் - - - சென் றோ தோம் - ||",
+     "meaning": "ceyyaadhana ceyyOm theekkuRaLai cenROdhOm * — Things not to do (we) won't do , evil untrue stories  (we) won't recite/spread."
+    },
+    {
+     "swaram": ", , , , , , s r r m p m m , p m | , , , , r , m , | p n s' n p p g r ||",
+     "sahityam": "- - - - - - செய் - யா - - - த - ன செய்யோம் | - - - - தீக் - - - | கு ற ளைச் - சென் றோ தோம் - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , , , s r r p , m p p n s' | , , , n s' r' s' , | s' , s' p p s' s' , ||",
+     "sahityam": "- - - - - - ஐ - ய - - - மும் பிச் சை யும் | - - - ஆந் த னை யும் - | கை - காட் - டி - - - ||",
+     "meaning": "aiyamum piccaiyum aandhanaiyum kai kaatti * — to deserving people , to poor people ,  to ascetics   (we) will donate"
+    },
+    {
+     "swaram": ", , , , , , s' r' r' p' , m' p' p' s' s' | , , , n s' r' s' , | s' , r' p' p' s' s' , ||",
+     "sahityam": "- - - - - - ஐ - ய - - - மும் பிச் சை யும் | - - - ஆந் த னை யும் - | கை - காட் டி - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , s' r' r' p' , m' p' p' s' s' | , , , r' g' p' m' r' | r' s' r' n p s' s' s' ||",
+     "sahityam": "- - - - - - ஐ - ய - - - மும் பிச் சை யும் | - - - ஆந்த னை - - - | யும் கை காட் - டி - - - ||"
+    },
+    {
+     "swaram": "p n n s' r' , m' p' , p' n s' n r' s' , | , , , r' g' p' m' r' | r' s' r' n p s' s' , ||",
+     "sahityam": "- - - - ஐ - ய - - மும் பிச் - சை யும் - - | - - - ஆந் த - - - | னை யும் கை - காட் டி - - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , , , , r' , s' , , , s' n n n | , , , , , r' , s' | n , s' , s' p n m ||",
+     "sahityam": "- - - - - - உய் - யு - - - மாற் எண் ணி - | - - - - - உ - கந்தேலோர் | - - - - எம் - - - ||",
+     "meaning": "uyyumaaReNNi ugandhElOr embaavaay — Our salvation (we will) think of (and) feel happy. Come (Let us do) (the penance of) paavai nOmbu"
+    },
+    {
+     "swaram": ", , , , , , r , s , , , s p. s n. | , , r m p n p , | p m g m s r r s ||",
+     "sahityam": "- - - - - - உய் - யு - - - மாற் எண் ணி - | - - உ - கந் தே லோர் - | எம் - - - பா வாய் - - ||"
+    },
+    {
+     "swaram": ", , , , , , r , s , , , s p. s n. | , , r m p n p , | p m g m s r r s ||",
+     "sahityam": "- - - - - - உய் - யு - - - மாற் எண் ணி - | - - உ - கந் தே லோர் - | எம் - - - பா வாய் - - ||"
+    },
+    {
+     "swaram": ", , , , , , r , s , , , s p. r n. | , , r m p s' n , | p m g m s r r s ||",
+     "sahityam": "- - - - - - உய் - யு - - - மாற் எண் - - | - - ணி - உ கந் தேலோர் - | எம் - - - பா வாய் - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai02-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=RT0-fVlXPAw",
+   "https://www.youtube.com/watch?v=2nSO8NhI4rE"
+  ]
+ }
+}

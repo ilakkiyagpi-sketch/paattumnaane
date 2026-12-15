@@ -1,0 +1,169 @@
+{
+ "id": "tp-03",
+ "type": "song",
+ "title": "Ongi Ulagalandha (Thiruppavai 3)",
+ "titleTa": "ஓங்கி உலகளந்த",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "arabhi",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #3 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , p , p p , p p m g r s r , | , , , r g , r , | s , , d. , , s , ||",
+     "sahityam": "- - - ஓங் - கி உ - ல க - - ளந் த - - | - - - உத்தமன் பேர் - பா - | டி - - - - - - - ||",
+     "meaning": "Ongi ulagaLandha uththaman pEr paadi * — By growing (Himself) (the) worlds (He) measured  the best Lord (whose) name (we are) singing"
+    },
+    {
+     "swaram": ", , , p. , p. p. s d. p. m g r s r , | , , , r m g r , | s , , d. , , s , ||",
+     "sahityam": "- - - ஓங் - கி உ - ல க - - ளந் த - - | - - - உத்தமன் பேர் பா - - | டி - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , p. , p. p. , m p d p m g s r | , , , r m g r , | r s , d. , , s , ||",
+     "sahityam": "- - - ஓங் - கி உ - ல - - - க ளந் த - | - - - உத்தமன் பேர் - - - | பா - - - - - டி - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , d. , s r , r p m g r s r , | , , m p , d s' , | p d , p p , p , ||",
+     "sahityam": "- - - நாங்கள் - நம் பா - வைக் குச் - - சாற் - - - | - - றி நீ - ரா - - | டி னால் - - - - - - ||",
+     "meaning": "naangaL nam paavaikkuc caaRRi neer aadinaal * — (If) we  our paavai nOmbu perform (after) bathing"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , m p d , s' s' n d d r' s' r' , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - தீங் கின் றி - நா டெல் - - - லாம் - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "theenginRi naadellaam thingaL mum maari peydhu * — evil  free (of) (the) country whole (will be) . Monthly  three rainfalls will fall"
+    },
+    {
+     "swaram": ", , , m' p' d , s' s' n d d r' s' r' , | , , r' m' g' r' , r' | s' n d , m r s , ||",
+     "sahityam": "- - - தீங் கின் றி - நா டெல் - - - லாம் திங் - - | - - கள் மும்மாரி பெய் து - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , m p d , s' s' r' s' d r' s' r' , | , d s' r' g' r' , r' | s' n d , m r s , ||",
+     "sahityam": "- - - தீங் கின் றி - நா டெல் - - - லாம் திங் - - | - கள் மும் மாரி பெய் து - - | - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , d. r , s s , s n. d. , n. d. p. , | , , m p , d p , | p p m g r s r , ||",
+     "sahityam": "- - ஓங் - - கு பெறும் - செந் நெல் - - ஊ - - - | - - டு - - க யலுகளப் - | - - - - - - - - ||",
+     "meaning": "Ongu peRuNY sen^n^el oodu kayal ugaLap * — (there will be) overgrown big    rice fields  amidst (which) little fish  play ."
+    },
+    {
+     "swaram": ", , d. r , s s , s n. d. , n. d. p. , | , , m p , d p , | d p m g r s r , ||",
+     "sahityam": "- - ஓங் - - கு பெறும் - செந் நெல் - - ஊ - - - | - - டு - - க யலுகளப் - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , d. r , s s , s n. d. , n. d. p. , | m p d r' s' n d d | p p m g r s r , ||",
+     "sahityam": "- - ஓங் - - கு பெறும் - செந் நெல் - - ஊ - - - | - - - - டு க ய - | லு க ளப் - - - - - ||"
+    },
+    {
+     "swaram": ", , d. r , s s , s n. d. , r s r , | m p d r' s' n d d | p p m g r s r , ||",
+     "sahityam": "- - ஓங் - - கு பெறும் - செந் நெல் - - ஊ - - - | - - - - டு க ய - | லு க ளப் - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , d. , p. p. , p. , , p. , , p. , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - பூங் - கு வளைப் - போ - - தில் - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "poonguvaLaip pOdhil poRi vandu kaN paduppath * — Beautiful flowers within which shining bees (are) sleeping"
+    },
+    {
+     "swaram": ", , , p. , p. p. , p. , , p. , , p. , | , , m p , d p , | d p m g r s r , ||",
+     "sahityam": "- - - பூங் - கு வளைப் - போ - - தில் - - பொறி - | - - வண் டு - கண் ப - | டுப் பத் - - - - - - ||"
+    },
+    {
+     "swaram": ", , , p , p p , p , , p , , p , | , , m p , d p , | d p m g r s r m ||",
+     "sahityam": "- - - பூங் - கு வளைப் - போ - - தில் - - பொறி - | - - வண் டு - கண் ப - | டுப் பத் - - - - - - ||"
+    },
+    {
+     "swaram": "r m , , d , p , p , , p , , p , | , , m p , d p , | d p m g r s r , ||",
+     "sahityam": "- - - - பூங் - குவ - ளைப் - - போதில் - - பொறி - | - - வண் டு - கண் ப - | டுப் பத் - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , r m , m g r s n. d. , , r s , | , , r m , p d s' | p d , p p , p , ||",
+     "sahityam": "- - தேங் - - கா தே புக்கி ருந் து - - - சீர்த் - - | - - த - - மு லை - | பற் றி - - - - - - ||",
+     "meaning": "thEngaadhE pukkirundhu seerththa mulai paRRi — Motionless (the) cows stand (with) cowherds milking ( bountiful udders grasp"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , m p d , s' s' n d , r' s' r' , | , , r' m' g' r' , r' | s' n d , m r s , ||",
+     "sahityam": "- - - வாங் க கு - டம் நி றைக் கும் - வள் - - - | - - ளல் பெரும் ப சுக் - - | கள் - - - - - - - ||",
+     "meaning": "vaangak * kudam niRaikkum vaLLal perum pasukkaL * — extracting ) (the) containers  filling up   (because of the) generous (an                             d) big   cows"
+    },
+    {
+     "swaram": ", , , m p d , s' s' n d s' r' s' r' , | , d s' r' g' r' , r' | s' n d , m r s , ||",
+     "sahityam": "- - - வாங் க கு - டம் நி றைக் கும் - வள் - - - | - ளல் பெ ரும் ப சுக் - - | கள் - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , d. r , s s , s n. d. , n. d. p. , | , , m p , d p , | d p m g r s r , ||",
+     "sahityam": "- - நீங் - - கா தசெல் - - - - - வம் நி றைந் - | - - தே - - லோர் எம்பாவாய் - | - - - - - - - - ||",
+     "meaning": "neengaadha selvam niRaindhElOr embaavaay — Long lasting  prosperity (the land will be) filled with.                         Come (Let us do) (the penance of) paavai nOmbu"
+    },
+    {
+     "swaram": ", , d. r , s s , s n. d. , n. d. p. , | m p d r' s' n d d | p p m g r s r , ||",
+     "sahityam": "- - நீங் - - கா தசெல் - - - - - வம் நி - - | றைந் தே - - லோர் எம் - - | பா வாய் - - - - - - ||"
+    },
+    {
+     "swaram": ", , d. r , s s , s n. d. , r s r , | m p d r' s' n d d | p p m g r s r , ||",
+     "sahityam": "- - நீங் - - கா தசெல் - - - - - வம் நி - - | றைந் தே - - லோர் எம் - - | பா வாய் - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "9",
+   "lines": [
+    {
+     "swaram": ", , , p , p p , p p m g r s r , | , , , r g , r , | s , , d. , , , , ||",
+     "sahityam": "- - - ஓங் - கி உ - ல க - - ளந் த - - | - - - உத்தமன் பேர் - பா - | - - - - - - - - ||",
+     "meaning": "Ongi ulagaLandha uththaman pEr paadi * — By growing (Himself) (the) worlds (He) measured  the best Lord (whose) name (we are) singing"
+    },
+    {
+     "swaram": "s r , , , , , , , , , , r , d. , | s , , , , , , , | , , , , , , , , ||",
+     "sahityam": "ஓங் - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai03-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=V9lRfc0VkXk",
+   "https://www.youtube.com/watch?v=9ubkzZrfbqA"
+  ]
+ }
+}

@@ -77,7 +77,14 @@ export const tanpura = new Tanpura();
 // A synthetic singing voice. When lyrics are given it shapes each note into the vowel of its
 // Tamil syllable (கா → "aa", தி → "i", ரு → "u" …) and adds the consonant at the start,
 // so it sings along the words rather than only "aa".
-const VOWELS = { a: [730, 1150, 2600], i: [300, 2250, 3000], u: [340, 850, 2400], e: [460, 1950, 2700], o: [480, 900, 2500] };
+// Five formants per vowel: [frequency Hz, bandwidth Hz, level] (a neutral adult voice)
+const VOWELS = {
+  a: [[750, 90, 1], [1200, 110, 0.5], [2550, 160, 0.22], [3400, 250, 0.12], [4200, 300, 0.06]],
+  i: [[300, 60, 1], [2200, 120, 0.32], [2950, 170, 0.2], [3500, 250, 0.1], [4200, 300, 0.05]],
+  u: [[330, 60, 1], [800, 90, 0.38], [2400, 160, 0.1], [3300, 250, 0.06], [4100, 300, 0.03]],
+  e: [[450, 70, 1], [1900, 120, 0.4], [2600, 170, 0.22], [3400, 250, 0.1], [4200, 300, 0.05]],
+  o: [[470, 70, 1], [850, 90, 0.45], [2500, 160, 0.12], [3300, 250, 0.07], [4100, 300, 0.04]],
+};
 const SIGN_V = { 'ா': 'a', 'ி': 'i', 'ீ': 'i', 'ு': 'u', 'ூ': 'u', 'ெ': 'e', 'ே': 'e', 'ை': 'i', 'ொ': 'o', 'ோ': 'o', 'ௌ': 'u' };
 const IND_V = { 'அ': 'a', 'ஆ': 'a', 'இ': 'i', 'ஈ': 'i', 'உ': 'u', 'ஊ': 'u', 'எ': 'e', 'ஏ': 'e', 'ஐ': 'i', 'ஒ': 'o', 'ஓ': 'o', 'ஔ': 'u' };
 const NASAL = 'மநனணஙஞ', NOISY = 'கசடதபறஸஷஜஹ';
@@ -93,71 +100,109 @@ export function syllableSound(s) {
   const m = s.toLowerCase().match(/[aeiou]/);
   return { v: m ? m[0] : 'a', c: /^[aeiou]/i.test(s) ? null : /^[mn]/i.test(s) ? 'nasal' : /^[kcgtdpbsjh]/i.test(s) ? 'noise' : 'soft' };
 }
-let noiseBuf = null;
-function noise(t, vol) {
-  const c = ac();
-  if (!noiseBuf) { noiseBuf = c.createBuffer(1, c.sampleRate * 0.1, c.sampleRate); const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
-  const s = c.createBufferSource(); s.buffer = noiseBuf;
-  const hp = c.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 2500;
-  const g = c.createGain(); g.gain.setValueAtTime(vol * 0.5, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.05);
-  s.connect(hp); hp.connect(g); g.connect(out()); s.start(t); s.stop(t + 0.06);
+let glottalWave = null, roomIR = null;
+// Smooth glottal-pulse tone (harmonics fall ~10 dB/octave): softer and more voice-like than a sawtooth
+function glottal(c) {
+  if (glottalWave) return glottalWave;
+  const N = 64, re = new Float32Array(N), im = new Float32Array(N);
+  for (let n = 1; n < N; n++) im[n] = Math.pow(n, -1.7) * (n === 1 ? 0.8 : 1);
+  return (glottalWave = c.createPeriodicWave(re, im, { disableNormalization: false }));
+}
+// A small room, so the voice does not sound dry and robotic
+function room(c) {
+  if (roomIR) return roomIR;
+  const len = Math.floor(c.sampleRate * 1.3), buf = c.createBuffer(2, len, c.sampleRate);
+  for (let ch = 0; ch < 2; ch++) { const d = buf.getChannelData(ch); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3); }
+  return (roomIR = buf);
+}
+function noiseSource(c, secs) {
+  const b = c.createBuffer(1, Math.floor(c.sampleRate * secs), c.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  const s = c.createBufferSource(); s.buffer = b; s.loop = true; return s;
 }
 
 // events: [{cents, start, len, gamaka}] in aksharas; plays from time t0 with akshara duration akDur.
 // syl (optional): one lyric syllable per akshara, '-' = keep singing the previous syllable.
 export function playGuide(events, t0, akDur, sa, vol = 0.5, syl = null) {
   const c = ac();
-  const osc = c.createOscillator(); osc.type = 'sawtooth';
-  const sum = c.createGain(); sum.gain.value = 1;
-  const bank = [];
-  const formants = [[800, 6, 1.0], [1150, 8, 0.55], [2900, 10, 0.18]];
-  for (const [f, q, gn] of formants) {
-    const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = f; bp.Q.value = q;
-    const g = c.createGain(); g.gain.value = gn;
-    osc.connect(bp); bp.connect(g); g.connect(sum); bank.push(bp);
-  }
-  const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1400;
-  const lg = c.createGain(); lg.gain.value = 0.35; osc.connect(lp); lp.connect(lg); lg.connect(sum);
-  const env = c.createGain(); env.gain.value = 0;
-  sum.connect(env); env.connect(out());
-  // vibrato / kampita
-  const lfo = c.createOscillator(); lfo.frequency.value = 5.5;
-  const lfoG = c.createGain(); lfoG.gain.value = 0; lfo.connect(lfoG); lfoG.connect(osc.detune);
-
-  const peak = vol * 1.6;
-  let prevEnd = null, prevCents = null;
   if (!events.length) return { stop() {}, end: t0 };
-  osc.frequency.setValueAtTime(centsToHz(events[0].cents, sa), t0);
-  const words = syl && syl.some(s => s && s !== '-');
+  const nodes = [];
+  const osc = c.createOscillator(); osc.setPeriodicWave(glottal(c)); nodes.push(osc);
+  // breath noise, follows the voice loudness
+  const br = noiseSource(c, 1); nodes.push(br);
+  const brF = c.createBiquadFilter(); brF.type = 'bandpass'; brF.frequency.value = 2500; brF.Q.value = 0.7;
+  const brG = c.createGain(); brG.gain.value = 0.045; br.connect(brF); brF.connect(brG);
+  // formant filter bank (vocal tract)
+  const tract = c.createGain(); osc.connect(tract); brG.connect(tract);
+  const sum = c.createGain(); sum.gain.value = 1;
+  const bank = VOWELS.a.map(([f, bw, g]) => {
+    const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = f; bp.Q.value = f / bw;
+    const gn = c.createGain(); gn.gain.value = g * Math.sqrt(f / bw) * 0.6;
+    tract.connect(bp); bp.connect(gn); gn.connect(sum); return { bp, gn };
+  });
+  const body = c.createBiquadFilter(); body.type = 'lowpass'; body.frequency.value = 900; // chest warmth
+  const bodyG = c.createGain(); bodyG.gain.value = 0.25; osc.connect(body); body.connect(bodyG); bodyG.connect(sum);
+  const tone = c.createBiquadFilter(); tone.type = 'lowpass'; tone.frequency.value = 5000;
+  const env = c.createGain(); env.gain.value = 0;
+  sum.connect(tone); tone.connect(env);
+  const dry = c.createGain(); dry.gain.value = 0.85; env.connect(dry); dry.connect(out());
+  const verb = c.createConvolver(); verb.buffer = room(c); const wet = c.createGain(); wet.gain.value = 0.22;
+  env.connect(verb); verb.connect(wet); wet.connect(out());
+  // vibrato (kampita) + slow natural drift
+  const vib = c.createOscillator(); vib.frequency.value = 5.3; const vibG = c.createGain(); vibG.gain.value = 0;
+  vib.connect(vibG); vibG.connect(osc.detune); nodes.push(vib);
+  const drift = c.createOscillator(); drift.frequency.value = 0.37; const driftG = c.createGain(); driftG.gain.value = 4;
+  drift.connect(driftG); driftG.connect(osc.detune); nodes.push(drift);
+
+  const peak = vol * 1.5;
+  const words = syl && syl.some(s => s && s !== '-' && s !== '|');
+  let prevEnd = null, prevCents = null, vowel = 'a';
+  const setVowel = (v, t, tau) => VOWELS[v].forEach(([f, bw, g], k) => {
+    bank[k].bp.frequency.setTargetAtTime(f, t, tau); bank[k].bp.Q.setTargetAtTime(f / bw, t, tau);
+    bank[k].gn.gain.setTargetAtTime(g * Math.sqrt(f / bw) * 0.6, t, tau);
+  });
   for (const e of events) {
-    const ts = t0 + e.start * akDur, te = ts + e.len * akDur;
+    const ts = t0 + e.start * akDur, dur = e.len * akDur, te = ts + dur;
     const f = centsToHz(e.cents, sa);
     const snd = words ? syllableSound(syl[e.start]) : null;
-    if (snd) { // shape the vowel of this syllable
-      VOWELS[snd.v].forEach((fv, k) => bank[k].frequency.setTargetAtTime(fv, ts - 0.02, 0.025));
-      if (snd.c === 'noise') noise(ts - 0.03, vol);
+    const legato = prevEnd !== null && Math.abs(prevEnd - ts) < 1e-3;
+    if (snd) {
+      if (snd.c && legato) { // consonant: the voice closes briefly, then opens into the new vowel
+        const dip = snd.c === 'nasal' ? 0.4 : snd.c === 'soft' ? 0.3 : 0.12;
+        env.gain.setTargetAtTime(peak * dip, ts - 0.06, 0.015);
+        env.gain.setTargetAtTime(peak, ts + 0.005, 0.035);
+        if (snd.c === 'nasal') tone.frequency.setTargetAtTime(1200, ts - 0.06, 0.01), tone.frequency.setTargetAtTime(5000, ts + 0.01, 0.03);
+        if (snd.c === 'noise') { brG.gain.setTargetAtTime(0.35, ts - 0.05, 0.005); brG.gain.setTargetAtTime(0.045, ts, 0.02); }
+      }
+      if (snd.v !== vowel || !legato) { setVowel(snd.v, ts - 0.03, 0.03); vowel = snd.v; }
     }
-    if (prevEnd !== null && Math.abs(prevEnd - ts) < 1e-3) {
-      // glide into the new note (short, like a voice)
-      osc.frequency.setTargetAtTime(f, ts - 0.01, 0.018);
-      if (snd && snd.c) { // a consonant: brief dip in the voice, like a sung syllable
-        env.gain.setTargetAtTime(peak * (snd.c === 'nasal' ? 0.35 : 0.1), ts - 0.05, 0.012);
-        env.gain.setTargetAtTime(peak, ts + 0.01, 0.025);
-      } else if (prevCents === e.cents && !(words && syl[e.start] === '-')) { // re-articulate a repeated note
-        env.gain.setTargetAtTime(peak * 0.25, ts - 0.05, 0.012);
-        env.gain.setTargetAtTime(peak, ts, 0.02);
+    if (legato) {
+      // slide into the new note like a singer (portamento), slower for gamaka notes
+      osc.frequency.setTargetAtTime(f, ts - 0.035, e.gamaka ? 0.05 : 0.03);
+      if (!snd && prevCents === e.cents && !(words && syl[e.start] === '-')) {
+        env.gain.setTargetAtTime(peak * 0.45, ts - 0.05, 0.015); env.gain.setTargetAtTime(peak, ts, 0.03);
       }
     } else {
-      osc.frequency.setValueAtTime(f, ts);
-      env.gain.setTargetAtTime(peak, ts, 0.03);
+      // phrase start: begin slightly below and scoop up, soft attack
+      osc.frequency.setValueAtTime(f * Math.pow(2, -40 / 1200), ts);
+      osc.frequency.setTargetAtTime(f, ts + 0.01, 0.04);
+      env.gain.setValueAtTime(0.0001, ts);
+      env.gain.setTargetAtTime(peak, ts, 0.06);
+      if (prevEnd !== null && ts - prevEnd > 0.05) env.gain.setTargetAtTime(0.0001, prevEnd - 0.02, 0.05);
     }
-    lfoG.gain.setValueAtTime(e.gamaka ? 45 : 8, ts);
+    // vibrato only on held notes, growing after the note settles; wide for gamaka
+    vibG.gain.cancelScheduledValues(ts);
+    vibG.gain.setTargetAtTime(e.gamaka ? 35 : 0, ts, 0.05);
+    if (!e.gamaka && dur > 0.6) vibG.gain.setTargetAtTime(16, ts + Math.min(0.35, dur * 0.4), 0.15);
     prevEnd = te; prevCents = e.cents;
   }
   const end = t0 + (events[events.length - 1].start + events[events.length - 1].len) * akDur;
-  env.gain.setTargetAtTime(0, end - 0.04, 0.03);
-  osc.start(t0); lfo.start(t0); osc.stop(end + 0.4); lfo.stop(end + 0.4);
-  return { stop() { try { env.gain.cancelScheduledValues(0); env.gain.setTargetAtTime(0, ac().currentTime, 0.02); osc.stop(ac().currentTime + 0.1); lfo.stop(ac().currentTime + 0.1); } catch (_) {} }, end };
+  env.gain.setTargetAtTime(0, end - 0.06, 0.06);
+  for (const n of nodes) { n.start(t0); n.stop(end + 0.6); }
+  return {
+    stop() { try { const now = ac().currentTime; env.gain.cancelScheduledValues(0); env.gain.setTargetAtTime(0, now, 0.03); for (const n of nodes) n.stop(now + 0.15); } catch (_) {} },
+    end
+  };
 }
 
 // ---------- Tala clicks ----------

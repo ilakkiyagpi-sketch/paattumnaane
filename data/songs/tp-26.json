@@ -1,0 +1,183 @@
+{
+ "id": "tp-26",
+ "type": "song",
+ "title": "m Al Emannivann A (Thiruppavai 26)",
+ "titleTa": "மாலே. மணிவண்ணா.",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "kuntalavarali",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #26 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). Fast ornament clusters are simplified to their main notes and the octave of each swara is inferred from the melody, so listen to the class audio or a singer for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , s , , m , , , p d , p s' n | d , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - மா - - லே - - - ம ணிவண் - ணா - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "maalE! maNi vaNNaa! maarkazhi  nIraatuvaan *"
+    },
+    {
+     "swaram": ", , m m s , m , , , p d , p s' n | d , , d s' , n , | n d p s' d p m , ||",
+     "sahityam": "- - மா - லே - - - - - ம ணி - வண் - - | ணா - - மார்கழி நீ - ரா - | டு வான் - - - - - - ||"
+    },
+    {
+     "swaram": ", p m m s , m , , , p d , p s' n | d , , d s' , n , | n d p s' d p p n ||",
+     "sahityam": "- மா - - லே - - - - - ம ணி - வண் - - | ணா - - மார்கழி நீ - ரா - | டு வான் - - - - - - ||"
+    },
+    {
+     "swaram": "d p m m s , m , , , p d , p s' n | d , , d s' , n , | n d p s' d p m , ||",
+     "sahityam": "மா - - - லே - - - - - ம ணி - வண் - - | ணா - - மார்கழி நீ - ரா - | டு வான் - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , m , m m , m , m p m m s , | , , s m , s m , | p , , , p , p , ||",
+     "sahityam": "- - - மே - லை யார் - செய் - வ - ன கள் - - | - - வேண் டு - வ னகேட் - | டி - - - யேல் - - - ||",
+     "meaning": "mElaiyaar  ceyvanakaL vENtuvana kEttiyEl *"
+    },
+    {
+     "swaram": ", , , m , m m , m s p. p. m m s , | , , s m , s m , | p , m p , n d , ||",
+     "sahityam": "- - - மே - லை யார் - செய் வ - - ன கள் - - | - - வேண் டு - வ ன - | கேட் - - - - டி யேல் - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , m , n. d. , s , , , , , s , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - ஞா - லத் தைஎல் - - - - - - - - - | லாம் - - - - - - - | - - - - - - - - ||",
+     "meaning": "NYaalaththai ellaam natuNGka  muralvana *"
+    },
+    {
+     "swaram": ", , , m , n. d. , s , , , , , s , | , , d. n. , n. n. , | n. d. p. s d. p. m m ||",
+     "sahityam": "- - - ஞா - லத் தைஎல் - - - - - - - - - | - - லாம் நடுங்கமு - ரல் - - | - - - - வ ன - - ||"
+    },
+    {
+     "swaram": ", , , m , n. d. , s m d s' , , s' , | , , d n , n n , | n d p s' d p m m ||",
+     "sahityam": "- - - ஞா - லத் தைஎல் - - - - - - - லாம் - | - - ந டுங்கமு - ரல் - - | - - - - வ ன - - ||"
+    },
+    {
+     "swaram": ", , , m , , n. , d. , , , s m m s | , , s s , n. n. , | n. d. p. s d. p. m m ||",
+     "sahityam": "- - - ஞா - - லத்தை - எல் - - - லாம் - - - | - - ந டுங் - க முரல் - | - - - - வ ன - - ||"
+    },
+    {
+     "swaram": ", , , m , , n. , d. , , , s s m s | , , s s , n. n. , | n. d. p. s d. p. m m ||",
+     "sahityam": "- - - ஞா - - லத்தை - எல் - - - லாம் - - - | - - ந டுங் - க முரல் - | - - - - வ ன - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , s , s s , n. s n. n. , , n. , | d. s n. n. d. p. m p | n d p s' d p m m ||",
+     "sahityam": "- - - பால் - அன் னவண் - ணத் து - - - - உன்பாஞ் - | ச - - - சன் - - - | னி - - - ய - - - ||",
+     "meaning": "paal anna vaNNaththu un   paaNYcacanniyamE *"
+    },
+    {
+     "swaram": ", , , s , s s , m d m n. , , n. , | d. s n. n. d. p. m p | n d p s' d p m m ||",
+     "sahityam": "- - - பால் - அன் னவண் - ணத் து - - - - உன் - | பாஞ் ச - - சன் - - - | னி - - - ய - - - ||"
+    },
+    {
+     "swaram": ", , , s , s s , m d m n. , , n. , | d. s n. n. d. p. m p | m p n p d p m m ||",
+     "sahityam": "- - - பால் - அன் னவண் - ணத் து - - - - உன் - | பாஞ் ச - - சன் - - - | னி - - - ய - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , s , m m , , , p d , n d , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - போல் - வ ன - - - சங் கங்கள் - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "pOlvana     caNGkaNGkaL  pOyp paatutaiyanavE *"
+    },
+    {
+     "swaram": ", , , s' , m' m' , , , p' d , n d , | , , , d s' n n , | n d p s' d p m m ||",
+     "sahityam": "- - - போல் - வ ன - - - சங் கங்கள் - போய்ப் - - | - - - பாடு டை ய - - | ன வே - - - - - - ||"
+    },
+    {
+     "swaram": ", , , s , m m , , , p d , n d , | , , , d s' n n , | n d p s' d p m p ||",
+     "sahityam": "- - - போல் - வ ன - - - சங் கங்கள் - போய்ப் - - | - - - பாடு டை ய - - | ன வே - - - - - - ||"
+    },
+    {
+     "swaram": "n n p , s' , m' , , , p' d , n d , | , , , d s' n n , | n d p s' d p m m ||",
+     "sahityam": "- - - - போல் - வன - - - சங் - - கங் கள்போய்ப் - | - - - பாடு டை ய னவே - | - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , m , m m , m , m p m m s , | , , s m , s m , | p , , p , , p , ||",
+     "sahityam": "- - - சா - லப் பெ - ரும் - ப - றை யே - - | - - பல் - - லாண் டு - | இ - - சைப் - - பா - ||",
+     "meaning": "caalap perum paRaiyE pallaaNtu icaippaarE *"
+    },
+    {
+     "swaram": ", , , m , m m , m s p. p. m m s , | , , s m , s m , | p , m p , n d , ||",
+     "sahityam": "- - - சா - லப் பெ - ரும் ப - - றை யே - - | - - பல் - - லாண் டு - | இ - சைப் - - பா - - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , m , n. d. , s , , , s , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - கோ - ல வி - ளக் - - - கே - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "kOla     viLakkE     kotiyE  vithaanamE *"
+    },
+    {
+     "swaram": ", , , m , n. d. , s , s , , , s , | d. s n. n. , , n. , | n. d. p. s d. p. m m ||",
+     "sahityam": "- - - கோ - ல வி - ளக் - கே - - - கொடி - | யே - - - - - விதா - | - - - - ன மே - - ||"
+    },
+    {
+     "swaram": ", , , m , n. d. , s m d m d s' , s' | s' m' s' s' n , n , | n d p s' d p m m ||",
+     "sahityam": "- - - கோ - ல வி - ளக் கே - - கொ - - - | டி - - - யே - வி - | தா - - - ன மே - - ||"
+    },
+    {
+     "swaram": ", , , m , n. d. , s s n. d. n. d. , s | s m s s n. , s , | s , , , s , m , ||",
+     "sahityam": "- - - கோ - ல வி - ளக் கே - - கொ - - - | டி - - - யே - வி - | தா - - - ன - மே - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , m , m m , m p m s , , s , | n. s n. n. , , n. , | n. d. p. s d. p. m m ||",
+     "sahityam": "- - - ஆ - லின் இ - லை - - - - - யாய் - | அ ரு ளே - - - லோர் - | எம் - - - பா வாய் - - ||",
+     "meaning": "aalin ilaiyaay  aruL  El Or empaavaay"
+    },
+    {
+     "swaram": ", , , m , m m , s p. p. m , , s , | n. s n. n. , , n. , | n. d. p. s d. p. m m ||",
+     "sahityam": "- - - ஆ - லின் இ - லை - - - - - யாய் - | அ ரு - - - - ளே - | லோர் எம் - - பா வாய் - - ||"
+    },
+    {
+     "swaram": ", , m s s , m , , , p d , p s' n | d , , d s' , n , | n d p s' d p m , ||",
+     "sahityam": "- - Maa - - - lE! - - - maNi - - vaN- - Naa! | Maar - - kazhi nI—raa - - - | -tu vaan - - - - - - ||"
+    },
+    {
+     "swaram": ", , , s , , m , , , p d , p s' n | d , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - ஆ - - லின் - - - இ லையாய் - அ - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai26-class.mp3",
+  "youtube": [
+   "https://www.youtube.com/watch?v=41KwKfXBU6U",
+   "https://www.youtube.com/watch?v=tctXzeD-5tM"
+  ]
+ }
+}
