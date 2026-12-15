@@ -1,0 +1,228 @@
+{
+ "id": "tp-05",
+ "type": "song",
+ "title": "Mayanai Mannu (Thiruppavai 5)",
+ "titleTa": "மாயனை மன்னு",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "sri",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #5 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). The octave of each swara is inferred from the melody and a few unevenly written beats were fitted to the tala, so listen to the class recording for the finer details. This song is in 2-kalai Adi: each written row is shown as two Adi cycles here.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , , , , n. , g , r , s , , , | s , , n. n. , p. , | , , p. n. n. p. m , ||",
+     "sahityam": "- - - - - - மா - - - ய - னை - - - | - - - மன் னு - - - | - - - வ - ட - - ||",
+     "meaning": "maayanai mannu vada madhurai maindhanaith — magical deeds (the doer of) ,  Northern MathurA (the) son (of)"
+    },
+    {
+     "swaram": ", , , , , , p , n , s' , r' , , , | r' s' n , s' , , , | , , s' , s' , , , ||",
+     "sahityam": "- - - - - - ம - து - ரை - மைந் - - - | - - - - - - - - | - - த - னைத் - - - ||"
+    },
+    {
+     "swaram": ", , , , , , n , g' , r' , s' , , , | n s' r' g' r' s' n p | , , p n n p m , ||",
+     "sahityam": "- - - - - - மா - - - ய - னை - - - | - - மன் - னு - - - | - - வ - ட - - - ||"
+    },
+    {
+     "swaram": ", , , , , , p , n , s' , r' , , , | s' r' g' r' r' g' , r' | , , r' , s' , , , ||",
+     "sahityam": "- - - - - - ம - து - ரை - மைந் - - - | - - - - - - - - | - - த - னைத் - - - ||"
+    },
+    {
+     "swaram": ", , , , , , n , g' , r' , s' , , , | n r' , g' r' , g' r' | r' s' n p p n n p ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "m , , , , , , , p , n , s' , r' , | , , s' g' r' g' , r' | , , r' , s' , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , , , , n , g' , r' , s' , , , | s' , , s' n , p , | , , , n n , s' , ||",
+     "sahityam": "- - - - - - தூ - - - ய - பெ - - - | ரு - - - - - - - | - - - - - - நீர் - ||",
+     "meaning": "thooya peru neer yamunaith thuRaivanai — pure great river yamunA, (the) hermit (of)"
+    },
+    {
+     "swaram": ", , , , , s' n r' s' n , n p , m n. | p. m r , r , g , | r , r , s , , , ||",
+     "sahityam": "- - - - - - - ய மு - - - னைத் - - து | - - - - றை - - - | - - - - வனை - - - ||"
+    },
+    {
+     "swaram": ", , , , , , r , , , p m r , s , | s r r , r , g , | r , , , s , , , ||",
+     "sahityam": "- - - - - - தூ - - - - ய - - பெ - | - ரு - - - - - - | - - - - நீர் - - - ||"
+    },
+    {
+     "swaram": ", , , , , n. r , s n. , n. p. , m n. | p. m r , r , g , | r , r , s , , , ||",
+     "sahityam": "- - - - - - - - ய மு - - னைத் - - து | - - - - - - றை - | - - - - வனை - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , , , , m , p , p , n , s' , | r' , , , , , , , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - - - ஆ - - - - - யர் - கு - | லத் - - - - - - - | - - - - - தி னில் - ||",
+     "meaning": "aayar kulaththinil thOnRum aNi viLakkaith — cowherd community  ,  (He who) appeared in (as a)  sacred light"
+    },
+    {
+     "swaram": ", , , , , , , , , , , , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , m' , p' , p' , n , s' , | r' , , , , , , , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - - - ஆ - - - - - யர் - கு - | லத் - - - - - - - | - - - - - தி னில் - ||"
+    },
+    {
+     "swaram": ", , , , s' , r' m' , r' r' , g' , r' , | s' , , g' r' s' n p | n , , , s' , , , ||",
+     "sahityam": "- - - - - - - தோன் - - - - றும் - அ - | - - - ணி - - - வி | ளக் - - - கைத் - - - ||"
+    },
+    {
+     "swaram": ", s' n p p , , , p , , n s' , r' , | n s' r' p' r' , , , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - ஆ - - - - - - யர் - - கு - | - - லத் - - - - - | - - - - - - தி - ||"
+    },
+    {
+     "swaram": ", , , , s' , r' m' , r' r' , g' , r' , | s' , , g' r' s' n p | n , , , s' , , r' ||",
+     "sahityam": "- - - - னில் - - - - - தோன் - - - - - | றும் - - - - - அ ணி | வி - - - - - - ளக்கைத் ||"
+    },
+    {
+     "swaram": "s' s' n p p , , , p , , n s' , r' , | m' n r' p' p' m' r' , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - ஆ - - - - - - யர் - - - - | கு - - லத் - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , s' , r' m' , r' r' , g' , r' , | s' , , g' r' s' n p | n , , , s' , , , ||",
+     "sahityam": "- - - - தி - - னில் - - - - தோன் - - - | - - - - - றும் - அ | ணி - - - விளக்கைத் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , , , , n , g' , r' , s' , , , | s' , , s' n , p , | p , n , s' , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "thaayaik kudal viLakkam seydha dhaamOdharanaith — (He who) (to his) mother  [womb brighten did] brought                         maternal honor, (that) Lord Damodara"
+    },
+    {
+     "swaram": ", , , , , p n , s' n , p , , m n. | p. m r , r , g , | r , r , s , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , n. , g , r , s , , , | , s , , s n. , p. | , p. , n. , s , , ||",
+     "sahityam": "- - - - - - தா - - - யைக் - கு - - - | - டல் - - - வி - - | - - - ளக் - கம் - - ||"
+    },
+    {
+     "swaram": ", , , , , p. n. s n. , , p. , m n. p. | , m r , r , g , | r , r , s , , , ||",
+     "sahityam": "- - - - - செய் - - த - - தா - - - மோ | - - - - - - - - | த - ர - னைத் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , , , , r m m , p , p , , , | , , p , , , , , | p , , m p , , , ||",
+     "sahityam": "- - - - - - - தூ யோ - மாய் - வந் - - - | - - து - - - - - | நாம் - - - தூ - - - ||",
+     "meaning": "thooyOmaay vandhu naam thoomalar thoovith thozhudhu — clean  becoming (and)  coming  we   clean flowers sprayed (and) worshipped  (by)"
+    },
+    {
+     "swaram": ", , , , , , p , , , n , p , , , | p m n. , p. m r , | r , g , g r r , ||",
+     "sahityam": "- - - - - - ம - - - லர் - தூ - - - | வித் - - - - - தொ - | ழு - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , r m m , p , p , , , | , , p , , , , , | p , , m p , , , ||",
+     "sahityam": "- - - - - - - தூ யோ - மாய் - வந் - - - | - - து - - - - - | நாம் - - - தூ - - - ||"
+    },
+    {
+     "swaram": ", , , , , , p , , , n , p , , , | m p n p p m r , | r , g , g r r , ||",
+     "sahityam": "- - - - - - ம - - - லர் - தூ - - - | - வித் - - - - தொ - | ழு - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , , , , p , , , m n. p. m r , | r , , , s g r , | r , g , r , s , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "vaayinaal paadi manaththinaal sindhikkap — Orally    singing (and) mentally      thinking ."
+    },
+    {
+     "swaram": ", , , , , , r , m , r , m , , , | p , , , p , , , | p n s' n p , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , , , m , p , p , , n s' , | r' , , , r' , , , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - - - போ - - - - - - ய பி - | ழை - - - யும் - - - | - - பு - - கு - - ||",
+     "meaning": "pOya pizhaiyum pugudharuvaan ninRanavum — Past sins  (and) yet to come unintentional sins"
+    },
+    {
+     "swaram": ", , , , , , , , , , , , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , m' , p' , p' , n , s' , | r' , , , r' , , , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - - - போ - - - - - ய - பி - | ழை - - - யும் - - - | - - பு - - கு - - ||"
+    },
+    {
+     "swaram": ", , , , s' , r' m' , r' r' , g' , r' , | s' , , g' r' s' n p | n , , , s' , , , ||",
+     "sahityam": "- - - - த - - ரு - - வான் - நின் - - - | ற - - - ன - - - | - - - - வும் - - - ||"
+    },
+    {
+     "swaram": ", s' n p p , , , p , , n s' , r' , | n s' r' p' r' , , , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - போ - - - - - - ய - - பி - | - ழை - - யும் - - - | - - - - - - பு - ||"
+    },
+    {
+     "swaram": ", , , , s' , r' m' , r' r' , g' , r' , | s' , , g' r' s' n p | n , , , s' , , r' ||",
+     "sahityam": "- - - - கு - - - - த ரு - - - - - | வான் - - நின் - - - ற | ன - - - - - - வும் ||"
+    },
+    {
+     "swaram": "s' s' n p p , , , p , , n s' , r' , | n s' r' p' p' m' r' , | , , g' , g' r' r' , ||",
+     "sahityam": "- - - - - - - - போ - - ய - - பி - | ழை - - - யும் - - - | - - - - - - பு - ||"
+    },
+    {
+     "swaram": ", , , , s' , r' m' , r' r' , g' , r' , | s' , , g' r' s' n p | n , , , s' , , , ||",
+     "sahityam": "- - - - கு - - - - த - - ரு - - - | வான் - - நின் - - - ற | ன - - - வும் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , , , , n , g' , r' , s' , , , | s' , , s' n , p , | p , n , s' , , , ||",
+     "sahityam": "- - - - - - தீ - - - யி - னில் - - - | தூ - - - - - சா - | - - - - கும் - - - ||",
+     "meaning": "theeyinil thoosaagum ceppElOr embaavaay. — in flame (as) sawdust will become (so)(let us) say  (his names) Come (Let us do) (the penance of) paavai nOmbu"
+    },
+    {
+     "swaram": ", , , , , , p n n s' , n p , , , | m , n. , p. m r , | r , g , g r r , ||",
+     "sahityam": "- - - - - - செப் - பே - - - லோர் - - - | - - எம் - - - - - | - - பா - வாய் - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , , , , , , , r m | p n p , , , , n | p m r , r , g , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "r , , , , , , , r , g , , , r , | s , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai05-class.mp3",
+  "youtube": []
+ }
+}

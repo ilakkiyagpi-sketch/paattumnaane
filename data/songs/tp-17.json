@@ -1,0 +1,472 @@
+{
+ "id": "tp-17",
+ "type": "song",
+ "title": "Amparam E (Thiruppavai 17)",
+ "titleTa": "அம்பரமே தண்ணீரே",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "mela-65",
+ "tala": "khandachapu",
+ "nadai": 4,
+ "tempo": 60,
+ "source": "shivkumar.org - Thiruppavai paasuram #17 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). The octave of each swara is inferred from the melody and a few unevenly written beats were fitted to the tala, so listen to the class recording for the finer details. 1 irregular repeat (sangati) row could not be fitted and was left out.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , , r , , , | g , , , r , s , r , , , ||",
+     "sahityam": "- - - - அம் - - - | ப - - - ர - மே - தண் - - - ||",
+     "meaning": "amparamE thaNNIrE cORE aRaNYceyyum"
+    },
+    {
+     "swaram": "g , , , , , g , | , , , , g , , , , , , , ||",
+     "sahityam": "ணீ - - - - - ரே - | - - - - சோ - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , g , m , | , , p , , , , , p , , , ||",
+     "sahityam": "- - - - - - றே - | - - அ - - - - - றம் - - - ||"
+    },
+    {
+     "swaram": "p , m , m , d , | p , m , g , r , r , g , ||",
+     "sahityam": "- - - - - - - - | செய் - யும் - - - - - - - - - ||"
+    },
+    {
+     "swaram": "r , , , r , , , | g , , , r , s , r , , , ||",
+     "sahityam": "- - - - அம் - - - | ப - - - ர - மே - தண் - - - ||"
+    },
+    {
+     "swaram": "g , , , , , g , | , , , , g , , , , , , , ||",
+     "sahityam": "ணீ - - - - - ரே - | - - - - சோ - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , g , m , | , , p , , , , , p , , , ||",
+     "sahityam": "- - - - - - றே - | - - அ - - - - - றம் - - - ||"
+    },
+    {
+     "swaram": "p , m , n. , d. , | p. , m , g , r , g , , , ||",
+     "sahityam": "- - - - - - - - | - - செய் - யும் - - - - - - - ||"
+    },
+    {
+     "swaram": "s n. r , , , g , | , , r s n. , , , r , , , ||",
+     "sahityam": "- - அம் - - - ப - | - - ர - - - - - மே - - - ||"
+    },
+    {
+     "swaram": "n. r g m d d m g | , , , g , , , g , , , , ||",
+     "sahityam": "தண் - - - - - - - | - - - - - - - ணீ - - - - ||"
+    },
+    {
+     "swaram": ", , , , n. , d. , | , , p. , , , , , p. , , , ||",
+     "sahityam": "- - - - ரே - சோ - | - - - - - - - - றே - - - ||"
+    },
+    {
+     "swaram": "p. , m , n. , d. , | p. , m , g , r , g , , , ||",
+     "sahityam": "அ - - - - - றம் - | - - - - - - - - செய்யும் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , , g , , , | n. , , , d. , , , p. , , , ||",
+     "sahityam": "- - - - எம் - - - | பெ - - - ரு - - - மான் - - - ||",
+     "meaning": "emperumaan nan^thakOpaalaa ezhun^thiraay"
+    },
+    {
+     "swaram": "m d p m g , , , | g , , , r , , , r , g , ||",
+     "sahityam": "நந் - - - - - - - | த - - - - - - - - - கோ - ||"
+    },
+    {
+     "swaram": ", , r s s , , , | n. , r , , , , , , , g d ||",
+     "sahityam": "- - பா - - - - - | - - லா - - - - - - - - எ ||"
+    },
+    {
+     "swaram": "p , p , , , g , | m , , , p , , , , , , , ||",
+     "sahityam": "- - - - - - ழுந் - | - - - - திராய் - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , , s' , , , | s' , , , s' , , , , , , , ||",
+     "sahityam": "- - - - கொம் - - - | ப - - - னார்க் - - - - - - - ||",
+     "meaning": "kompanaarkku ellaam kozhun^thE kulaviLakkE"
+    },
+    {
+     "swaram": "s' , n , r' , s' , | s' , s' , n , d , , , p , ||",
+     "sahityam": "கு - - - எல் - - - | - - - - - - லாம் - - - கொ - ||"
+    },
+    {
+     "swaram": "p , , , , , d , | d , n , , , p , , , p , ||",
+     "sahityam": "ழுந் - - - - - - - | - - தே - - - கு - - - - - ||"
+    },
+    {
+     "swaram": "p , d , n , , , | s' , , , s' , , , s' , , , ||",
+     "sahityam": "ல - வி - ளக் - - - | - - - - - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , | , , , , , , , , , , , , ||",
+     "sahityam": "- - - - - - - - | - - - - - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , s' , , , | s' , , , s' , , , , , , , ||",
+     "sahityam": "- - - - கொம் - - - | ப - - - னார்க் - - - - - - - ||"
+    },
+    {
+     "swaram": "s' , n , r' , s' , | s' , s' , n , d , , , p , ||",
+     "sahityam": "கு - - - எல் - - - | - - - - - - லாம் - - - கொ - ||"
+    },
+    {
+     "swaram": "p , , , , , d , | d , n , , , p , , , p , ||",
+     "sahityam": "ழுந் - - - - - - - | - - தே - - - கு - - - - - ||"
+    },
+    {
+     "swaram": "p , d , n , , , | s' , n , s' , d , n , p , ||",
+     "sahityam": "ல - - - வி - - - | ளக் - - - - - - - - - - - ||"
+    },
+    {
+     "swaram": "d , n , s' , , , | s' , , , s' , , , , , , , ||",
+     "sahityam": "- - - - கொம் - - - | ப - - - னார்க் - - - - - - - ||"
+    },
+    {
+     "swaram": "m' , d , n , r' , | s' , s' , n , d , p , , , ||",
+     "sahityam": "கு - - - - - எல் - | - - - - - - லாம் - கொ - - - ||"
+    },
+    {
+     "swaram": "p , , , d , , , | s' , n , , , p , , , p , ||",
+     "sahityam": "- - - - ழுந் - - - | - - - - - - தே - - - கு - ||"
+    },
+    {
+     "swaram": "p , d , n , , , | s' , n , s' , d , n , p , ||",
+     "sahityam": "- - - - ல - - - | - - - - வி - ளக் - - - - - ||"
+    },
+    {
+     "swaram": "d , n , s' , , , | s' , , , s' , , , , , , , ||",
+     "sahityam": "- - - - கொம் - - - | ப - - - னார்க் - - - - - - - ||"
+    },
+    {
+     "swaram": "m' , d , n r' g' r' | s' n d p m g , , , , p , ||",
+     "sahityam": "கு - - - - - - - | எல் - - - - - - - - - லாம் - ||"
+    },
+    {
+     "swaram": "p , , , d , , , | s' , n , , , p , , , p , ||",
+     "sahityam": "கொ - - - - - - - | - - ழுந் - - - - - - - தே - ||"
+    },
+    {
+     "swaram": "p , d , n , , , | r' , s' , n , d , n , p , ||",
+     "sahityam": "- - - - கு - - - | - - - - ல - - - - - விளக் - ||"
+    },
+    {
+     "swaram": "d , n , s' , , , | s' , , , s' , , , , , , , ||",
+     "sahityam": "- - - - கொம் - - - | ப - - - னார்க் - - - - - - - ||"
+    },
+    {
+     "swaram": "m' , d , n r' g' r' | s' n d p m g , , , , p , ||",
+     "sahityam": "கு - - - - - - - | எல் - - - - - - - - - லாம் - ||"
+    },
+    {
+     "swaram": "p , , , d , , , | s' , n , , , p , , , p , ||",
+     "sahityam": "கொ - - - - - - - | - - ழுந் - - - - - - - தே - ||"
+    },
+    {
+     "swaram": "p , d , n , , , | s' , , , s' , , , s' , , , ||",
+     "sahityam": "- - - - கு - - - | ல - - - வி - - - ளக் - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , , d , , , | , , g , , , r , s , , , ||",
+     "sahityam": "- - - - எம் - - - | - - பெ - - - - - ரு - - - ||",
+     "meaning": "emperumaatti yacOthaay aRivuRaay"
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , , , ||",
+     "sahityam": "மாட் - - - - - டி - | - - - - - - - - ய - - - ||"
+    },
+    {
+     "swaram": "s , , , , , r , | s , n. , d. , , , p. , , , ||",
+     "sahityam": "சோ - - - - - - - | தாய் - - - - - - - அ - - - ||"
+    },
+    {
+     "swaram": "p. , p. , , , g , | p , , , p , , , , , , , ||",
+     "sahityam": "றி - - - - - - - | வு - - - றாய் - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , d , , , | , , g , , , r , s , , , ||",
+     "sahityam": "- - - - எம் - - - | - - பெ - - - - - ரு - - - ||"
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , , , ||",
+     "sahityam": "மாட் - - - - - டி - | - - - - - - - - ய - - - ||"
+    },
+    {
+     "swaram": "s , , , , , r , | s , n. , d. , , , p. , d. , ||",
+     "sahityam": "சோ - - - - - - - | தாய் - - - - - - - அ - - - ||"
+    },
+    {
+     "swaram": "p. , p. , , , g , | p , , , p , , , , , , , ||",
+     "sahityam": "- - றி - - - - - | - - - - வுறாய் - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , d , , , | , , g , , , r , s , , , ||",
+     "sahityam": "- - - - எம் - - - | - - பெ - - - - - ரு - - - ||"
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , n. , ||",
+     "sahityam": "மாட் - - - - - டி - | - - - - - - - - - - ய - ||"
+    },
+    {
+     "swaram": "g , r , s , n. , | r , s , n. , d. , p. , m , ||",
+     "sahityam": "- - - - - - சோ - | - - தாய் - - - - - - - அ - ||"
+    },
+    {
+     "swaram": "g , m , p , d , | n , d , p , m , g , r , ||",
+     "sahityam": "- - - - றி - - - | - - - - - - - - - - வுறாய் - ||"
+    },
+    {
+     "swaram": "s , n. , d. , , , | , , g , , , r , s , , , ||",
+     "sahityam": "- - - - எம் - - - | - - பெ - - - - - ரு - - - ||"
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , n. , ||",
+     "sahityam": "- - மாட் - - - - - | டி - - - - - - - - - ய - ||"
+    },
+    {
+     "swaram": "g , r , s , n. , | r , s , n. , d. , p. , m , ||",
+     "sahityam": "- - - - - - சோ - | - - - - தாய் - - - - - அ - ||"
+    },
+    {
+     "swaram": "g , m , p , d , | n , d , p , m , g , r , ||",
+     "sahityam": "- - - - - - றி - | - - - - - - - - - - வுறாய் - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , , , , r , | , , g , n. , , , r , , , ||",
+     "sahityam": "- - - - - - Am - | - - pa - ra - - - mU - - - ||",
+     "meaning": "amparam UtaRuththu ONGki uLaku aLan^tha"
+    },
+    {
+     "swaram": ", , , , g , g , | , , g , , , , , g , , , ||",
+     "sahityam": "- - - - ta - Ru - | - - thON - - - - - Gki - - - ||"
+    },
+    {
+     "swaram": ", , , , g , m , | , , p , , , , , p , , , ||",
+     "sahityam": "- - - - u - La - | - - ka - - - - - aLan- - - - ||"
+    },
+    {
+     "swaram": "p m n. d. p. , m , | g , r , r , g , , , , , ||",
+     "sahityam": "- - - - - - tha - | - - - - - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , , , , g , | , , n. , d. , p. , p. , , , ||",
+     "sahityam": "- - - - - - உம் - | - - பர் - கோ - - - மா - - - ||",
+     "meaning": "umpar kOmaanE uRaNGkaathu ezhun^thiraay"
+    },
+    {
+     "swaram": "d. , p. , m , g , | g , , , r , , , r , g , ||",
+     "sahityam": "- - - - - - னே - | - - - - உ - - - - - றங் - ||"
+    },
+    {
+     "swaram": "r , s , s , , , | r , , , , , , , g , d , ||",
+     "sahityam": "- - - - கா - - - | து - - - - - - - - - எ - ||"
+    },
+    {
+     "swaram": "p , p , , , g , | m , , , , , p , , , , , ||",
+     "sahityam": "ழுந் - - - - - தி - | - - - - - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , s' , , , | s' , , , , , , , s' , , , ||",
+     "sahityam": "- - - - செம் - - - | பொற் - - - - - - - க - - - ||",
+     "meaning": "cem poR kazhalatic celvaa palathEvaa"
+    },
+    {
+     "swaram": "s' , n , r' , s' , | s' , s' , n , d , p , m , ||",
+     "sahityam": "ழ - - - - - ல - | - - - - - - டிச் - - - - - ||"
+    },
+    {
+     "swaram": "g , , , p , , , | d , , , p , , , p , , , ||",
+     "sahityam": "- - - - செல் - - - | வா - - - - - - - ப - - - ||"
+    },
+    {
+     "swaram": "d , , , n , , , | s' , , , , , , , s' , , , ||",
+     "sahityam": "ல - - - - - - - | தே - - - - - - - வா - - - ||"
+    },
+    {
+     "swaram": ", , , , s' , , , | s' , , , , , , , s' , , , ||",
+     "sahityam": "- - - - செம் - - - | பொற் - - - - - - - க - - - ||"
+    },
+    {
+     "swaram": "s' , n , r' , s' , | s' , s' , n , d , p , m , ||",
+     "sahityam": "ழ - - - - - ல - | - - - - - - டிச் - - - - - ||"
+    },
+    {
+     "swaram": "g , , , m , p , | d , , , p , , , p , , , ||",
+     "sahityam": "- - - - செல் - - - | வா - - - - - - - ப - - - ||"
+    },
+    {
+     "swaram": "d , , , n , , , | s' , , , , , d , n , p , ||",
+     "sahityam": "- - - - ல - - - | தே - - - - - - - - - வா - ||"
+    },
+    {
+     "swaram": "d , n , s' , , , | s' , , , , , , , s' , , , ||",
+     "sahityam": "- - - - செம் - - - | பொற் - - - - - - - க - - - ||"
+    },
+    {
+     "swaram": "m' , d , n , r' , | s' , s' , n , d , p , m , ||",
+     "sahityam": "ழ - - - - - - - | ல - - - - - - - - - டிச் - ||"
+    },
+    {
+     "swaram": "g , , , m , p , | d , , , p , , , p , , , ||",
+     "sahityam": "- - - - - - - - | - - - - செல் - - - வா - - - ||"
+    },
+    {
+     "swaram": "d , , , n , , , | s' , n , s' , d , n , p , ||",
+     "sahityam": "- - - - ப - - - | - - ல - - - - - - - தேவா - ||"
+    },
+    {
+     "swaram": "d , n , s' , , , | s' , , , , , , , s' , , , ||",
+     "sahityam": "- - - - செம் - - - | பொற் - - - - - - - க - - - ||"
+    },
+    {
+     "swaram": "m' , d , n r' g' r' | s' , n , d p m g , , , , ||",
+     "sahityam": "ழ - - - - - - - | - - ல - - - - டிச் - - - - ||"
+    },
+    {
+     "swaram": ", , , , m , p , | d , , , p , , , p , , , ||",
+     "sahityam": "- - - - - - - - | செல் - - - - - - - வா - - - ||"
+    },
+    {
+     "swaram": "d , , , n , , , | r' , s' , n , d , n , p , ||",
+     "sahityam": "ப - - - - - - - | - - ல - - - - - - - தேவா - ||"
+    },
+    {
+     "swaram": "d , n , s' , , , | s' , , , , , , , s' , , , ||",
+     "sahityam": "- - - - செம் - - - | பொற் - - - - - - - க - - - ||"
+    },
+    {
+     "swaram": "m' , d , n r' g' r' | s' , n , d p m g , , , , ||",
+     "sahityam": "ழ - - - - - - - | - - ல - - - - டிச் - - - - ||"
+    },
+    {
+     "swaram": ", , , , m , p , | d , , , p , , , p , , , ||",
+     "sahityam": "- - - - - - - - | செல் - - - - - - - வா - - - ||"
+    },
+    {
+     "swaram": "d , , , n , , , | s' , , , , , , , s' , , , ||",
+     "sahityam": "ப - - - - - - - | ல - - - - - - - தேவா - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , , d , , , | g , , , r , , , s , , , ||",
+     "sahityam": "- - - - உம் - - - | பி - - - - - - - யும் - - - ||",
+     "meaning": "umpiyum nIyum uRaNGkEl Or empaavaay."
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , , , ||",
+     "sahityam": "நீ - - - - - - - | யுன் - - - - - - - உ - - - ||"
+    },
+    {
+     "swaram": "s , , , , , r , | s , n. , d. , , , p. , , , ||",
+     "sahityam": "றங் - - - - - கே - | - - - - லோர் - - - எம் - - - ||"
+    },
+    {
+     "swaram": "m d p p , , g , | p , , , p , , , , , , , ||",
+     "sahityam": "- - - - - - பா - | வாய் - - - - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , d , , , | g , , , r , , , s , , , ||",
+     "sahityam": "- - - - உம் - - - | பி - - - - - - - யும் - - - ||"
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , , , ||",
+     "sahityam": "நீ - - - - - - - | யுன் - - - - - - - உ - - - ||"
+    },
+    {
+     "swaram": "s , , , , , r , | s , n. , d. , , , p. , , , ||",
+     "sahityam": "றங் - - - - - கே - | - - - - லோர் - - - எம் - - - ||"
+    },
+    {
+     "swaram": "m d p p , , , , | , , g , m , , , p , , , ||",
+     "sahityam": "- - - பா - - - - | - - வாய் - - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , d , , , | g , , , r , , , s , , , ||",
+     "sahityam": "- - - - உம் - - - | பி - - - - - - - யும் - - - ||"
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , n. , ||",
+     "sahityam": "நீ - - - - - - - | யுன் - - - - - - - - - உ - ||"
+    },
+    {
+     "swaram": "g , r , s , n. , | r , s , n. , d. , p. , m , ||",
+     "sahityam": "றங் - - - - - கே - | - - - - - - லோர் - - - எம் - ||"
+    },
+    {
+     "swaram": "g , m , p , d , | n , d , p , m , g , r , ||",
+     "sahityam": "- - - - - - - - | - - - - - - பா - - - வாய் - ||"
+    },
+    {
+     "swaram": "s , n. , d. , , , | g , , , r , , , s , , , ||",
+     "sahityam": "- - - - உம் - - - | பி - - - - - - - யும் - - - ||"
+    },
+    {
+     "swaram": "s , s , n. , d. , | p. , d. , n. , , , s , n. , ||",
+     "sahityam": "- - நீ - - - - - | - - யுன் - - - - - - - உ - ||"
+    },
+    {
+     "swaram": "g , r , s , n. , | r , s , n. , d. , p. , m , ||",
+     "sahityam": "- - - - றங் - - - | - - கே - - - - - லோர் - - - ||"
+    },
+    {
+     "swaram": "g , m , p , d , | n , d , p , m , g , r , ||",
+     "sahityam": "- - எம் - - - - - | - - - - - - - - பா - வாய் - ||"
+    },
+    {
+     "swaram": "s , n. , r , , , | g , , , r , s , r , , , ||",
+     "sahityam": "- - - - உம் - - - | பி - - - யும் - நீ - யுன் - - - ||"
+    },
+    {
+     "swaram": "g , , , , , g , | , , , , g , , , , , , , ||",
+     "sahityam": "உ - - - - - றங் - | - - - - - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , | , , , , , , , , , , , , ||",
+     "sahityam": "- - - - - - - - | - - - - - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , | , , , , , , , , , , , , ||",
+     "sahityam": "- - - - - - - - | - - - - - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai17-class.mp3",
+  "youtube": []
+ }
+}

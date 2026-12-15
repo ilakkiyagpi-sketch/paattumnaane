@@ -1,0 +1,274 @@
+{
+ "id": "tp-04",
+ "type": "song",
+ "title": "Aazhi Mazhai Kanna (Thiruppavai 4)",
+ "titleTa": "ஆழி மழைக்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "varali",
+ "tala": "adi",
+ "nadai": 4,
+ "tempo": 50,
+ "source": "shivkumar.org - Thiruppavai paasuram #4 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). The octave of each swara is inferred from the melody and a few unevenly written beats were fitted to the tala, so listen to the class recording for the finer details. This song is in 2-kalai Adi: each written row is shown as two Adi cycles here.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , , , , p , , , d , p , , , | p m g g , , , g | , r , r , s , , ||",
+     "sahityam": "- - - - - - ஆ - - - ழி - ம - - - | ழைக் - - - - - - - | - கண் - ணா - - - - ||",
+     "meaning": "aazhi mazhaik kaNNaa! onRu nee kai karavEl — Oceans (and) rain    Lord (of)  nothing (should) you (please) withold (from us)"
+    },
+    {
+     "swaram": ", , , , , , s , , , n. , g , , , | g , , , m , , , | p , d n d p p , ||",
+     "sahityam": "- - - - - - ஒன் - - - று - நீ - - - | கை - - - - - - - | க - ர - - வேல் - - ||"
+    },
+    {
+     "swaram": ", , , , , , m , p , d , p , , , | p m g g , , , g | , r , r , s , , ||",
+     "sahityam": "- - - - - - ஆ - - - ழி - ம - - - | - - ழைக் - - - - - | - - - கண் - ணா - - ||"
+    },
+    {
+     "swaram": ", , , , , , s , , , n. , g , , , | g , , , m , , , | p , d n d p p , ||",
+     "sahityam": "- - - - - - ஒன் - - - று - நீ - - - | கை - - - - - - - | - - க - ர - வேல் - ||"
+    },
+    {
+     "swaram": ", , , , , , m , p , d , p , , , | g m p d n d p m | g g r , r , s , ||",
+     "sahityam": "- - - - - - ஆ - - - ழி - ம - - - | - - ழைக் - - - - - | - - - - - - கண் - ||"
+    },
+    {
+     "swaram": ", , , , , , s , , , n. , g , , , | g , , , m , , , | p , d n d p p , ||",
+     "sahityam": "- - - - - - ணா - - - ஒன் - று - - - | நீ - - - கை - - - | - - - - - க ரவேல் - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": ", , , , , , s' , , , r' , s' , , n | s' n d , d s' , n | d p p , , , p , ||",
+     "sahityam": "- - - - - - ஊ - - - ழி - மு - - - | தல் - - - - - - - | - - வன் - - - உ - ||",
+     "meaning": "aazhiyuL pukku mugandhu kodu aarththERi — Ocean  into enter (and) fetch the water (and) (cause) thunder (to) go up (to the sky)"
+    },
+    {
+     "swaram": "p , , , p m p m p , d n d p p , | , , m d p m g , | g , r , r , s , ||",
+     "sahityam": "ரு - - - - - - - - - - - - - வம் - | - - - - - போல் மெய் - | - - க - - - றுத் - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , , , , d. n. s n. d. p. p. , d. , | d. , n. , s , , , | , , , , s , , , ||",
+     "sahityam": "- - - - - - - ஊ - - - - ழி - மு - | - - தல் - - - - - | - - - - வன் - - - ||",
+     "meaning": "oozhi mudhalvan uruvam pOl mey kaRuththup — Universe  prime Lord (of) - (that) form    like , (your) body (you should) darken"
+    },
+    {
+     "swaram": ", , , , , , , , , , , , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , d. n. s n. d. p. p. , d. , | d. , n. , s , , , | s , , , , , s , ||",
+     "sahityam": "- - - - - - - ஊ - - - - ழி - மு - | - - தல் - - - - - | வன் - - - - - உ - ||"
+    },
+    {
+     "swaram": "s , , n. g , r , r , , s s , , , | , , s , s , r g | r s s , d. s , n. ||",
+     "sahityam": "ரு - - - - - - - - - - வம் போல் - - - | - - மெய் - க - - றுத் | - - துப் - - - - - ||"
+    },
+    {
+     "swaram": "d. p. m , , , d n s' n d p p , d , | d , n , s' , , , | s' , r' , , , s' , ||",
+     "sahityam": "- - - - - - - ஊ - - - - - - ழி - | - - மு - தல் - - - | - - - - - - வன் - ||"
+    },
+    {
+     "swaram": "s' , , n g' , r' , r' , , s' s' , , , | , , s' , s' , r' g' | r' s' s' , d n s' n ||",
+     "sahityam": "- - - - உ - ரு - - - - - வம் - - - | - - போல் - மெய் - - க | - - றுத் - - - துப் - ||"
+    },
+    {
+     "swaram": "d p m , , , d n d s' n p p , d , | d , n , s' , , , | s' , r' , , , s' , ||",
+     "sahityam": "- - - - - - - ஊ - - - - - - ழி - | - - - - மு - - - | தல் - - - - - வன் - ||"
+    },
+    {
+     "swaram": "s' , , n p m g , g , r , s , , , | , , s , s , , n. | s , r g r s s , ||",
+     "sahityam": "- - - - - - உ - ரு - - - வம் - - - | - - போல் - - - - மெய் | க - - - - றுத் துப் - ||"
+    },
+    {
+     "swaram": "d. m , , , d n s' n p m , , , d , | d , n , s' , , , | s' , , , , , s' , ||",
+     "sahityam": "- - - - - - ஊ - - - ழி - - - - - | - - - - மு - - - | தல் - - - - - வன் - ||"
+    },
+    {
+     "swaram": "s' , , n p m g , g , r , s , , , | , , s , s , , n. | s , r g r s s , ||",
+     "sahityam": "- - - - உ - ரு - - - - - வம் - - - | - - போல் - - - - மெய் | க - - - றுத் - துப் - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , , , , n. , s , r , s , , , | s n. d. , , , , , | d. s , n. d. p. p. , ||",
+     "sahityam": "- - - - - - பா - - - ழிய் - அம் - - - | - தோ - - - - - - | ளு - - - டைப் - - - ||",
+     "meaning": "paazhiyan^ thOLudaip paRpanaa                      ban kaiyil — broad   beautiful shoulders  with  ,(Lord) Padmanabha (in your) hands"
+    },
+    {
+     "swaram": ", , , , p. , m , p , d n d p p , | p m d p m g , , | g , r , r , s , ||",
+     "sahityam": "- - - - - - பற் - ப - னா - பன் - - - | - கை - - - - - - | - - - - - - யில் - ||"
+    },
+    {
+     "swaram": ", , , , , , n. , s , r , s , , , | s n. d. , , , , , | d. s , n. d. p. p. , ||",
+     "sahityam": "- - - - - - பா - - - ழிய் - அம் - - - | - தோ - - - - - - | ளு - - - டைப் - - - ||"
+    },
+    {
+     "swaram": ", , , , p. , m , p , d n d p p , | m p d n d p m g | g , r , r , s , ||",
+     "sahityam": "- - - - - - பற் - ப - னா - - பன் - - | - கை - - - - - - | - - - - - - யில் - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , , , , m , p , d , p , , , | p , , , , , , , | , , , , p , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||",
+     "meaning": "aazhi pOl minni valamburi pOl ninRadhirndhu — (the) discus like that (give us) lightning [shine] , (the)  conch     like that (give us) thunder [stand&roar]"
+    },
+    {
+     "swaram": ", , , , , , , , , , , , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , m , p , d , p , , , | p , , , , , , , | , , , , p , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , p m p m p , d n d p p , | , , g d p m g , | g , , r r , s , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , m , p , d , p , , , | d p m g , , m , | , , , , p , , , ||",
+     "sahityam": "- - - - - - ஆ - - - ழி - உள் - - - | - - - புக் - - - - | - - - - கு - - - ||"
+    },
+    {
+     "swaram": ", , , , p m p m p , d n d p p , | p m d , p m g , | g , , r r , s , ||",
+     "sahityam": "- - - - - - - மு கந் - - - து கொ டு - | - - - - - ஆர்த் து - | - - - - - - ஏ - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , , , , g p m g , g , r , s | , , r g , , r r | s , r g r g r s ||",
+     "sahityam": "- - - - - - தா - ழா தே - - - - - சார்ங் | - - - - - - - - | க - - - - - - - ||",
+     "meaning": "thaazhaadhE saarngam udhaiththa saramazhai pOl — without delay   the bow   shoot         torrential rain like"
+    },
+    {
+     "swaram": "s , , , s , n. g , , g , , , g , | g , , , p , , m | p , d n d p p , ||",
+     "sahityam": "- - - - - - மு தைத் - - த - - - ச - | ர - - - ம - - - | ழை - - - - போல் - - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , , , d n s' n d p p , d , | d , n , s' , , , | , , r' , r' s' s' , ||",
+     "sahityam": "- - - - - - - வா - - - ழ - - உ - | - - ல - - - - - | - - - - - கி னில் - ||",
+     "meaning": "vaazha ulaginil peydhidaay * naangaLum — (for us to) prosper  in this world   (cause it to) rain       .    We too"
+    },
+    {
+     "swaram": ", , , , , , , , , , , , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , d n s' n d p p , d , | d , n , s' , , , | , , r' , r' s' s' , ||",
+     "sahityam": "- - - - - - - வா - - - ழ - - உ - | - - ல - - - - - | - - - - - கி னில் - ||"
+    },
+    {
+     "swaram": ", , , , s' , , r' g' , r' , r' , s' , | , , s' n n , , , | s' , r' g' r' s' s' , ||",
+     "sahityam": "- - - - - - - பெய் - - - - தி - டாய் - | - - - - நாங் - - - | - - - க - - ளும் - ||"
+    },
+    {
+     "swaram": ", n d p m , d n s' n d p p , d , | d , n , s' , , , | , , r' , r' s' s' , ||",
+     "sahityam": "- - - - - - - - - வா - - - - ழ - | - - - - உ - - - | - - ல - - - கி - ||"
+    },
+    {
+     "swaram": ", , , , s' , , r' g' , r' , r' , s' , | , , n , , , , , | s' , r' g' r' s' s' , ||",
+     "sahityam": "- - - - னில் - - பெய் - - - - - - தி - | - - டாய் - - - - - | நாங் - - - - - களும் - ||"
+    },
+    {
+     "swaram": ", n d m , d n s' n p m , , , d , | d , n , s' , , , | , , r' , r' s' s' , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , s' , , n p m g , g , r , | , , s n. , , , , | s , r g r s s , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "d. m , , , d n s' n p m , , , d , | d , n , s' , , , | , , r' , r' s' s' , ||",
+     "sahityam": "- - - - - - வா - - - ழ - - - - - | - - - - உ - - - | - - ல - - - கி - ||"
+    },
+    {
+     "swaram": ", , , , s' , n p , m g , r , r , | s , s n. , , , , | s , r g r s s , ||",
+     "sahityam": "- - - - னில் - - பெய் - - - - - - - - | தி - - டாய் - - - - | நாங் - - - - - க - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , , , , n. , s , r , s , , , | s n. d. , , , , , | d. s , n. d. p. p. , ||",
+     "sahityam": "- - - - - - மார் - - - க - ழி - - - | - நீ - - - - - - | ரா - - - - ட - - ||",
+     "meaning": "maargazhi neeraada magizhndhElOr embaavaay. — Margazhi month bathing (will) enjoy. Come (Let us do) (the penance of) paavai nOmbu"
+    },
+    {
+     "swaram": ", , , , p. , m , p , d n d p p , | , , d p m g , , | g , r , r , s , ||",
+     "sahityam": "- - - - - - ம - கிழ்ந் - தே - லோர் - எம் - | - - - - - - - - | - - பா - - - வாய் - ||"
+    },
+    {
+     "swaram": ", , , , , , n. , s , r , s , , , | s n. d. , , , , , | d. s , n. d. p. p. , ||",
+     "sahityam": "- - - - - - மார் - - - க - ழி - - - | - நீ - - - - - - | ரா - - - - ட - - ||"
+    },
+    {
+     "swaram": ", , , , p. , m , p , d n d p p , | p m d , p m g , | g , r , r , s , ||",
+     "sahityam": "- - - - - - ம - கிழ்ந் - தே - லோர் - எம் - | - - - - - - - - | - - - - பா - வாய் - ||"
+    },
+    {
+     "swaram": ", , , , , , n. , s , r , s , , , | s n. d. , , , , , | d. n. s r s n. d. p. ||",
+     "sahityam": "- - - - - - மார் - - - க - ழி - - - | - நீ - - - - - - | - ரா - - - - - ட ||"
+    },
+    {
+     "swaram": "p. , , , p. , m , p , d n d p p , | m p d n d p m g | g , r , r , s , ||",
+     "sahityam": "- - - - - - ம - கிழ்ந் - தே - லோர் - - - | எம் - - - - - - - | - - பா - - - வாய் - ||"
+    },
+    {
+     "swaram": ", , , , , , n. , s , r , s , , , | s r s n. d. , , , | d. n. s r s n. d. p. ||",
+     "sahityam": "- - - - - - மார் - - - க - ழி - - - | - நீ - - - - - - | - - ரா - - - - ட ||"
+    },
+    {
+     "swaram": "p. , , , p. , m , p , d n d p p , | m p d n d p m g | g , r , r , s , ||",
+     "sahityam": "- - - - - - ம - கிழ்ந் - தே - - லோர் - - | - எம் - - - - - - | - - - - பா - வாய் - ||"
+    }
+   ]
+  },
+  {
+   "name": "9",
+   "lines": [
+    {
+     "swaram": ", , , , , , m , p , d , p , , , | p , , , , , , , | , , p m d p m g ||",
+     "sahityam": "- - - - - - ஆ - - - ழி - ம - - - | ழைக் - - - - - - - | - - கண் ணா - - - - ||",
+     "meaning": "aazhi mazhaik kaNNaa! onRu nee kai karavEl — Oceans (and) rain    Lord (of)  nothing (should) you (please) withold (from us)"
+    },
+    {
+     "swaram": "m , , , , , , , , , p , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai04-class.mp3",
+  "youtube": []
+ }
+}

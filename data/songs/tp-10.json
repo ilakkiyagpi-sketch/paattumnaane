@@ -1,0 +1,436 @@
+{
+ "id": "tp-10",
+ "type": "song",
+ "title": "Notru Chuvarkkam (Thiruppavai 10)",
+ "titleTa": "நோற்றுச் சுவர்க்கம்",
+ "composer": "Andal (Thiruppavai)",
+ "language": "Tamil",
+ "raga": "mela-8",
+ "tala": "misrachapu",
+ "nadai": 4,
+ "tempo": 60,
+ "source": "shivkumar.org - Thiruppavai paasuram #10 class notes",
+ "notes": "Notation converted from Shivkumar Kalyanaraman's free class notes (shivkumar.org). The octave of each swara is inferred from the melody and a few unevenly written beats were fitted to the tala, so listen to the class recording for the finer details.",
+ "sections": [
+  {
+   "name": "1",
+   "lines": [
+    {
+     "swaram": ", , , , , , , , s , r , | g , , , , , , , | m , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - நோற் - | றுச் - - - - - - - | சு - - - - - - - ||",
+     "meaning": "nORRuc cuvarkkam puguginRa ammanaay! — (by) penance  heaven    entering  Oh lady !"
+    },
+    {
+     "swaram": "m , , , d , n , d , , , | d , , , , , , , | d , , , , , n , ||",
+     "sahityam": "வர்க் - - - - - - - - - - - | கம் - - - - - - - | பு - - - - - கு - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , r' , | s' n d , , , d , | m , p , , , , , ||",
+     "sahityam": "- - - - - - - - - - கின் - | - - - - - - ற - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "m , g , p , m , d , p , | g , , , r , , , | s , , , , , , , ||",
+     "sahityam": "அம் - - - - - - - - - - - | - - - - ம - - - | னாய் - - - - - - - ||"
+    },
+    {
+     "swaram": "s , , , r , n. , s , r , | g , , , , , , , | m , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - நோற் - | றுச் - - - - - - - | சு - - - - - - - ||"
+    },
+    {
+     "swaram": "m , , , d , n , d , , , | d , , , , , , , | d , , , , , n , ||",
+     "sahityam": "வர்க் - - - - - - - - - - - | கம் - - - - - - - | - - - - - - பு - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , r' , | s' , n , d , , , | p , , , , , , , ||",
+     "sahityam": "கு - - - - - - - - - - - | - - கின் - - - - - | ற - - - - - - - ||"
+    },
+    {
+     "swaram": "m , g , p , m , d , p , | g , , , r , , , | s , , , , , , , ||",
+     "sahityam": "- - - - அம் - - - - - - - | - - - - - - - - | மனாய் - - - - - - - ||"
+    },
+    {
+     "swaram": "s , , , g r r , , n. , , | , s r g m p , , | , d m g m , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - - - நோற் - - - - | - றுச் - - - - - - ||"
+    },
+    {
+     "swaram": "m , , , d , n , d , , , | d , , , , , , , | d , , , , , n , ||",
+     "sahityam": "- - - - - - சு - வர்க் - - - | - - - - - - - - | - - - - - - கம் - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , r' , | s' , n , d , , , | p , , , , , , , ||",
+     "sahityam": "- - - - பு - - - - - கு - | - - - - - - - - | கின் - - - - - - - ||"
+    },
+    {
+     "swaram": "g m d n s' , , , r' , s' , | n , d , p , m , | m , g , p , m , ||",
+     "sahityam": "- - - ற - - - - - - அம் - | - - - - - - - - | - - - - - - ம - ||"
+    },
+    {
+     "swaram": "g , r s n. s r g , m , p | , , , , d , p , | m , g , m , , , ||",
+     "sahityam": "- - - - நோற் - றுச் சு - - - - | - - - - - - - - | - - - - வர்க் - - - ||"
+    },
+    {
+     "swaram": "m , , , d , n , d , , , | d , , , , , , , | d , , , , , n , ||",
+     "sahityam": "- - - - - - கம் - - - - - | பு - - - - - - - | - - - - - - கு - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , r' , | s' , n , d , , , | p , , , , , , , ||",
+     "sahityam": "- - - - கின் - - - - - - - | - - - - ற - - - | அம் - - - - - - - ||"
+    },
+    {
+     "swaram": "g m d n s' , , , r' , s' , | n , d , p , m , | m , g , p , m , ||",
+     "sahityam": "- - - ம - - - - - - - - | - - - - - - - - | - - - - - - னாய் - ||"
+    }
+   ]
+  },
+  {
+   "name": "2",
+   "lines": [
+    {
+     "swaram": "g , r , s , n. , s , r , | g , , , , , r , | s , , , , , , , ||",
+     "sahityam": "- - - - - - naay! - - - maa - | RRa- - - - - - mum - | thaa - - - - - - - ||",
+     "meaning": "maaRRamum thaaraarO vaasal thiRavaadhaar — even a reply  will you not give ? doors  those (as you) who don't open"
+    },
+    {
+     "swaram": "s , , , , , , , , , , s | , g r r , , , n. | , s , , , , , , ||",
+     "sahityam": "raa - - - - - - - - - - - | - - - rO - - - - | - vaa - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , s , r , | g , , , , , , , | m , , , , , , , ||",
+     "sahityam": "- - - - - - - - sal - thi - | - - - - - - - - | Ra - - - - - - - ||"
+    },
+    {
+     "swaram": "p , , , g , m , , , , , | p , d , p , d , | d , m , p , , , ||",
+     "sahityam": "- - - - - - vaa- - - - - - | - - dhaar - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , s' , r' , | g' , m' , g' , r' , | r' , , , s' , , , ||",
+     "sahityam": "- - - - - - - - - - மாற் - | ற - - - - - மும் - | - - - - தா - - - ||"
+    },
+    {
+     "swaram": "s' , , , , , , , , , , s' | , g' r' r' , , , n | , s' , , , , , , ||",
+     "sahityam": "ரா - - - - - - - - - - - | - - - - - - - ரோ | - வா - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , s' , r' , | g' , , , , , , , | m' , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - சல் - | தி - - - - - - - | ற - - - - - - - ||"
+    },
+    {
+     "swaram": "p' , , , g' , m' , , , , , | p' , d , p , d , | d , m , p , , , ||",
+     "sahityam": "- - - - - - வா - - - - - | - - - - - - தார் - | - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "3",
+   "lines": [
+    {
+     "swaram": ", , , , , , , , p d n , | , , , , s' , n d | p , , , , , , , ||",
+     "sahityam": "- - - - - - - - - நாற் றத் - | - - - - து - - - | ழாய் - - - - - - - ||",
+     "meaning": "naaRRath thuzhaay mudi naaraayaNan * nammaal — fragrant garland of tulasi (He who) wears Lord Narayana (who) by us"
+    },
+    {
+     "swaram": "p , , n , d p m , , , , | , m d p , , , , | g m , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - மு - - - - - - | - டி - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p , d , | n , , , d , , , | , , , , d , n , ||",
+     "sahityam": "- - - - - - - - - - நா - | - - - - ரா - - - | - - - - - - ய - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , , , | , , , , , , , , | , , , , , , , , ||",
+     "sahityam": "- - - - ணன் - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p d n , | , , , , s' , n d | p , , , , , , , ||",
+     "sahityam": "- - - - - - - - - நாற் றத் - | - - - - து - - - | ழாய் - - - - - - - ||"
+    },
+    {
+     "swaram": "p , , n , d p m , , , , | , m d p , , , , | g m , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - மு - - - - - - | - டி - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p , d , | n , , , d , , , | d , , , , , n , ||",
+     "sahityam": "- - - - - - - - - - நா - | - - - - ரா - - - | - - - - - - ய - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , , , | r' , s' , n , p , | d , , , , , , , ||",
+     "sahityam": "- - - - ணன் - - - - - - - | - - - - நம் - - - | மால் - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p d n , | , , , , s' , n d | p , , , , , , , ||",
+     "sahityam": "- - - - - - - - - நாற் றத் - | - - - - து - - - | ழாய் - - - - - - - ||"
+    },
+    {
+     "swaram": "p d n d n d p m , m , d | , p , , , , g , | m , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - மு - - - - - - | டி - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p , d , | n , , , d , , , | d , , , , , n , ||",
+     "sahityam": "- - - - - - - - - - - - | நா - - - ரா - - - | - - - - - - ய - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , , , | r' s' n d d , n , | s' , , , r' , s' , ||",
+     "sahityam": "- - - - ணன் - - - - - - - | - - - - நம் - - - | - - - - - - மால் - ||"
+    },
+    {
+     "swaram": "n d p m p , d , n , , , | , , s' , n , d , | p , , , , , , , ||",
+     "sahityam": "- - - - - - - - நாற் - - - | - - றத் - - - - - | து - - - - - - - ||"
+    },
+    {
+     "swaram": "p d n d n d p m , m , d | , p , , , , g , | m , , , , , , , ||",
+     "sahityam": "- - ழாய் - - - - - - - - - | - - - - - - - - | மு - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p , d , | n , , , d , , , | d , , , , , n , ||",
+     "sahityam": "- - - - - - - - டி - - - | - - - - நா - - - | ரா - - - - - - - ||"
+    },
+    {
+     "swaram": "n , , , s' , , , , , , , | r' , s' , n , p , | d , , , , , , , ||",
+     "sahityam": "- - - - ய - - - - - - - | - - ணன் - - - - - | நம்மால் - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "4",
+   "lines": [
+    {
+     "swaram": ", , , , , , , , , p , d | , n s' r' g' , , r' | , , , , r' , s' , ||",
+     "sahityam": "- - - - - - - - - - - போற் | - - றப் - - - - - | - - - - ப - றை - ||",
+     "meaning": "pORRap paRai tharum puNNiyanaal * pandu oru naaL — (is) praised  (because of His) blesses giving  benevolence   Long ago one  day"
+    },
+    {
+     "swaram": "s' , , , , , r' , s' , n , | d , m , d , n , | s' , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - த - | - - - - - - - - | ரும் - - - - - - - ||"
+    },
+    {
+     "swaram": "d , n , s' r' s' , r' n , , | , d , , , d , m | , , p , , , , , ||",
+     "sahityam": "புண் - - - - - - - ணி ய - - | - னால் - - - - - - | - - பண் - - - - - ||"
+    },
+    {
+     "swaram": "m , g , p , m , d , p , | g , , , r , , , | r , r , s , , , ||",
+     "sahityam": "- - - - - - - - - - - - | டு - - - ஒ - - - | ரு - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p. d. n. s | r s , , r , g , | , , r , r , s , ||",
+     "sahityam": "- - - - - - - - - போற் - றப் | - - - - - - - - | - - - - ப - றை - ||"
+    },
+    {
+     "swaram": "s , , , , , r , s , n. , | d. , m , d , n , | s' , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - த - | - - - - - - - - | ரும் - - - - - - - ||"
+    },
+    {
+     "swaram": "m' , g' , d , m , d , n , | s' , r' , n , s' , | p , d , m , p , ||",
+     "sahityam": "புண் - - - - - - - - - - - | - - ணி - ய - னால் - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "m , g , p , m , d , p , | g , , , r , , , | r , r , s , , , ||",
+     "sahityam": "- - பண் - - - - - - - - - | - - - - டு - - - | ஒ - ரு - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p. d. n. s | r s , , r , g , | , , r , r , s , ||",
+     "sahityam": "- - - - - - - - - போற் - றப் | - - - - - - - - | - - - - ப - றை - ||"
+    },
+    {
+     "swaram": "s , , , , , r , s , n. , | d. , m , d , n , | s' , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - த - | - - - - - - - - | ரும் - - - - - - - ||"
+    },
+    {
+     "swaram": "m' , g' , d , m , d , n , | s' , r' , n , s' , | p , d , m , p , ||",
+     "sahityam": "புண் - - - - - - - - - - - | - - ணி - ய - னால் - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "g m d n s' , , , r' , s' , | n d p m g , r , | r , r , s , , , ||",
+     "sahityam": "- - பண் - - - - - - - - - | - - - - - - - - | - - டு - ஒரு - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "5",
+   "lines": [
+    {
+     "swaram": ", , , , , , , , s , r , | g , , , , , , , | m , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - Koo - | RRa - - - - - - - | thin - - - - - - - ||",
+     "meaning": "kooRRaththin vaay veezhndha kumbakarNanum — into death's mouth fell      KumbaKarna"
+    },
+    {
+     "swaram": "p , , , g , m , , , , , | m , d , d , p , | d , , , , , , , ||",
+     "sahityam": "vaay- - - - - - veezh- - - - - - | - - - - - - ndha - | kum - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , d , , , | p , , , , , , , | , , , , d , p , ||",
+     "sahityam": "- - - - - - - - ba - - - | ka- - - - - - - - | - - - - ra - Na - ||"
+    },
+    {
+     "swaram": "m , , , , , , , , , , m | p d , p , , , d | , p m g , , , , ||",
+     "sahityam": "num - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , s , r , | g , , , , , , , | m , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - Koo - | RRa - - - - - - - | thin - - - - - - - ||"
+    },
+    {
+     "swaram": "p , , , g , m , , , , , | m , d , d , p , | d , , , , , , , ||",
+     "sahityam": "vaay- - - - - - veezh- - - - - - | - - - - - - ndha - | kum - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , d , , , | p , , , , , , , | , , , , d , p , ||",
+     "sahityam": "- - - - - - - - ba - - - | ka- - - - - - - - | - - - - ra - Na - ||"
+    },
+    {
+     "swaram": "m , , , , , , , , , , m | p d , p , , , d | , p m g , , , , ||",
+     "sahityam": "num - - - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "6",
+   "lines": [
+    {
+     "swaram": ", , , , , , , , g , , , | m , , , d , , , | n , , , d , m , ||",
+     "sahityam": "- - - - - - - - தோற் - - - | - - - - றும் - - - | - - - - - - உ - ||",
+     "meaning": "thORRum unakkE perunthuyil thaan thandhaanO — (Did he) appear just to you (his) long sleep   indeed has he given it to you ?"
+    },
+    {
+     "swaram": "m , g , d , m , g , r , | r , r , s , , , | , , , , r , n. , ||",
+     "sahityam": "- - - - - - னக் - - - - - | - - - - கே - - - | - - - - - - பெ - ||"
+    },
+    {
+     "swaram": "n. , s , , , , , s , r , | g , , , , , , , | m , , , , , , , ||",
+     "sahityam": "- - ருந் - - - - - - - து - | யில் - - - - - - - | தான் - - - - - - - ||"
+    },
+    {
+     "swaram": "p , , , g , m , , , , , | , p d p d d , m | , , p , , , , , ||",
+     "sahityam": "தந் - - - - - - - - - - - | - தா - - - - - னோ | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , g , , , | m , , , d , n , | s' , n , d , m , ||",
+     "sahityam": "- - - - - - - - தோற் - - - | - - - - - - றும் - | - - - - உ - - - ||"
+    },
+    {
+     "swaram": "m , g , d , m , g , r , | r , r , s , , , | , , , , r , n. , ||",
+     "sahityam": "- - னக் - - - - - - - - - | - - - - கே - - - | - - - - பெ - ருந் - ||"
+    },
+    {
+     "swaram": "n. , r , s , , , s , r , | g , , , , , , , | m , , , , , , , ||",
+     "sahityam": "து - யில் - தான் - - - - - தந் - | - - - - - - - - | தா - - - - - - - ||"
+    },
+    {
+     "swaram": "p , , , g , m , , , , , | , p d p d d , m | , , p , , , , , ||",
+     "sahityam": "- - - - னோ - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , g , m , | d , n , s' , n , | d , m , m , , , ||",
+     "sahityam": "- - - - - - - - - - தோற் - | - - றும் - - - - - | - - - - உ - - - ||"
+    },
+    {
+     "swaram": "m , g , d , m , g , r , | s , g , r , s , | r , n. , s , , , ||",
+     "sahityam": "- - - - - - னக் - - - - - | - - - - - - - - | கே - - - - - - - ||"
+    },
+    {
+     "swaram": "s , , , , , , , s , r , | p , m , g , , , | m , , , , , , , ||",
+     "sahityam": "பெ - - - - - - - - - ருந் - | து - - - யில் - - - | தான் - - - - - - - ||"
+    },
+    {
+     "swaram": "p , , , g , m , , , , , | , p d p d d , m | , , p , , , , , ||",
+     "sahityam": "- - - - தந் - - - - - - - | - - - - தா - - - | - - னோ - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "7",
+   "lines": [
+    {
+     "swaram": ", , , , , , , , p d n , | , , , , s' , n d | p , , , , , , , ||",
+     "sahityam": "- - - - - - - - - ஆற் ற - | - - - - - - - - | அ - - - - - - - ||",
+     "meaning": "aaRRa anandhal udaiyaay! arungalamE — utterly  overcome by sleep  rare jewel"
+    },
+    {
+     "swaram": "p , , n , d p m , , , , | , m d p , , , , | g m , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - - - - - - - - | - னந் - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , p , d , , , | d , n , s' , , , | , , , , r' , , , ||",
+     "sahityam": "- - - - - - - - தல் - - - | - - - - உ - - - | - - - - டை - - - ||"
+    },
+    {
+     "swaram": "s' , , , , , , , s' , n , | r' , s' , n , d , | d , , , , , , , ||",
+     "sahityam": "யாய் - - - - - - - அ - ருங் - | - - - - - - க - | ல - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p d n , | , , , , s' , n d | p , , , , , , , ||",
+     "sahityam": "- - - - - - - - - ஆற் ற - | - - - - - - - - | அ - - - - - - - ||"
+    },
+    {
+     "swaram": "p d n d n d , p , m , m | , d , , p , , , | , , g , m , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - - - - - - - - | - - - - னந் - - - ||"
+    },
+    {
+     "swaram": ", , , , , , p , d , , , | d , n , s' , , , | , , , , r' , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - - - - தல் - - - | - - - - உ - - - ||"
+    },
+    {
+     "swaram": "s' , , , , , , , s' , n , | r' s' n d d , n , | s' , , , r' , s' , ||",
+     "sahityam": "டை - - - - - - - யாய் - அ - | ருங் - - - க - - - | - - - - - - ல - ||"
+    },
+    {
+     "swaram": "n d p m p , d , n , , , | , , s' , n , d , | p , , , , , , , ||",
+     "sahityam": "- - - - - - ஆற் - - - - - | - - ற - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": "p d n d n d , p , m , m | , d , , p , , , | , , g , m , , , ||",
+     "sahityam": "- - அ - - - - - - - - - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , p , d , , , | d , n , s' , , , | , , , , r' , , , ||",
+     "sahityam": "- - - - - - னந் - - - - - | - - - - தல் - - - | - - - - உ - - - ||"
+    },
+    {
+     "swaram": "s' , , , , , , , s' , n , | r' , s' , n , d , | d , , , , , , , ||",
+     "sahityam": "டை - - - - - - - - - யாய் - | அ - - - ருங் - - - | கல - - - - - - - ||"
+    }
+   ]
+  },
+  {
+   "name": "8",
+   "lines": [
+    {
+     "swaram": ", , , , , , , , p , d , | n , s' , r' , g' , | , , r' , r' , s' , ||",
+     "sahityam": "- - - - - - - - - - தேற் - | - - ற - - - - - | - - - - மாய் - வந் - ||",
+     "meaning": "thERRamaay vandhu thiRavElOr embaavaay. — without losing balance come  (and) open (the door)             … Come (Let us do) (the penance of) paavai nOmbu"
+    },
+    {
+     "swaram": "n , s' , , , r' , s' , n , | d , m , d , n , | s' , , , , , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - - - - - - - - | து - - - - - - - ||"
+    },
+    {
+     "swaram": "d n s' , , , , r' , s' , , | , , r' , s' n d , | , p , , , , , , ||",
+     "sahityam": "தி ற - - - - - வே - - - - | - - - - லோர் - - - | - எம் - - - - - - ||"
+    },
+    {
+     "swaram": "m g p m d , p , m , g , | , , , , r , , , | r , r , s , , , ||",
+     "sahityam": "- - - - பா - - - - - வாய் - | - - - - - - - - | - - - - - - - - ||"
+    },
+    {
+     "swaram": ", , , , , , , , p. d. n. s | r , , , s r g , | , , r , , , r s ||",
+     "sahityam": "- - - - - - - - - தேற் - ற | - - - - - - - - | - - - - - - - மாய் ||"
+    },
+    {
+     "swaram": "n. , s , , , r , s , n. , | d. , m , d , n , | s' , , , , , , , ||",
+     "sahityam": "வந் - - - - - - - - - - - | - - - - - - - - | து - - - - - - - ||"
+    },
+    {
+     "swaram": "m' , g' , d , m , d , n , | s' , r' , n , s' , | p , d , m , p , ||",
+     "sahityam": "தி - ற - - - - - - - வே - | - - - - - - லோர் - | - - - - - - எம் - ||"
+    },
+    {
+     "swaram": "g m d n , s' , , , r' s' n | , , d p m , , , | g r r r s , , , ||",
+     "sahityam": "- - - - - - - - - - - - | - - - - - - - - | - பா - - வாய் - - - ||"
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "classMp3": "https://www.shivkumar.org/music/Thiruppavai10-class.mp3",
+  "youtube": []
+ }
+}

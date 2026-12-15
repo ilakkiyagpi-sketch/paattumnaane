@@ -1,6 +1,6 @@
 // Offline support: cache every app file on install, serve from cache first.
 // Bump VERSION whenever any file changes so phones pick up the update.
-const VERSION = 'pn-v4';
+const VERSION = 'pn-v5';
 const OCR_CACHE = 'pn-ocr'; // OCR engine from cdn.jsdelivr.net, kept across versions
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
