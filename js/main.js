@@ -65,7 +65,7 @@ function screenToday() {
   const wk = S.lastDays(7);
   const maxS = Math.max(600, ...wk.map(d => d.seconds));
   const mist = S.topMistakes(7);
-  app.append(
+  app.append(...[
     h('header', { class: 'hero' },
       h('div', {}, h('h1', {}, 'பாட்டும் நானே'), h('p', { class: 'muted' }, 'Your daily Carnatic practice')),
       h('a', { class: 'chip', href: '#/settings' }, '🎵 ', kattaiLabel())),
@@ -84,7 +84,7 @@ function screenToday() {
     card(h('h3', {}, 'This week'), h('div', { class: 'week' }, wk.map(d => h('div', { class: 'wd' },
       h('div', { class: 'wbar', style: { height: `${Math.max(3, 60 * d.seconds / maxS)}px` }, title: `${Math.round(d.seconds / 60)} min` }),
       h('small', {}, 'SMTWTFS'[new Date(d.day + 'T12:00').getDay()])))))
-  );
+  ].filter(Boolean));
 }
 
 function screenLearn() {
